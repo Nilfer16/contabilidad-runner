@@ -1,0 +1,4645 @@
+{
+ "version": 1,
+ "fuente": "Contabilidad · Resumen corto v4 (con anotaciones de clase de Nil)",
+ "nota": "La respuesta correcta está siempre en opciones[0]: el juego DEBE mezclar el orden en cada pregunta.",
+ "prioridades": {
+  "tomada": "Ya se tomó en un modelo de examen",
+  "clase": "La profesora la preguntó o marcó en clase",
+  "puede": "Puede salir",
+  "poco": "Poco probable"
+ },
+ "modulos": {
+  "1": "Conceptos básicos",
+  "2": "La contabilidad",
+  "3": "Información contable",
+  "4": "Las cuentas",
+  "5": "Ciclos y sociedades",
+  "6": "Operaciones básicas",
+  "7": "Resultados",
+  "8": "Asientos e intereses",
+  "9": "Analice la cuenta"
+ },
+ "preguntas": [
+  {
+   "id": 1,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Ente",
+   "prioridad": "tomada",
+   "modelos": [
+    "1"
+   ],
+   "pregunta": "¿Qué es un ente?",
+   "opciones": [
+    "Lo que es, existe o puede existir",
+    "Solo una empresa con fines de lucro",
+    "Un bien con valor en dinero"
+   ],
+   "correcta": 0,
+   "explicacion": "Ente: lo que es, existe o puede existir. Puede ser persona humana o persona jurídica."
+  },
+  {
+   "id": 2,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Ente",
+   "prioridad": "tomada",
+   "modelos": [
+    "1"
+   ],
+   "pregunta": "¿Cuáles son las dos clases de ente?",
+   "opciones": [
+    "Personas humanas y jurídicas",
+    "Públicas y privadas",
+    "Formales y no formales"
+   ],
+   "correcta": 0,
+   "explicacion": "Los entes se dividen en personas humanas y personas jurídicas (de existencia ideal u organizaciones)."
+  },
+  {
+   "id": 3,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Personas jurídicas",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Una persona jurídica pública es aquella donde…",
+   "opciones": [
+    "Hay participación del Estado",
+    "Los socios son muchos",
+    "No se reparten ganancias"
+   ],
+   "correcta": 0,
+   "explicacion": "Públicas: hay participación del Estado (nación, provincias, municipios)."
+  },
+  {
+   "id": 4,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Personas jurídicas",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Asociaciones y fundaciones, si ganan plata…",
+   "opciones": [
+    "No la reparten, la reinvierten",
+    "La reparten entre los socios",
+    "Se la dan al Estado"
+   ],
+   "correcta": 0,
+   "explicacion": "Son privadas sin fines de lucro: si ganan plata no la reparten, la reinvierten."
+  },
+  {
+   "id": 5,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Personas jurídicas",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Una S.A. inscripta según la Ley 19.550 es una sociedad…",
+   "opciones": [
+    "Formal",
+    "No formal",
+    "Pública"
+   ],
+   "correcta": 0,
+   "explicacion": "Formales: inscriptas según la Ley 19.550 (S.A., S.R.L. y S.A.U.)."
+  },
+  {
+   "id": 6,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Personas jurídicas",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Una sociedad de hecho (no inscripta) es…",
+   "opciones": [
+    "No formal",
+    "Formal",
+    "Pública"
+   ],
+   "correcta": 0,
+   "explicacion": "Sociedades no formales: no inscriptas; sociedades de hecho."
+  },
+  {
+   "id": 7,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Personas jurídicas",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "¿Qué es una S.A.U.?",
+   "opciones": [
+    "Una S.A. de un solo socio",
+    "Una S.A. sin capital",
+    "Una sociedad de hecho"
+   ],
+   "correcta": 0,
+   "explicacion": "S.A.U. = sociedad anónima unipersonal, de un solo socio."
+  },
+  {
+   "id": 8,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Organización",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Una organización administra recursos para lograr…",
+   "opciones": [
+    "Beneficios",
+    "Solo pagar impuestos",
+    "Únicamente lucro"
+   ],
+   "correcta": 0,
+   "explicacion": "Organización: grupo de personas que administra recursos para lograr beneficios (económicos o sociales)."
+  },
+  {
+   "id": 9,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Organización",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Los recursos humanos de una organización son…",
+   "opciones": [
+    "Personas que trabajan por salario, jornal u honorarios",
+    "Bienes y derechos valuables en $",
+    "Los clientes"
+   ],
+   "correcta": 0,
+   "explicacion": "Recursos humanos: trabajan por salario, jornal u honorarios. Económicos: bienes y derechos valuables en $."
+  },
+  {
+   "id": 10,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Organización",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Un beneficio social es…",
+   "opciones": [
+    "Sin fines de lucro",
+    "Ganar plata",
+    "Repartir dividendos"
+   ],
+   "correcta": 0,
+   "explicacion": "Beneficios económicos = lucro; beneficios sociales = sin lucro."
+  },
+  {
+   "id": 11,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Patrimonio",
+   "prioridad": "tomada",
+   "modelos": [
+    "6"
+   ],
+   "pregunta": "¿Qué es el patrimonio?",
+   "opciones": [
+    "Bienes, derechos y obligaciones",
+    "Solo los bienes del ente",
+    "El dinero en el banco"
+   ],
+   "correcta": 0,
+   "explicacion": "Patrimonio: conjunto de bienes, derechos y obligaciones."
+  },
+  {
+   "id": 12,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Patrimonio",
+   "prioridad": "tomada",
+   "modelos": [
+    "6"
+   ],
+   "pregunta": "Bienes + derechos forman el…",
+   "opciones": [
+    "Activo",
+    "Pasivo",
+    "Patrimonio neto"
+   ],
+   "correcta": 0,
+   "explicacion": "Bienes (tangibles o intangibles) + derechos = ACTIVO. Obligaciones = PASIVO."
+  },
+  {
+   "id": 13,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Patrimonio",
+   "prioridad": "tomada",
+   "modelos": [
+    "6"
+   ],
+   "pregunta": "Las obligaciones forman el…",
+   "opciones": [
+    "Pasivo",
+    "Activo",
+    "Resultado"
+   ],
+   "correcta": 0,
+   "explicacion": "Obligaciones (deudas ciertas y previsiones) = PASIVO."
+  },
+  {
+   "id": 14,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Patrimonio",
+   "prioridad": "poco",
+   "modelos": [],
+   "pregunta": "¿Qué es una previsión?",
+   "opciones": [
+    "Deuda probable cuyo monto se estima",
+    "Deuda cierta con monto fijo",
+    "Un derecho a cobrar"
+   ],
+   "correcta": 0,
+   "explicacion": "Previsiones: deudas probables cuyo monto se estima. Forman parte del pasivo."
+  },
+  {
+   "id": 15,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Bien económico",
+   "prioridad": "tomada",
+   "modelos": [
+    "5"
+   ],
+   "pregunta": "¿Qué es un bien económico?",
+   "opciones": [
+    "Bien escaso con valor económico, valuable en $",
+    "Cualquier cosa que exista",
+    "Solo los bienes materiales"
+   ],
+   "correcta": 0,
+   "explicacion": "Bien económico: escaso, material o inmaterial, con valor económico, que se puede valuar en $."
+  },
+  {
+   "id": 16,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Bien económico",
+   "prioridad": "tomada",
+   "modelos": [
+    "5"
+   ],
+   "pregunta": "¿Cuál es un ejemplo de bien económico?",
+   "opciones": [
+    "Una marca",
+    "El aire",
+    "La luz del sol"
+   ],
+   "correcta": 0,
+   "explicacion": "Ejemplos: mercadería, rodado, marca. Puede ser material o inmaterial."
+  },
+  {
+   "id": 17,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Bien económico",
+   "prioridad": "tomada",
+   "modelos": [
+    "5"
+   ],
+   "pregunta": "Un bien económico puede ser…",
+   "opciones": [
+    "Material o inmaterial",
+    "Solo material",
+    "Solo dinero"
+   ],
+   "correcta": 0,
+   "explicacion": "Material o inmaterial, siempre que sea escaso y valuable en $."
+  },
+  {
+   "id": 18,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Activo y pasivo",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "¿Qué es el activo?",
+   "opciones": [
+    "Lo que el ente controla por un hecho ya ocurrido",
+    "Lo que el ente debe",
+    "Lo que aportaron los dueños"
+   ],
+   "correcta": 0,
+   "explicacion": "Activo: lo que el ente controla por un hecho ya ocurrido y le sirve para generar dinero."
+  },
+  {
+   "id": 19,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Activo y pasivo",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Un activo con valor de cambio sirve para…",
+   "opciones": [
+    "Canjear, pagar deudas o repartir",
+    "Producir ingresos usándolo",
+    "Nada, hasta venderlo"
+   ],
+   "correcta": 0,
+   "explicacion": "Valor de cambio: canjear, pagar deudas, repartir. Valor de uso: producir ingresos."
+  },
+  {
+   "id": 20,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Activo y pasivo",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "¿Qué es el pasivo?",
+   "opciones": [
+    "Lo que el ente debe por un hecho ya ocurrido",
+    "Lo que el ente va a comprar",
+    "Lo que le deben al ente"
+   ],
+   "correcta": 0,
+   "explicacion": "Pasivo: lo que el ente debe por un hecho ya ocurrido y no puede evitar cumplir."
+  },
+  {
+   "id": 21,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Fuentes de financiación",
+   "prioridad": "tomada",
+   "modelos": [
+    "3"
+   ],
+   "pregunta": "La fuente ajena de financiación es el…",
+   "opciones": [
+    "Pasivo",
+    "Patrimonio neto",
+    "Activo"
+   ],
+   "correcta": 0,
+   "explicacion": "Fuente ajena = pasivo (deudas con terceros). Fuente propia = PN (aportes de los dueños)."
+  },
+  {
+   "id": 22,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Fuentes de financiación",
+   "prioridad": "tomada",
+   "modelos": [
+    "3"
+   ],
+   "pregunta": "La fuente propia de financiación es el…",
+   "opciones": [
+    "Patrimonio neto",
+    "Pasivo",
+    "Activo"
+   ],
+   "correcta": 0,
+   "explicacion": "Fuente propia = PN, lo que aportaron los dueños."
+  },
+  {
+   "id": 23,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Fuentes de financiación",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Dinero y mercadería son recursos de…",
+   "opciones": [
+    "Rápida movilidad",
+    "Movilidad permanente",
+    "Financiación propia"
+   ],
+   "correcta": 0,
+   "explicacion": "Rápida movilidad: dinero, mercadería. Permanentes: inmuebles."
+  },
+  {
+   "id": 24,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Igualdad contable",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "¿Cuál es la igualdad contable estática?",
+   "opciones": [
+    "A = P + PN",
+    "A = P − PN",
+    "PN = A + P"
+   ],
+   "correcta": 0,
+   "explicacion": "ACTIVO = PASIVO + PATRIMONIO NETO."
+  },
+  {
+   "id": 25,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Igualdad contable",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Si el activo es $ 100.000 y el pasivo $ 30.000, el PN es…",
+   "opciones": [
+    "$ 70.000",
+    "$ 130.000",
+    "$ 30.000"
+   ],
+   "correcta": 0,
+   "explicacion": "PN = A − P = 100.000 − 30.000 = 70.000."
+  },
+  {
+   "id": 26,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Patrimonio neto",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "El PN está formado por…",
+   "opciones": [
+    "Capital + resultados acumulados",
+    "Solo el capital integrado",
+    "Activo + pasivo"
+   ],
+   "correcta": 0,
+   "explicacion": "PN = capital (todo lo suscripto, integrado o no) + resultados acumulados."
+  },
+  {
+   "id": 27,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Patrimonio neto",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Los resultados acumulados son…",
+   "opciones": [
+    "De ejercicios anteriores y reservas",
+    "Del ejercicio en curso",
+    "Aportes de los socios"
+   ],
+   "correcta": 0,
+   "explicacion": "Resultados acumulados: de ejercicios anteriores y reservas."
+  },
+  {
+   "id": 28,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Resultados",
+   "prioridad": "tomada",
+   "modelos": [
+    "1"
+   ],
+   "pregunta": "¿Qué es un ingreso?",
+   "opciones": [
+    "Resultado positivo por la actividad principal",
+    "Resultado positivo por actividades secundarias",
+    "Cualquier entrada de dinero"
+   ],
+   "correcta": 0,
+   "explicacion": "Ingresos: por la actividad principal (ventas)."
+  },
+  {
+   "id": 29,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Resultados",
+   "prioridad": "tomada",
+   "modelos": [
+    "1"
+   ],
+   "pregunta": "¿Qué es una ganancia?",
+   "opciones": [
+    "Resultado positivo por actividades secundarias",
+    "Lo que se gana vendiendo mercadería",
+    "Un aporte de los socios"
+   ],
+   "correcta": 0,
+   "explicacion": "Ganancias: por actividades secundarias (ej.: donación recibida)."
+  },
+  {
+   "id": 30,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Resultados",
+   "prioridad": "tomada",
+   "modelos": [
+    "1"
+   ],
+   "pregunta": "Una donación recibida es…",
+   "opciones": [
+    "Ganancia",
+    "Ingreso",
+    "Gasto"
+   ],
+   "correcta": 0,
+   "explicacion": "Es un resultado positivo que no viene de la actividad principal: ganancia."
+  },
+  {
+   "id": 31,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Resultados",
+   "prioridad": "tomada",
+   "modelos": [
+    "6"
+   ],
+   "pregunta": "¿Qué es un gasto?",
+   "opciones": [
+    "Resultado negativo relacionado con los ingresos",
+    "Resultado negativo sin ingreso asociado",
+    "Una salida de dinero cualquiera"
+   ],
+   "correcta": 0,
+   "explicacion": "Gastos: relacionados con los ingresos (CMV, gastos de administración)."
+  },
+  {
+   "id": 32,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Resultados",
+   "prioridad": "tomada",
+   "modelos": [
+    "6"
+   ],
+   "pregunta": "¿Qué es una pérdida?",
+   "opciones": [
+    "Resultado negativo sin ingreso asociado",
+    "Un gasto de administración",
+    "El costo de lo vendido"
+   ],
+   "correcta": 0,
+   "explicacion": "Pérdidas: sin ingreso asociado (siniestro, donación entregada)."
+  },
+  {
+   "id": 33,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Resultados",
+   "prioridad": "tomada",
+   "modelos": [
+    "6"
+   ],
+   "pregunta": "Un siniestro (incendio) es…",
+   "opciones": [
+    "Pérdida",
+    "Gasto",
+    "Ganancia"
+   ],
+   "correcta": 0,
+   "explicacion": "No está relacionado con ningún ingreso: es pérdida."
+  },
+  {
+   "id": 34,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Resultados",
+   "prioridad": "tomada",
+   "modelos": [
+    "6"
+   ],
+   "pregunta": "El CMV es…",
+   "opciones": [
+    "Gasto",
+    "Pérdida",
+    "Ganancia"
+   ],
+   "correcta": 0,
+   "explicacion": "Está relacionado con el ingreso por ventas: es gasto."
+  },
+  {
+   "id": 35,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Resultados",
+   "prioridad": "tomada",
+   "modelos": [
+    "6"
+   ],
+   "pregunta": "Una donación entregada es…",
+   "opciones": [
+    "Pérdida",
+    "Gasto",
+    "Ganancia"
+   ],
+   "correcta": 0,
+   "explicacion": "No tiene ingreso asociado: es pérdida."
+  },
+  {
+   "id": 36,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Resultados",
+   "prioridad": "tomada",
+   "modelos": [
+    "1"
+   ],
+   "pregunta": "Los resultados positivos hacen que el PN…",
+   "opciones": [
+    "Aumente",
+    "Disminuya",
+    "No cambie"
+   ],
+   "correcta": 0,
+   "explicacion": "Resultados positivos = +PN. Resultados negativos = −PN."
+  },
+  {
+   "id": 37,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Igualdad contable",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "¿Cuál es la igualdad dinámica?",
+   "opciones": [
+    "A + RN = P + PN + RP",
+    "A + RP = P + PN + RN",
+    "A = P + PN + RN"
+   ],
+   "correcta": 0,
+   "explicacion": "Dinámica: ACTIVO + R. NEGATIVOS = PASIVO + PN + R. POSITIVOS."
+  },
+  {
+   "id": 38,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Igualdad contable",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "El resultado del ejercicio es…",
+   "opciones": [
+    "RP − RN",
+    "RN − RP",
+    "A − P"
+   ],
+   "correcta": 0,
+   "explicacion": "Resultado del ejercicio = RP − RN. Al cierre se suma al PN."
+  },
+  {
+   "id": 39,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Igualdad contable",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Al cierre, el resultado del ejercicio…",
+   "opciones": [
+    "Se suma al PN",
+    "Se suma al pasivo",
+    "Se borra"
+   ],
+   "correcta": 0,
+   "explicacion": "Al cierre se suma al PN y se vuelve a A = P + PN."
+  },
+  {
+   "id": 40,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Variaciones",
+   "prioridad": "tomada",
+   "modelos": [
+    "5"
+   ],
+   "pregunta": "Una variación permutativa…",
+   "opciones": [
+    "Cambia la composición, no la cantidad del PN",
+    "Cambia la cantidad del PN",
+    "Es la que nace con el ente"
+   ],
+   "correcta": 0,
+   "explicacion": "Permutativa (cualitativa): cambia la composición del patrimonio, no la cantidad del PN."
+  },
+  {
+   "id": 41,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Variaciones",
+   "prioridad": "tomada",
+   "modelos": [
+    "4"
+   ],
+   "pregunta": "Una variación modificativa…",
+   "opciones": [
+    "Cambia la cantidad del PN",
+    "Cambia un activo por otro",
+    "Solo mueve dinero"
+   ],
+   "correcta": 0,
+   "explicacion": "Modificativa (cuantitativa): cambia la cantidad del PN, por un resultado o por los socios."
+  },
+  {
+   "id": 42,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Variaciones",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "La variación de origen es…",
+   "opciones": [
+    "La que se produce al constituirse el ente",
+    "Cualquier venta",
+    "Un pago de deudas"
+   ],
+   "correcta": 0,
+   "explicacion": "De origen: la que se produce al constituirse el ente (los socios suscriben el capital)."
+  },
+  {
+   "id": 43,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Variaciones",
+   "prioridad": "tomada",
+   "modelos": [
+    "5"
+   ],
+   "pregunta": "Depositar efectivo en el banco es…",
+   "opciones": [
+    "Permutativa",
+    "Modificativa",
+    "De origen"
+   ],
+   "correcta": 0,
+   "explicacion": "+A −A: cambia la composición, no el PN."
+  },
+  {
+   "id": 44,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Variaciones",
+   "prioridad": "tomada",
+   "modelos": [
+    "5"
+   ],
+   "pregunta": "Comprar a crédito es…",
+   "opciones": [
+    "Permutativa (+A +P)",
+    "Modificativa (+A +PN)",
+    "De origen"
+   ],
+   "correcta": 0,
+   "explicacion": "Entra un activo y nace una deuda: el PN no cambia."
+  },
+  {
+   "id": 45,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Variaciones",
+   "prioridad": "tomada",
+   "modelos": [
+    "5"
+   ],
+   "pregunta": "Pagar una deuda es…",
+   "opciones": [
+    "Permutativa (−A −P)",
+    "Modificativa (−A +RN)",
+    "De origen"
+   ],
+   "correcta": 0,
+   "explicacion": "Sale activo y baja el pasivo: el PN no cambia."
+  },
+  {
+   "id": 46,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Variaciones",
+   "prioridad": "tomada",
+   "modelos": [
+    "4"
+   ],
+   "pregunta": "Pagar la luz es…",
+   "opciones": [
+    "Modificativa (+RN −A)",
+    "Permutativa (−A −P)",
+    "De origen"
+   ],
+   "correcta": 0,
+   "explicacion": "Hay un gasto (resultado negativo): baja el PN."
+  },
+  {
+   "id": 47,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Variaciones",
+   "prioridad": "tomada",
+   "modelos": [
+    "4"
+   ],
+   "pregunta": "Vender con ganancia es…",
+   "opciones": [
+    "Modificativa (+A +RP)",
+    "Permutativa (+A −A)",
+    "De origen"
+   ],
+   "correcta": 0,
+   "explicacion": "Hay un resultado positivo: sube el PN."
+  },
+  {
+   "id": 48,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Variaciones",
+   "prioridad": "tomada",
+   "modelos": [
+    "4"
+   ],
+   "pregunta": "Un aporte de capital (después de constituido) es…",
+   "opciones": [
+    "Modificativa (+A +PN)",
+    "Permutativa (+A +P)",
+    "No es variación"
+   ],
+   "correcta": 0,
+   "explicacion": "Cambia la cantidad del PN por los socios."
+  },
+  {
+   "id": 49,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Hechos",
+   "prioridad": "tomada",
+   "modelos": [
+    "8"
+   ],
+   "pregunta": "¿Qué es un hecho financiero?",
+   "opciones": [
+    "Entra o sale dinero o equivalente",
+    "Hay un resultado",
+    "Cambia el PN"
+   ],
+   "correcta": 0,
+   "explicacion": "Hecho financiero: entra o sale dinero o equivalente (efectivo, cheque al día, transferencia)."
+  },
+  {
+   "id": 50,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Hechos",
+   "prioridad": "tomada",
+   "modelos": [
+    "8"
+   ],
+   "pregunta": "¿Qué es un hecho económico?",
+   "opciones": [
+    "Hay un resultado (RP o RN)",
+    "Entra dinero a la caja",
+    "Se deposita efectivo"
+   ],
+   "correcta": 0,
+   "explicacion": "Hecho económico: hay un resultado → ingreso económico (RP) o egreso económico (RN)."
+  },
+  {
+   "id": 51,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Hechos",
+   "prioridad": "tomada",
+   "modelos": [
+    "8"
+   ],
+   "pregunta": "Vender en efectivo es…",
+   "opciones": [
+    "Económico y financiero",
+    "Solo financiero",
+    "Ninguno"
+   ],
+   "correcta": 0,
+   "explicacion": "Hay resultado (venta) y entra dinero: las dos cosas."
+  },
+  {
+   "id": 52,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Hechos",
+   "prioridad": "tomada",
+   "modelos": [
+    "8"
+   ],
+   "pregunta": "Depositar efectivo en el banco es…",
+   "opciones": [
+    "Ni económico ni financiero",
+    "Financiero",
+    "Económico"
+   ],
+   "correcta": 0,
+   "explicacion": "No hay resultado y el dinero sigue siendo del ente: no es ninguno."
+  },
+  {
+   "id": 53,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Hechos",
+   "prioridad": "tomada",
+   "modelos": [
+    "8"
+   ],
+   "pregunta": "Vender a crédito es…",
+   "opciones": [
+    "Económico, no financiero",
+    "Financiero, no económico",
+    "Ninguno"
+   ],
+   "correcta": 0,
+   "explicacion": "Hay resultado (venta) pero no entra dinero todavía."
+  },
+  {
+   "id": 54,
+   "modulo": 1,
+   "modulo_nombre": "Conceptos básicos",
+   "tema": "Hechos",
+   "prioridad": "tomada",
+   "modelos": [
+    "8"
+   ],
+   "pregunta": "¿Cuál es un equivalente de dinero?",
+   "opciones": [
+    "Cheque al día",
+    "Pagaré a 60 días",
+    "Factura"
+   ],
+   "correcta": 0,
+   "explicacion": "Equivalentes: efectivo, cheque al día, transferencia."
+  },
+  {
+   "id": 55,
+   "modulo": 2,
+   "modulo_nombre": "La contabilidad",
+   "tema": "Concepto",
+   "prioridad": "poco",
+   "modelos": [],
+   "pregunta": "Según Fowler Newton, la contabilidad es una…",
+   "opciones": [
+    "Disciplina técnica",
+    "Ciencia exacta",
+    "Rama del derecho"
+   ],
+   "correcta": 0,
+   "explicacion": "Disciplina técnica que procesa datos sobre el patrimonio y produce información."
+  },
+  {
+   "id": 56,
+   "modulo": 2,
+   "modulo_nombre": "La contabilidad",
+   "tema": "Objetivos",
+   "prioridad": "clase",
+   "modelos": [],
+   "pregunta": "¿Para qué sirve la información contable? (objetivo)",
+   "opciones": [
+    "Tomar decisiones y vigilar recursos y obligaciones",
+    "Solo pagar impuestos",
+    "Solo para el Estado"
+   ],
+   "correcta": 0,
+   "explicacion": "Produce información para tomar decisiones y para la vigilancia de sus recursos y obligaciones. Lo preguntaron en clase."
+  },
+  {
+   "id": 57,
+   "modulo": 2,
+   "modulo_nombre": "La contabilidad",
+   "tema": "Objetivos",
+   "prioridad": "clase",
+   "modelos": [],
+   "pregunta": "Según el uso, la información contable puede ser…",
+   "opciones": [
+    "Externa o interna",
+    "Pasada o futura",
+    "Formal o no formal"
+   ],
+   "correcta": 0,
+   "explicacion": "Según el uso: externo (terceros) o interno (dirección). Lo preguntaron en clase."
+  },
+  {
+   "id": 58,
+   "modulo": 2,
+   "modulo_nombre": "La contabilidad",
+   "tema": "Objetivos",
+   "prioridad": "clase",
+   "modelos": [],
+   "pregunta": "Según el tiempo, la información contable es del…",
+   "opciones": [
+    "Pasado, presente y futuro",
+    "Solo del pasado",
+    "Solo del presente"
+   ],
+   "correcta": 0,
+   "explicacion": "Según el tiempo: información del pasado, presente y futuro. Lo preguntaron en clase."
+  },
+  {
+   "id": 59,
+   "modulo": 2,
+   "modulo_nombre": "La contabilidad",
+   "tema": "Sistema contable",
+   "prioridad": "clase",
+   "modelos": [],
+   "pregunta": "¿Qué hace el sistema contable?",
+   "opciones": [
+    "Recibe datos → los procesa → elabora informes",
+    "Solo guarda facturas",
+    "Solo paga deudas"
+   ],
+   "correcta": 0,
+   "explicacion": "Recibe y almacena datos → los procesa → elabora informes."
+  },
+  {
+   "id": 60,
+   "modulo": 2,
+   "modulo_nombre": "La contabilidad",
+   "tema": "Sistema contable",
+   "prioridad": "clase",
+   "modelos": [],
+   "pregunta": "¿Cuál es un componente del sistema contable?",
+   "opciones": [
+    "Medios de registración",
+    "Los clientes",
+    "El precio de venta"
+   ],
+   "correcta": 0,
+   "explicacion": "Componentes: medios de registración, cuentas, registros, métodos de trabajo, archivos y normas contables. Lo preguntaron en clase."
+  },
+  {
+   "id": 61,
+   "modulo": 2,
+   "modulo_nombre": "La contabilidad",
+   "tema": "Sistema contable",
+   "prioridad": "clase",
+   "modelos": [],
+   "pregunta": "¿Cuál NO es componente del sistema contable?",
+   "opciones": [
+    "Los proveedores",
+    "Las cuentas",
+    "Las normas contables"
+   ],
+   "correcta": 0,
+   "explicacion": "Componentes: medios de registración, cuentas, registros, métodos de trabajo, archivos y normas contables."
+  },
+  {
+   "id": 62,
+   "modulo": 3,
+   "modulo_nombre": "Información contable",
+   "tema": "Informes",
+   "prioridad": "poco",
+   "modelos": [],
+   "pregunta": "Los informes puros (estados contables) son…",
+   "opciones": [
+    "Obligatorios, de uso externo",
+    "Opcionales, de uso interno",
+    "Solo para la dirección"
+   ],
+   "correcta": 0,
+   "explicacion": "Informes puros: obligatorios, uso externo. De gestión: uso interno."
+  },
+  {
+   "id": 63,
+   "modulo": 3,
+   "modulo_nombre": "Información contable",
+   "tema": "Informes",
+   "prioridad": "clase",
+   "modelos": [],
+   "pregunta": "Los informes de gestión…",
+   "opciones": [
+    "No son obligatorios, uso interno",
+    "Son obligatorios, uso externo",
+    "Van a la AFIP"
+   ],
+   "correcta": 0,
+   "explicacion": "Informes de gestión (costos, producción): no obligatorios, para uso interno."
+  },
+  {
+   "id": 64,
+   "modulo": 3,
+   "modulo_nombre": "Información contable",
+   "tema": "Usuarios",
+   "prioridad": "poco",
+   "modelos": [],
+   "pregunta": "¿Cuál es un usuario externo?",
+   "opciones": [
+    "Bancos",
+    "Gerentes",
+    "Directores"
+   ],
+   "correcta": 0,
+   "explicacion": "Externos: inversores, acreedores, bancos, clientes, Estado, entes de control, empleados."
+  },
+  {
+   "id": 65,
+   "modulo": 3,
+   "modulo_nombre": "Información contable",
+   "tema": "Usuarios",
+   "prioridad": "poco",
+   "modelos": [],
+   "pregunta": "¿Cuál es un usuario interno?",
+   "opciones": [
+    "Síndicos",
+    "Bancos",
+    "El Estado"
+   ],
+   "correcta": 0,
+   "explicacion": "Internos: socios, directores, gerentes, auditores, síndicos, empleados."
+  },
+  {
+   "id": 66,
+   "modulo": 3,
+   "modulo_nombre": "Información contable",
+   "tema": "Estados contables",
+   "prioridad": "tomada",
+   "modelos": [
+    "5"
+   ],
+   "pregunta": "Un estado contable estático muestra…",
+   "opciones": [
+    "La situación a un momento",
+    "Los cambios en un período",
+    "Solo los resultados"
+   ],
+   "correcta": 0,
+   "explicacion": "Estáticos: situación a un momento (Estado de Situación Patrimonial)."
+  },
+  {
+   "id": 67,
+   "modulo": 3,
+   "modulo_nombre": "Información contable",
+   "tema": "Estados contables",
+   "prioridad": "tomada",
+   "modelos": [
+    "4"
+   ],
+   "pregunta": "Un estado contable dinámico muestra…",
+   "opciones": [
+    "Situación inicial, cambios y cierre",
+    "La situación a una fecha",
+    "La lista de cuentas"
+   ],
+   "correcta": 0,
+   "explicacion": "Dinámicos o evolutivos: situación inicial, cambios y cierre (Estado de Evolución del PN)."
+  },
+  {
+   "id": 68,
+   "modulo": 3,
+   "modulo_nombre": "Información contable",
+   "tema": "Estados contables",
+   "prioridad": "tomada",
+   "modelos": [
+    "5"
+   ],
+   "pregunta": "Ejemplo de estado estático:",
+   "opciones": [
+    "Estado de Situación Patrimonial",
+    "Estado de Evolución del PN",
+    "Estado de Resultados"
+   ],
+   "correcta": 0,
+   "explicacion": "El de Situación Patrimonial muestra la foto a una fecha."
+  },
+  {
+   "id": 69,
+   "modulo": 3,
+   "modulo_nombre": "Información contable",
+   "tema": "Estados contables",
+   "prioridad": "tomada",
+   "modelos": [
+    "4"
+   ],
+   "pregunta": "Ejemplo de estado dinámico:",
+   "opciones": [
+    "Estado de Evolución del PN",
+    "Estado de Situación Patrimonial",
+    "Plan de cuentas"
+   ],
+   "correcta": 0,
+   "explicacion": "El de Evolución del PN muestra inicio, cambios y cierre."
+  },
+  {
+   "id": 70,
+   "modulo": 3,
+   "modulo_nombre": "Información contable",
+   "tema": "Estados básicos",
+   "prioridad": "clase",
+   "modelos": [],
+   "pregunta": "¿Cuántos estados contables básicos hay?",
+   "opciones": [
+    "4",
+    "2",
+    "7"
+   ],
+   "correcta": 0,
+   "explicacion": "Situación patrimonial · Resultados · Evolución del PN · Flujo de efectivo (+ información complementaria). Lo preguntaron en clase."
+  },
+  {
+   "id": 71,
+   "modulo": 3,
+   "modulo_nombre": "Información contable",
+   "tema": "Estados básicos",
+   "prioridad": "clase",
+   "modelos": [],
+   "pregunta": "El Estado de Situación Patrimonial muestra…",
+   "opciones": [
+    "A = P + PN",
+    "RP y RN",
+    "Solo el efectivo"
+   ],
+   "correcta": 0,
+   "explicacion": "Situación patrimonial (A = P + PN)."
+  },
+  {
+   "id": 72,
+   "modulo": 3,
+   "modulo_nombre": "Información contable",
+   "tema": "Estados básicos",
+   "prioridad": "clase",
+   "modelos": [],
+   "pregunta": "El Estado de Resultados muestra…",
+   "opciones": [
+    "RP y RN",
+    "A = P + PN",
+    "Solo el PN"
+   ],
+   "correcta": 0,
+   "explicacion": "Resultados (RN + RP)."
+  },
+  {
+   "id": 73,
+   "modulo": 3,
+   "modulo_nombre": "Información contable",
+   "tema": "Estados básicos",
+   "prioridad": "clase",
+   "modelos": [],
+   "pregunta": "El Estado de Flujo de Efectivo muestra…",
+   "opciones": [
+    "Cómo varió el efectivo (activo)",
+    "Cómo cambió el PN",
+    "Las deudas"
+   ],
+   "correcta": 0,
+   "explicacion": "Flujo de efectivo (A): cómo varió la plata."
+  },
+  {
+   "id": 74,
+   "modulo": 3,
+   "modulo_nombre": "Información contable",
+   "tema": "Estados básicos",
+   "prioridad": "clase",
+   "modelos": [],
+   "pregunta": "¿Cuál de estos NO es un estado contable básico?",
+   "opciones": [
+    "Libro Diario",
+    "Estado de Resultados",
+    "Estado de Flujo de Efectivo"
+   ],
+   "correcta": 0,
+   "explicacion": "Los 4 básicos: Situación patrimonial, Resultados, Evolución del PN y Flujo de efectivo."
+  },
+  {
+   "id": 75,
+   "modulo": 3,
+   "modulo_nombre": "Información contable",
+   "tema": "PCGA",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Principio de ente:",
+   "opciones": [
+    "El ente es distinto de su dueño",
+    "Todo en la misma moneda",
+    "El ente sigue funcionando"
+   ],
+   "correcta": 0,
+   "explicacion": "Ente: el ente es distinto de su dueño (el dueño es un tercero)."
+  },
+  {
+   "id": 76,
+   "modulo": 3,
+   "modulo_nombre": "Información contable",
+   "tema": "PCGA",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Principio de bienes económicos:",
+   "opciones": [
+    "Solo se registra lo que tiene valor en dinero",
+    "Todo se registra al costo",
+    "Solo se registran bienes materiales"
+   ],
+   "correcta": 0,
+   "explicacion": "Bienes económicos: sólo se registra lo que tiene valor en dinero (material o inmaterial)."
+  },
+  {
+   "id": 77,
+   "modulo": 3,
+   "modulo_nombre": "Información contable",
+   "tema": "PCGA",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Principio de moneda de cuenta:",
+   "opciones": [
+    "Todo en una misma moneda",
+    "Todo en dólares",
+    "Cada cuenta en su moneda"
+   ],
+   "correcta": 0,
+   "explicacion": "Moneda de cuenta: todo en una misma moneda (si no es estable, se ajusta)."
+  },
+  {
+   "id": 78,
+   "modulo": 3,
+   "modulo_nombre": "Información contable",
+   "tema": "PCGA",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Principio de empresa en marcha:",
+   "opciones": [
+    "Se supone que el ente sigue funcionando",
+    "El ente cierra cada año",
+    "El dueño es un tercero"
+   ],
+   "correcta": 0,
+   "explicacion": "Empresa en marcha: se supone que el ente sigue funcionando."
+  },
+  {
+   "id": 79,
+   "modulo": 3,
+   "modulo_nombre": "Información contable",
+   "tema": "PCGA",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Principio de ejercicio:",
+   "opciones": [
+    "Resultados en períodos de igual duración",
+    "Un ejercicio por cada venta",
+    "Todo se mide al cerrar el ente"
+   ],
+   "correcta": 0,
+   "explicacion": "Ejercicio: resultados medidos en períodos de igual duración."
+  },
+  {
+   "id": 80,
+   "modulo": 3,
+   "modulo_nombre": "Información contable",
+   "tema": "PCGA",
+   "prioridad": "tomada",
+   "modelos": [
+    "6"
+   ],
+   "pregunta": "Principio de devengado:",
+   "opciones": [
+    "Los resultados van al ejercicio que corresponden, cobrados o no",
+    "Solo se registra lo cobrado",
+    "Solo se registra lo pagado"
+   ],
+   "correcta": 0,
+   "explicacion": "Devengado: las variaciones que forman el resultado son las que corresponden al ejercicio, se hayan cobrado o pagado o no."
+  },
+  {
+   "id": 81,
+   "modulo": 3,
+   "modulo_nombre": "Información contable",
+   "tema": "PCGA",
+   "prioridad": "tomada",
+   "modelos": [
+    "3"
+   ],
+   "pregunta": "Principio de realización:",
+   "opciones": [
+    "Resultado cuando la operación está perfeccionada",
+    "Resultado cuando se cobra",
+    "Resultado cuando se firma el pedido"
+   ],
+   "correcta": 0,
+   "explicacion": "Realización: el resultado se reconoce cuando la operación está perfeccionada (legal o comercialmente) y se evaluaron sus riesgos."
+  },
+  {
+   "id": 82,
+   "modulo": 3,
+   "modulo_nombre": "Información contable",
+   "tema": "PCGA",
+   "prioridad": "tomada",
+   "modelos": [
+    "6"
+   ],
+   "pregunta": "La luz de octubre que pagás en noviembre es gasto de…",
+   "opciones": [
+    "Octubre",
+    "Noviembre",
+    "Diciembre"
+   ],
+   "correcta": 0,
+   "explicacion": "Por devengado: va al período en que se consumió."
+  },
+  {
+   "id": 83,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Cuenta",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "¿Qué es una cuenta?",
+   "opciones": [
+    "“Cajita” donde se anotan aumentos y disminuciones de un mismo tipo",
+    "Un comprobante de venta",
+    "Un libro obligatorio"
+   ],
+   "correcta": 0,
+   "explicacion": "Cuenta: “cajita” con nombre donde se anotan aumentos y disminuciones de elementos del mismo tipo."
+  },
+  {
+   "id": 84,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Cuenta",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Los elementos de una cuenta son…",
+   "opciones": [
+    "Denominación, parte descriptiva y cuantitativa",
+    "Debe, haber y fecha",
+    "Activo, pasivo y PN"
+   ],
+   "correcta": 0,
+   "explicacion": "Elementos: denominación, parte descriptiva y parte cuantitativa."
+  },
+  {
+   "id": 85,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Clasificación",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Por su naturaleza, las cuentas regularizadoras están dentro de las…",
+   "opciones": [
+    "Patrimoniales",
+    "De resultado",
+    "De movimiento"
+   ],
+   "correcta": 0,
+   "explicacion": "Las de ajuste de valuación o regularizadoras son patrimoniales: ajustan activo, pasivo o PN."
+  },
+  {
+   "id": 86,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Clasificación",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Las cuentas de ajuste de valuación (regularizadoras)…",
+   "opciones": [
+    "Corrigen otra cuenta y funcionan al revés",
+    "Se cancelan al cierre",
+    "Quedan siempre en cero"
+   ],
+   "correcta": 0,
+   "explicacion": "Corrigen otra cuenta y funcionan al revés: Previsión para incobrables, Intereses a devengar."
+  },
+  {
+   "id": 87,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Clasificación",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "¿Cuál es una cuenta regularizadora?",
+   "opciones": [
+    "Previsión para incobrables",
+    "Caja",
+    "Ventas"
+   ],
+   "correcta": 0,
+   "explicacion": "Ejemplos: Previsión para incobrables, Intereses a devengar."
+  },
+  {
+   "id": 88,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Clasificación",
+   "prioridad": "tomada",
+   "modelos": [
+    "6"
+   ],
+   "pregunta": "¿Qué son las cuentas de resultado?",
+   "opciones": [
+    "Muestran las causas del resultado y se cancelan al cierre",
+    "Muestran lo que tiene el ente",
+    "Quedan siempre en cero"
+   ],
+   "correcta": 0,
+   "explicacion": "De resultado (RP y RN): muestran las causas del resultado y se cancelan al cierre."
+  },
+  {
+   "id": 89,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Clasificación",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Las cuentas de movimiento (transitorias)…",
+   "opciones": [
+    "Quedan en cero",
+    "Su saldo sigue al año siguiente",
+    "Son de resultado positivo"
+   ],
+   "correcta": 0,
+   "explicacion": "De movimiento: transitorias, quedan en cero. Ej.: Compras pasa su saldo a Mercaderías."
+  },
+  {
+   "id": 90,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Clasificación",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "¿Cuál es una cuenta de movimiento?",
+   "opciones": [
+    "Compras",
+    "Capital social",
+    "Proveedores"
+   ],
+   "correcta": 0,
+   "explicacion": "Compras = 100 → pasa a Mercaderías = 100 y Compras queda en 0."
+  },
+  {
+   "id": 91,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Clasificación",
+   "prioridad": "tomada",
+   "modelos": [
+    "2"
+   ],
+   "pregunta": "Las cuentas cancelables…",
+   "opciones": [
+    "Pasan su saldo a otra al cierre",
+    "Mantienen su saldo",
+    "Son solo de activo"
+   ],
+   "correcta": 0,
+   "explicacion": "Cancelables (de resultado y de movimiento): pasan su saldo a otra al cierre."
+  },
+  {
+   "id": 92,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Clasificación",
+   "prioridad": "tomada",
+   "modelos": [
+    "2"
+   ],
+   "pregunta": "Las cuentas permanentes…",
+   "opciones": [
+    "Mantienen su saldo al año siguiente",
+    "Se cancelan al cierre",
+    "Quedan en cero"
+   ],
+   "correcta": 0,
+   "explicacion": "Permanentes (patrimoniales): su saldo sigue."
+  },
+  {
+   "id": 93,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Clasificación",
+   "prioridad": "tomada",
+   "modelos": [
+    "2"
+   ],
+   "pregunta": "¿Cuál es una cuenta cancelable?",
+   "opciones": [
+    "Sueldos",
+    "Caja",
+    "Capital"
+   ],
+   "correcta": 0,
+   "explicacion": "Cancelables: Compras, Sueldos, Ventas, CMV."
+  },
+  {
+   "id": 94,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Clasificación",
+   "prioridad": "tomada",
+   "modelos": [
+    "2"
+   ],
+   "pregunta": "¿Cuál es una cuenta permanente?",
+   "opciones": [
+    "Instalaciones",
+    "Ventas",
+    "CMV"
+   ],
+   "correcta": 0,
+   "explicacion": "Permanentes: Proveedores, Instalaciones, Caja, Capital."
+  },
+  {
+   "id": 95,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Clasificación",
+   "prioridad": "tomada",
+   "modelos": [
+    "2"
+   ],
+   "pregunta": "Las cuentas permanentes son las…",
+   "opciones": [
+    "Patrimoniales",
+    "De resultado",
+    "De movimiento"
+   ],
+   "correcta": 0,
+   "explicacion": "Permanentes = cuentas patrimoniales. Cancelables = de resultado y de movimiento."
+  },
+  {
+   "id": 96,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Clasificación",
+   "prioridad": "poco",
+   "modelos": [],
+   "pregunta": "Por su saldo, Capital e Inmuebles son cuentas…",
+   "opciones": [
+    "Acumulativas",
+    "Residuales",
+    "De movimiento"
+   ],
+   "correcta": 0,
+   "explicacion": "Acumulativas: Capital, Inmuebles. Residuales: Caja, Deudores por ventas, Mercaderías."
+  },
+  {
+   "id": 97,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Clasificación",
+   "prioridad": "poco",
+   "modelos": [],
+   "pregunta": "Por su saldo, Caja es una cuenta…",
+   "opciones": [
+    "Residual",
+    "Acumulativa",
+    "Regularizadora"
+   ],
+   "correcta": 0,
+   "explicacion": "Residuales: Caja, Deudores por ventas, Mercaderías."
+  },
+  {
+   "id": 98,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Debe y Haber",
+   "prioridad": "tomada",
+   "modelos": [
+    "2"
+   ],
+   "pregunta": "Las cuentas de activo aumentan por el…",
+   "opciones": [
+    "Debe",
+    "Haber",
+    "Saldo"
+   ],
+   "correcta": 0,
+   "explicacion": "Activo y resultado negativo (lado izquierdo) aumentan por el Debe."
+  },
+  {
+   "id": 99,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Debe y Haber",
+   "prioridad": "tomada",
+   "modelos": [
+    "2"
+   ],
+   "pregunta": "Las cuentas de pasivo aumentan por el…",
+   "opciones": [
+    "Haber",
+    "Debe",
+    "Saldo"
+   ],
+   "correcta": 0,
+   "explicacion": "Pasivo, PN y resultado positivo (lado derecho) aumentan por el Haber."
+  },
+  {
+   "id": 100,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Debe y Haber",
+   "prioridad": "tomada",
+   "modelos": [
+    "2"
+   ],
+   "pregunta": "Los gastos y pérdidas aumentan por el…",
+   "opciones": [
+    "Debe",
+    "Haber",
+    "Ninguno"
+   ],
+   "correcta": 0,
+   "explicacion": "Resultado negativo está del lado izquierdo, como el activo: aumenta por el Debe."
+  },
+  {
+   "id": 101,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Debe y Haber",
+   "prioridad": "tomada",
+   "modelos": [
+    "2"
+   ],
+   "pregunta": "Las cuentas de activo tienen saldo…",
+   "opciones": [
+    "Deudor",
+    "Acreedor",
+    "Cero"
+   ],
+   "correcta": 0,
+   "explicacion": "Activo y resultado negativo: saldo deudor."
+  },
+  {
+   "id": 102,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Debe y Haber",
+   "prioridad": "tomada",
+   "modelos": [
+    "2"
+   ],
+   "pregunta": "Las cuentas de pasivo tienen saldo…",
+   "opciones": [
+    "Acreedor",
+    "Deudor",
+    "Cero"
+   ],
+   "correcta": 0,
+   "explicacion": "Pasivo, PN y resultado positivo: saldo acreedor."
+  },
+  {
+   "id": 103,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Debe y Haber",
+   "prioridad": "tomada",
+   "modelos": [
+    "2"
+   ],
+   "pregunta": "Las ganancias tienen saldo…",
+   "opciones": [
+    "Acreedor",
+    "Deudor",
+    "Cero"
+   ],
+   "correcta": 0,
+   "explicacion": "Resultado positivo: lado derecho, saldo acreedor."
+  },
+  {
+   "id": 104,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Debe y Haber",
+   "prioridad": "tomada",
+   "modelos": [
+    "2"
+   ],
+   "pregunta": "Los gastos tienen saldo…",
+   "opciones": [
+    "Deudor",
+    "Acreedor",
+    "Cero"
+   ],
+   "correcta": 0,
+   "explicacion": "Resultado negativo: lado izquierdo, saldo deudor."
+  },
+  {
+   "id": 105,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Debe y Haber",
+   "prioridad": "tomada",
+   "modelos": [
+    "2"
+   ],
+   "pregunta": "Las cuentas de PN disminuyen por el…",
+   "opciones": [
+    "Debe",
+    "Haber",
+    "Saldo"
+   ],
+   "correcta": 0,
+   "explicacion": "PN aumenta por el Haber y disminuye por el Debe."
+  },
+  {
+   "id": 106,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Debe y Haber",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Si anotamos una cuenta en el Debe, decimos que se…",
+   "opciones": [
+    "Debita",
+    "Acredita",
+    "Salda"
+   ],
+   "correcta": 0,
+   "explicacion": "Debe = se debita. Haber = se acredita."
+  },
+  {
+   "id": 107,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Debe y Haber",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Si anotamos una cuenta en el Haber, decimos que se…",
+   "opciones": [
+    "Acredita",
+    "Debita",
+    "Salda"
+   ],
+   "correcta": 0,
+   "explicacion": "Haber = se acredita."
+  },
+  {
+   "id": 108,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Debe y Haber",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Si el Debe es igual al Haber, la cuenta está…",
+   "opciones": [
+    "Saldada",
+    "Debitada",
+    "Acreditada"
+   ],
+   "correcta": 0,
+   "explicacion": "Debe = Haber → la cuenta está saldada."
+  },
+  {
+   "id": 109,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Partida doble",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "El método de registración se llama…",
+   "opciones": [
+    "Partida doble",
+    "Partida simple",
+    "Método global"
+   ],
+   "correcta": 0,
+   "explicacion": "Partida doble: como mínimo 2 cuentas y el asiento tiene que balancear."
+  },
+  {
+   "id": 110,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Partida doble",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "En la partida doble, cada asiento tiene como mínimo…",
+   "opciones": [
+    "2 cuentas",
+    "1 cuenta",
+    "3 cuentas"
+   ],
+   "correcta": 0,
+   "explicacion": "Mínimo 2 cuentas; Debe = Haber."
+  },
+  {
+   "id": 111,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Partida doble",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "En la partida doble, quien recibe es…",
+   "opciones": [
+    "Deudor",
+    "Acreedor",
+    "Saldado"
+   ],
+   "correcta": 0,
+   "explicacion": "Quien recibe es deudor y quien entrega es acreedor."
+  },
+  {
+   "id": 112,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Partida doble",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "En todo asiento…",
+   "opciones": [
+    "Debe = Haber",
+    "Debe > Haber",
+    "Haber > Debe"
+   ],
+   "correcta": 0,
+   "explicacion": "El asiento tiene que balancear: Debe = Haber."
+  },
+  {
+   "id": 113,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Plan de cuentas",
+   "prioridad": "tomada",
+   "modelos": [
+    "7"
+   ],
+   "pregunta": "¿Qué es el plan de cuentas?",
+   "opciones": [
+    "Conjunto ordenado y codificado de las cuentas del ente",
+    "El libro donde se anota todo",
+    "La explicación de cada cuenta"
+   ],
+   "correcta": 0,
+   "explicacion": "Plan de cuentas: conjunto ordenado y codificado de las cuentas que usa el ente."
+  },
+  {
+   "id": 114,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Plan de cuentas",
+   "prioridad": "tomada",
+   "modelos": [
+    "7"
+   ],
+   "pregunta": "El plan de cuentas debe ser…",
+   "opciones": [
+    "Sistemático, flexible, claro y preciso",
+    "Rígido y secreto",
+    "Igual para todos los entes"
+   ],
+   "correcta": 0,
+   "explicacion": "Debe ser sistemático, flexible, claro y preciso."
+  },
+  {
+   "id": 115,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Plan de cuentas",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "¿Qué agrega el manual de cuentas al plan?",
+   "opciones": [
+    "Cuándo se debita, se acredita y qué es el saldo",
+    "Los códigos de cada cuenta",
+    "Las facturas del mes"
+   ],
+   "correcta": 0,
+   "explicacion": "Manual de cuentas: el plan + cuándo se debita, se acredita y qué significa el saldo."
+  },
+  {
+   "id": 116,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Registros",
+   "prioridad": "tomada",
+   "modelos": [
+    "2"
+   ],
+   "pregunta": "El Mayor es un registro…",
+   "opciones": [
+    "Sistemático (por cuenta)",
+    "Cronológico (por fecha)",
+    "No contable"
+   ],
+   "correcta": 0,
+   "explicacion": "Sistemáticos: Mayor y Submayores, registran por cuenta."
+  },
+  {
+   "id": 117,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Registros",
+   "prioridad": "tomada",
+   "modelos": [
+    "7"
+   ],
+   "pregunta": "El Diario es un registro…",
+   "opciones": [
+    "Cronológico",
+    "Sistemático",
+    "Opcional"
+   ],
+   "correcta": 0,
+   "explicacion": "Cronológicos: Diario y Subdiarios."
+  },
+  {
+   "id": 118,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Registros",
+   "prioridad": "tomada",
+   "modelos": [
+    "7"
+   ],
+   "pregunta": "¿Cuáles son los libros obligatorios?",
+   "opciones": [
+    "Diario e Inventario y Balances",
+    "Mayor y Submayores",
+    "Subdiarios"
+   ],
+   "correcta": 0,
+   "explicacion": "Obligatorios: Diario e Inventario y Balances. No obligatorios: Mayor, Submayores, Subdiarios."
+  },
+  {
+   "id": 119,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Registros",
+   "prioridad": "tomada",
+   "modelos": [
+    "7"
+   ],
+   "pregunta": "El Mayor es un libro…",
+   "opciones": [
+    "No obligatorio",
+    "Obligatorio",
+    "Prohibido"
+   ],
+   "correcta": 0,
+   "explicacion": "No obligatorios: Mayor, Submayores, Subdiarios."
+  },
+  {
+   "id": 120,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Mayorizar",
+   "prioridad": "tomada",
+   "modelos": [
+    "5"
+   ],
+   "pregunta": "¿Qué es mayorizar?",
+   "opciones": [
+    "Pasar cada importe del Diario a su cuenta",
+    "Hacer el balance final",
+    "Cerrar las cuentas de resultado"
+   ],
+   "correcta": 0,
+   "explicacion": "Mayorizar: pasar cada importe del Diario al Debe o Haber de su cuenta, calcular el saldo y decir qué representa."
+  },
+  {
+   "id": 121,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Mayorizar",
+   "prioridad": "tomada",
+   "modelos": [
+    "6"
+   ],
+   "pregunta": "Banco con saldo deudor representa…",
+   "opciones": [
+    "El dinero disponible en la cuenta",
+    "Lo que le debemos al banco",
+    "Los cheques emitidos"
+   ],
+   "correcta": 0,
+   "explicacion": "Ej. del resumen: Banco con saldo deudor = dinero disponible en la cuenta."
+  },
+  {
+   "id": 122,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Ley",
+   "prioridad": "poco",
+   "modelos": [],
+   "pregunta": "¿Qué está prohibido en los libros?",
+   "opciones": [
+    "Tachar o dejar blancos",
+    "Usar moneda nacional",
+    "Rubricarlos"
+   ],
+   "correcta": 0,
+   "explicacion": "Prohibido tachar, raspar, dejar blancos o arrancar hojas."
+  },
+  {
+   "id": 123,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Ley",
+   "prioridad": "poco",
+   "modelos": [],
+   "pregunta": "Un error en los libros se corrige…",
+   "opciones": [
+    "Con un nuevo asiento",
+    "Tachando",
+    "Arrancando la hoja"
+   ],
+   "correcta": 0,
+   "explicacion": "Los errores se corrigen con un nuevo asiento."
+  },
+  {
+   "id": 124,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Ley",
+   "prioridad": "poco",
+   "modelos": [],
+   "pregunta": "¿Cuántos años se conservan los libros?",
+   "opciones": [
+    "10",
+    "2",
+    "5"
+   ],
+   "correcta": 0,
+   "explicacion": "Se conservan 10 años y sirven de prueba en juicio."
+  },
+  {
+   "id": 125,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Secuencia",
+   "prioridad": "poco",
+   "modelos": [],
+   "pregunta": "¿Qué va después del Diario?",
+   "opciones": [
+    "Mayor",
+    "Comprobante",
+    "Estados contables"
+   ],
+   "correcta": 0,
+   "explicacion": "Comprobante → Diario → Mayor → Balance de sumas y saldos → Estados contables."
+  },
+  {
+   "id": 126,
+   "modulo": 4,
+   "modulo_nombre": "Las cuentas",
+   "tema": "Secuencia",
+   "prioridad": "poco",
+   "modelos": [],
+   "pregunta": "¿Con qué empieza la secuencia contable?",
+   "opciones": [
+    "Comprobante",
+    "Diario",
+    "Balance de sumas y saldos"
+   ],
+   "correcta": 0,
+   "explicacion": "Todo empieza con el comprobante."
+  },
+  {
+   "id": 127,
+   "modulo": 5,
+   "modulo_nombre": "Ciclos y sociedades",
+   "tema": "Ciclos",
+   "prioridad": "tomada",
+   "modelos": [
+    "7"
+   ],
+   "pregunta": "El ciclo operativo son…",
+   "opciones": [
+    "Las operaciones habituales del negocio",
+    "Los pasos de registración",
+    "Los estados contables"
+   ],
+   "correcta": 0,
+   "explicacion": "Ciclo operativo: comprar, pagar, producir, vender, cobrar; no depende del ejercicio."
+  },
+  {
+   "id": 128,
+   "modulo": 5,
+   "modulo_nombre": "Ciclos y sociedades",
+   "tema": "Ciclos",
+   "prioridad": "tomada",
+   "modelos": [
+    "7"
+   ],
+   "pregunta": "El ciclo contable va…",
+   "opciones": [
+    "Del comprobante a los estados contables",
+    "De comprar a cobrar",
+    "Del Mayor al Diario"
+   ],
+   "correcta": 0,
+   "explicacion": "Ciclo contable: comprobante → diario → mayor → balance de sumas y saldos → estados contables."
+  },
+  {
+   "id": 129,
+   "modulo": 5,
+   "modulo_nombre": "Ciclos y sociedades",
+   "tema": "Ciclos",
+   "prioridad": "tomada",
+   "modelos": [
+    "7"
+   ],
+   "pregunta": "¿Cuál ciclo NO depende del ejercicio?",
+   "opciones": [
+    "El operativo",
+    "El contable",
+    "Ninguno"
+   ],
+   "correcta": 0,
+   "explicacion": "El ciclo operativo no depende del ejercicio."
+  },
+  {
+   "id": 130,
+   "modulo": 5,
+   "modulo_nombre": "Ciclos y sociedades",
+   "tema": "Aportes",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Un aporte en especie es en…",
+   "opciones": [
+    "Bienes tangibles",
+    "Trabajo personal",
+    "Promesas"
+   ],
+   "correcta": 0,
+   "explicacion": "Especie = bienes tangibles."
+  },
+  {
+   "id": 131,
+   "modulo": 5,
+   "modulo_nombre": "Ciclos y sociedades",
+   "tema": "Aportes",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Los aportes de capital solo pueden ser…",
+   "opciones": [
+    "De dar",
+    "De hacer",
+    "De no hacer"
+   ],
+   "correcta": 0,
+   "explicacion": "Sólo de dar: efectivo, especie, ceder créditos o cancelar deudas que asumió el ente."
+  },
+  {
+   "id": 132,
+   "modulo": 5,
+   "modulo_nombre": "Ciclos y sociedades",
+   "tema": "Aportes",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "¿Cuál NO es una forma válida de aportar?",
+   "opciones": [
+    "Trabajo personal",
+    "Efectivo",
+    "Ceder créditos"
+   ],
+   "correcta": 0,
+   "explicacion": "Solo se aporta “de dar”: efectivo, especie, cediendo créditos o cancelando deudas."
+  },
+  {
+   "id": 133,
+   "modulo": 5,
+   "modulo_nombre": "Ciclos y sociedades",
+   "tema": "Suscribir e integrar",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Suscribir es…",
+   "opciones": [
+    "Prometer el aporte",
+    "Entregar el aporte",
+    "Inscribir la sociedad"
+   ],
+   "correcta": 0,
+   "explicacion": "Suscribir = prometer el aporte. Integrar = entregarlo."
+  },
+  {
+   "id": 134,
+   "modulo": 5,
+   "modulo_nombre": "Ciclos y sociedades",
+   "tema": "Suscribir e integrar",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Integrar es…",
+   "opciones": [
+    "Entregar el aporte",
+    "Prometer el aporte",
+    "Repartir ganancias"
+   ],
+   "correcta": 0,
+   "explicacion": "Integrar = entregar lo prometido."
+  },
+  {
+   "id": 135,
+   "modulo": 5,
+   "modulo_nombre": "Ciclos y sociedades",
+   "tema": "Suscribir e integrar",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Al constituir, el efectivo se integra como mínimo un…",
+   "opciones": [
+    "25 %",
+    "50 %",
+    "100 %"
+   ],
+   "correcta": 0,
+   "explicacion": "Efectivo mínimo 25 % al constituir; el resto en 2 años."
+  },
+  {
+   "id": 136,
+   "modulo": 5,
+   "modulo_nombre": "Ciclos y sociedades",
+   "tema": "Suscribir e integrar",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Al constituir, los aportes en especie se integran…",
+   "opciones": [
+    "100 %",
+    "25 %",
+    "50 %"
+   ],
+   "correcta": 0,
+   "explicacion": "La especie se integra 100 % al constituir."
+  },
+  {
+   "id": 137,
+   "modulo": 5,
+   "modulo_nombre": "Ciclos y sociedades",
+   "tema": "Suscribir e integrar",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "El resto del efectivo se integra en un plazo de…",
+   "opciones": [
+    "2 años",
+    "5 años",
+    "6 meses"
+   ],
+   "correcta": 0,
+   "explicacion": "El resto en 2 años."
+  },
+  {
+   "id": 138,
+   "modulo": 5,
+   "modulo_nombre": "Ciclos y sociedades",
+   "tema": "Suscribir e integrar",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "El efectivo integrado al constituir se deposita en…",
+   "opciones": [
+    "Una cuenta especial del Banco Nación",
+    "La caja de la empresa",
+    "Cualquier banco privado"
+   ],
+   "correcta": 0,
+   "explicacion": "Se deposita en una cuenta especial del Banco Nación."
+  },
+  {
+   "id": 139,
+   "modulo": 5,
+   "modulo_nombre": "Ciclos y sociedades",
+   "tema": "Suscribir e integrar",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "La S.A.U. integra…",
+   "opciones": [
+    "Todo en el acto",
+    "El 25 %",
+    "El 50 %"
+   ],
+   "correcta": 0,
+   "explicacion": "La S.A.U. integra todo en el acto."
+  },
+  {
+   "id": 140,
+   "modulo": 5,
+   "modulo_nombre": "Ciclos y sociedades",
+   "tema": "S.A. y S.R.L.",
+   "prioridad": "clase",
+   "modelos": [],
+   "pregunta": "¿Cómo está representado el capital de una S.A.?",
+   "opciones": [
+    "En acciones",
+    "En cuotas",
+    "En partes de interés"
+   ],
+   "correcta": 0,
+   "explicacion": "S.A.: acciones de igual valor (N° × valor nominal). Posible pregunta de parcial."
+  },
+  {
+   "id": 141,
+   "modulo": 5,
+   "modulo_nombre": "Ciclos y sociedades",
+   "tema": "S.A. y S.R.L.",
+   "prioridad": "clase",
+   "modelos": [],
+   "pregunta": "¿Cómo está representado el capital de una S.R.L.?",
+   "opciones": [
+    "En cuotas de $ 10 o múltiplos",
+    "En acciones",
+    "En pagarés"
+   ],
+   "correcta": 0,
+   "explicacion": "S.R.L.: cuotas de $ 10 o múltiplos. Posible pregunta de parcial."
+  },
+  {
+   "id": 142,
+   "modulo": 5,
+   "modulo_nombre": "Ciclos y sociedades",
+   "tema": "S.A. y S.R.L.",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "El capital de una S.A. es…",
+   "opciones": [
+    "N° de acciones × valor nominal",
+    "N° de socios × $ 10",
+    "Lo que haya en caja"
+   ],
+   "correcta": 0,
+   "explicacion": "Acciones de igual valor: N° × V.N."
+  },
+  {
+   "id": 143,
+   "modulo": 5,
+   "modulo_nombre": "Ciclos y sociedades",
+   "tema": "S.A. y S.R.L.",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "¿Cuántos socios puede tener como máximo una S.R.L.?",
+   "opciones": [
+    "50",
+    "Ilimitados",
+    "10"
+   ],
+   "correcta": 0,
+   "explicacion": "S.R.L.: hasta 50 socios. S.A.: ilimitado."
+  },
+  {
+   "id": 144,
+   "modulo": 5,
+   "modulo_nombre": "Ciclos y sociedades",
+   "tema": "S.A. y S.R.L.",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "¿Cuántos socios puede tener una S.A.?",
+   "opciones": [
+    "Ilimitados",
+    "Hasta 50",
+    "Solo 1"
+   ],
+   "correcta": 0,
+   "explicacion": "S.A.: número de socios ilimitado."
+  },
+  {
+   "id": 145,
+   "modulo": 5,
+   "modulo_nombre": "Ciclos y sociedades",
+   "tema": "S.A. y S.R.L.",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "El marco legal de una S.A. es el…",
+   "opciones": [
+    "Estatuto",
+    "Contrato social",
+    "Plan de cuentas"
+   ],
+   "correcta": 0,
+   "explicacion": "S.A.: estatuto. S.R.L.: contrato social."
+  },
+  {
+   "id": 146,
+   "modulo": 5,
+   "modulo_nombre": "Ciclos y sociedades",
+   "tema": "S.A. y S.R.L.",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "El marco legal de una S.R.L. es el…",
+   "opciones": [
+    "Contrato social",
+    "Estatuto",
+    "Manual de cuentas"
+   ],
+   "correcta": 0,
+   "explicacion": "S.R.L.: contrato social."
+  },
+  {
+   "id": 147,
+   "modulo": 5,
+   "modulo_nombre": "Ciclos y sociedades",
+   "tema": "S.A. y S.R.L.",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "¿Qué sociedad tiene una estructura más compleja, con Asamblea?",
+   "opciones": [
+    "S.A.",
+    "S.R.L.",
+    "Sociedad de hecho"
+   ],
+   "correcta": 0,
+   "explicacion": "S.A.: estructura más compleja con Asamblea. S.R.L.: gerentes."
+  },
+  {
+   "id": 148,
+   "modulo": 5,
+   "modulo_nombre": "Ciclos y sociedades",
+   "tema": "Cuentas de constitución",
+   "prioridad": "tomada",
+   "modelos": [
+    "7"
+   ],
+   "pregunta": "En una S.A., Accionistas es una cuenta de…",
+   "opciones": [
+    "Activo",
+    "Pasivo",
+    "Patrimonio neto"
+   ],
+   "correcta": 0,
+   "explicacion": "Accionistas (A): lo que los accionistas todavía deben integrar."
+  },
+  {
+   "id": 149,
+   "modulo": 5,
+   "modulo_nombre": "Ciclos y sociedades",
+   "tema": "Cuentas de constitución",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Acciones a emitir es una cuenta de…",
+   "opciones": [
+    "Patrimonio neto",
+    "Activo",
+    "Pasivo"
+   ],
+   "correcta": 0,
+   "explicacion": "Acciones a emitir (PN) → Acciones en circulación (PN) al inscribirse."
+  },
+  {
+   "id": 150,
+   "modulo": 5,
+   "modulo_nombre": "Ciclos y sociedades",
+   "tema": "Cuentas de constitución",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Socio X cuenta aporte (S.R.L.) es una cuenta de…",
+   "opciones": [
+    "Activo",
+    "Pasivo",
+    "Patrimonio neto"
+   ],
+   "correcta": 0,
+   "explicacion": "Socio X cuenta aporte (A) · Capital social (PN)."
+  },
+  {
+   "id": 151,
+   "modulo": 5,
+   "modulo_nombre": "Ciclos y sociedades",
+   "tema": "Cuentas de constitución",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Si un accionista de una S.A. aporta de más, el excedente va a…",
+   "opciones": [
+    "Acreedores varios (P)",
+    "Capital (PN)",
+    "Accionistas (A)"
+   ],
+   "correcta": 0,
+   "explicacion": "En la S.A., cuando un accionista aporta de más: Acreedores varios (pasivo)."
+  },
+  {
+   "id": 152,
+   "modulo": 5,
+   "modulo_nombre": "Ciclos y sociedades",
+   "tema": "Cuentas de constitución",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Si un socio de una S.R.L. aporta de más, el excedente va a…",
+   "opciones": [
+    "Socio X cuenta particular (P)",
+    "Capital social (PN)",
+    "Socio X cuenta aporte (A)"
+   ],
+   "correcta": 0,
+   "explicacion": "El excedente es pasivo: Socio X cuenta particular."
+  },
+  {
+   "id": 153,
+   "modulo": 5,
+   "modulo_nombre": "Ciclos y sociedades",
+   "tema": "Cuentas de constitución",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Si un socio aporta un bien con deuda (prenda)…",
+   "opciones": [
+    "La sociedad asume la deuda y al socio se le cuenta el neto",
+    "El socio no puede aportarlo",
+    "Se registra solo la deuda"
+   ],
+   "correcta": 0,
+   "explicacion": "La sociedad asume la deuda y al socio se le cuenta el neto."
+  },
+  {
+   "id": 154,
+   "modulo": 5,
+   "modulo_nombre": "Ciclos y sociedades",
+   "tema": "Cuentas de constitución",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "En la S.A., la constitución se registra en 2 pasos:",
+   "opciones": [
+    "Suscripción e integración",
+    "Compra y venta",
+    "Diario y Mayor"
+   ],
+   "correcta": 0,
+   "explicacion": "1- compromiso o suscripción, 2- integración."
+  },
+  {
+   "id": 155,
+   "modulo": 5,
+   "modulo_nombre": "Ciclos y sociedades",
+   "tema": "Asientos de constitución",
+   "prioridad": "tomada",
+   "modelos": [
+    "3",
+    "4"
+   ],
+   "pregunta": "Asiento de suscripción de una S.A.:",
+   "opciones": [
+    "D: Accionistas · H: Acciones a emitir",
+    "D: Caja · H: Accionistas",
+    "D: Acciones a emitir · H: Capital"
+   ],
+   "correcta": 0,
+   "explicacion": "Suscripción S.A.: D Accionistas · H Acciones a emitir. Variación de origen (+A +PN)."
+  },
+  {
+   "id": 156,
+   "modulo": 5,
+   "modulo_nombre": "Ciclos y sociedades",
+   "tema": "Asientos de constitución",
+   "prioridad": "tomada",
+   "modelos": [
+    "1",
+    "2",
+    "7",
+    "8"
+   ],
+   "pregunta": "Asiento de suscripción de una S.R.L.:",
+   "opciones": [
+    "D: Socio X cuenta aporte · H: Capital social",
+    "D: Capital social · H: Caja",
+    "D: Accionistas · H: Acciones a emitir"
+   ],
+   "correcta": 0,
+   "explicacion": "Suscripción S.R.L.: D Socio X cuenta aporte · H Capital social."
+  },
+  {
+   "id": 157,
+   "modulo": 5,
+   "modulo_nombre": "Ciclos y sociedades",
+   "tema": "Asientos de constitución",
+   "prioridad": "tomada",
+   "modelos": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "7",
+    "8"
+   ],
+   "pregunta": "Al integrar en efectivo y bienes, ¿qué cuenta va al Haber?",
+   "opciones": [
+    "Socio X cuenta aporte / Accionistas",
+    "Caja",
+    "Capital social"
+   ],
+   "correcta": 0,
+   "explicacion": "D: Caja, Mercaderías, Rodados… · H: Socio X cuenta aporte / Accionistas. Permutativa."
+  },
+  {
+   "id": 158,
+   "modulo": 5,
+   "modulo_nombre": "Ciclos y sociedades",
+   "tema": "Asientos de constitución",
+   "prioridad": "tomada",
+   "modelos": [
+    "1",
+    "2",
+    "4"
+   ],
+   "pregunta": "Depositar el efectivo en la cuenta especial:",
+   "opciones": [
+    "D: Banco Nación cuenta especial · H: Caja",
+    "D: Caja · H: Banco Nación cuenta especial",
+    "D: Capital · H: Caja"
+   ],
+   "correcta": 0,
+   "explicacion": "Permutativa, sin movimiento."
+  },
+  {
+   "id": 159,
+   "modulo": 5,
+   "modulo_nombre": "Ciclos y sociedades",
+   "tema": "Asientos de constitución",
+   "prioridad": "tomada",
+   "modelos": [
+    "4"
+   ],
+   "pregunta": "Cuando la IGJ aprueba y se entregan las acciones:",
+   "opciones": [
+    "D: Acciones a emitir · H: Acciones en circulación",
+    "D: Accionistas · H: Capital",
+    "D: Caja · H: Acciones a emitir"
+   ],
+   "correcta": 0,
+   "explicacion": "Permutativa del PN."
+  },
+  {
+   "id": 160,
+   "modulo": 5,
+   "modulo_nombre": "Ciclos y sociedades",
+   "tema": "Asientos de constitución",
+   "prioridad": "tomada",
+   "modelos": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "7",
+    "8"
+   ],
+   "pregunta": "Los gastos de escribano e inscripción se debitan en…",
+   "opciones": [
+    "Gastos de organización",
+    "Capital social",
+    "Servicios"
+   ],
+   "correcta": 0,
+   "explicacion": "D: Gastos de organización · H: Acreedores varios (si no se paga) o Caja/Banco."
+  },
+  {
+   "id": 161,
+   "modulo": 5,
+   "modulo_nombre": "Ciclos y sociedades",
+   "tema": "Asientos de constitución",
+   "prioridad": "tomada",
+   "modelos": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "7",
+    "8"
+   ],
+   "pregunta": "Llega la factura del escribano sin pagar: ¿qué va al Haber?",
+   "opciones": [
+    "Acreedores varios",
+    "Proveedores",
+    "Caja"
+   ],
+   "correcta": 0,
+   "explicacion": "Proveedores es solo para mercaderías; el escribano va a Acreedores varios."
+  },
+  {
+   "id": 162,
+   "modulo": 5,
+   "modulo_nombre": "Ciclos y sociedades",
+   "tema": "Asientos de constitución",
+   "prioridad": "tomada",
+   "modelos": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "7",
+    "8"
+   ],
+   "pregunta": "La suscripción del capital es una variación…",
+   "opciones": [
+    "De origen",
+    "Permutativa",
+    "Modificativa"
+   ],
+   "correcta": 0,
+   "explicacion": "La que se produce al constituirse el ente: de origen (+A +PN)."
+  },
+  {
+   "id": 163,
+   "modulo": 6,
+   "modulo_nombre": "Operaciones básicas",
+   "tema": "Compras",
+   "prioridad": "tomada",
+   "modelos": [
+    "7"
+   ],
+   "pregunta": "¿Qué son las compras?",
+   "opciones": [
+    "Adquisición de bienes y servicios que la empresa necesita",
+    "Entrega de bienes a clientes",
+    "Pagos de deudas"
+   ],
+   "correcta": 0,
+   "explicacion": "Compras: adquisición de bienes y servicios que la empresa necesita."
+  },
+  {
+   "id": 164,
+   "modulo": 6,
+   "modulo_nombre": "Operaciones básicas",
+   "tema": "Compras",
+   "prioridad": "tomada",
+   "modelos": [
+    "7"
+   ],
+   "pregunta": "Una compra se registra al…",
+   "opciones": [
+    "Recibir la cosa",
+    "Pagarla",
+    "Pedir cotización"
+   ],
+   "correcta": 0,
+   "explicacion": "Se registra al recibir la cosa."
+  },
+  {
+   "id": 165,
+   "modulo": 6,
+   "modulo_nombre": "Operaciones básicas",
+   "tema": "Compras",
+   "prioridad": "tomada",
+   "modelos": [
+    "7"
+   ],
+   "pregunta": "Valor de incorporación =",
+   "opciones": [
+    "Lista − bonificaciones − intereses + costos necesarios",
+    "Precio de lista",
+    "Lista + intereses"
+   ],
+   "correcta": 0,
+   "explicacion": "Valor de incorporación = precio de lista − bonificaciones − intereses incluidos + costos necesarios (flete)."
+  },
+  {
+   "id": 166,
+   "modulo": 6,
+   "modulo_nombre": "Operaciones básicas",
+   "tema": "Compras",
+   "prioridad": "tomada",
+   "modelos": [
+    "7"
+   ],
+   "pregunta": "El flete de una compra…",
+   "opciones": [
+    "Suma al costo de la mercadería",
+    "Es un gasto",
+    "Se resta del costo"
+   ],
+   "correcta": 0,
+   "explicacion": "Es un costo necesario: suma al valor de incorporación."
+  },
+  {
+   "id": 167,
+   "modulo": 6,
+   "modulo_nombre": "Operaciones básicas",
+   "tema": "Ventas",
+   "prioridad": "tomada",
+   "modelos": [
+    "8"
+   ],
+   "pregunta": "¿Qué son las ventas?",
+   "opciones": [
+    "Entrega de bienes o prestación de servicios",
+    "Adquisición de bienes",
+    "Cobro de deudas"
+   ],
+   "correcta": 0,
+   "explicacion": "Ventas: entrega de bienes o prestación de servicios."
+  },
+  {
+   "id": 168,
+   "modulo": 6,
+   "modulo_nombre": "Operaciones básicas",
+   "tema": "Ventas",
+   "prioridad": "tomada",
+   "modelos": [
+    "8"
+   ],
+   "pregunta": "Una venta se registra al…",
+   "opciones": [
+    "Entregar",
+    "Cobrar",
+    "Recibir el pedido"
+   ],
+   "correcta": 0,
+   "explicacion": "Se registra al entregar, a valor de contado y neto de bonificaciones."
+  },
+  {
+   "id": 169,
+   "modulo": 6,
+   "modulo_nombre": "Operaciones básicas",
+   "tema": "Ventas",
+   "prioridad": "tomada",
+   "modelos": [
+    "8"
+   ],
+   "pregunta": "Una venta se registra a valor…",
+   "opciones": [
+    "De contado, neto de bonificaciones",
+    "De lista con intereses",
+    "De costo"
+   ],
+   "correcta": 0,
+   "explicacion": "A valor de contado y neto de bonificaciones."
+  },
+  {
+   "id": 170,
+   "modulo": 6,
+   "modulo_nombre": "Operaciones básicas",
+   "tema": "Ventas",
+   "prioridad": "tomada",
+   "modelos": [
+    "8"
+   ],
+   "pregunta": "El flete a cargo del vendedor es…",
+   "opciones": [
+    "Gasto",
+    "Mayor valor de la venta",
+    "Activo"
+   ],
+   "correcta": 0,
+   "explicacion": "El flete de una venta a cargo nuestro es gasto."
+  },
+  {
+   "id": 171,
+   "modulo": 6,
+   "modulo_nombre": "Operaciones básicas",
+   "tema": "Bonificación",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Una bonificación es…",
+   "opciones": [
+    "Una rebaja comercial",
+    "Un interés escondido",
+    "Un recargo"
+   ],
+   "correcta": 0,
+   "explicacion": "Bonificación = rebaja comercial."
+  },
+  {
+   "id": 172,
+   "modulo": 6,
+   "modulo_nombre": "Operaciones básicas",
+   "tema": "Bonificación",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "El descuento por pronto pago es…",
+   "opciones": [
+    "Un interés escondido en el precio a plazo",
+    "Una rebaja comercial",
+    "Un gasto bancario"
+   ],
+   "correcta": 0,
+   "explicacion": "Descuento por pronto pago = interés escondido en el precio a plazo."
+  },
+  {
+   "id": 173,
+   "modulo": 6,
+   "modulo_nombre": "Operaciones básicas",
+   "tema": "Bonificación",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "El interés de una venta a plazo…",
+   "opciones": [
+    "Va “a devengar”",
+    "Es parte de la venta",
+    "Es parte del costo"
+   ],
+   "correcta": 0,
+   "explicacion": "El interés no es parte del bien ni de la venta: va “a devengar”."
+  },
+  {
+   "id": 174,
+   "modulo": 6,
+   "modulo_nombre": "Operaciones básicas",
+   "tema": "CMV",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Al vender, el precio va a Ventas y el costo va a…",
+   "opciones": [
+    "CMV",
+    "Mercaderías (Debe)",
+    "Proveedores"
+   ],
+   "correcta": 0,
+   "explicacion": "El precio va a Ventas (RP) y el costo a CMV (RN)."
+  },
+  {
+   "id": 175,
+   "modulo": 6,
+   "modulo_nombre": "Operaciones básicas",
+   "tema": "CMV",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "CMV =",
+   "opciones": [
+    "Unidades vendidas × costo unitario",
+    "Unidades vendidas × precio de venta",
+    "Ventas − compras"
+   ],
+   "correcta": 0,
+   "explicacion": "CMV = unidades vendidas × costo unitario."
+  },
+  {
+   "id": 176,
+   "modulo": 6,
+   "modulo_nombre": "Operaciones básicas",
+   "tema": "CMV",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Costo unitario = 140.000 ÷ 3.500 u. Se venden 2.000 u. ¿CMV?",
+   "opciones": [
+    "80.000",
+    "140.000",
+    "70.000"
+   ],
+   "correcta": 0,
+   "explicacion": "140.000 ÷ 3.500 = $ 40 → 2.000 × 40 = 80.000 (modelo 8)."
+  },
+  {
+   "id": 177,
+   "modulo": 6,
+   "modulo_nombre": "Operaciones básicas",
+   "tema": "CMV",
+   "prioridad": "poco",
+   "modelos": [],
+   "pregunta": "Método global del CMV:",
+   "opciones": [
+    "EI + Compras − EF",
+    "Ventas − Compras",
+    "EF − EI"
+   ],
+   "correcta": 0,
+   "explicacion": "Método global: existencia inicial + compras − existencia final."
+  },
+  {
+   "id": 178,
+   "modulo": 6,
+   "modulo_nombre": "Operaciones básicas",
+   "tema": "CMV",
+   "prioridad": "poco",
+   "modelos": [],
+   "pregunta": "PEPS significa que sale…",
+   "opciones": [
+    "Lo más viejo",
+    "Lo más nuevo",
+    "Al promedio"
+   ],
+   "correcta": 0,
+   "explicacion": "PEPS: sale lo más viejo. UEPS: lo más nuevo. PPP: promedio."
+  },
+  {
+   "id": 179,
+   "modulo": 6,
+   "modulo_nombre": "Operaciones básicas",
+   "tema": "CMV",
+   "prioridad": "poco",
+   "modelos": [],
+   "pregunta": "UEPS significa que sale…",
+   "opciones": [
+    "Lo más nuevo",
+    "Lo más viejo",
+    "Al promedio"
+   ],
+   "correcta": 0,
+   "explicacion": "UEPS: sale lo más nuevo."
+  },
+  {
+   "id": 180,
+   "modulo": 6,
+   "modulo_nombre": "Operaciones básicas",
+   "tema": "Cobros y pagos",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "¿Qué es un cobro?",
+   "opciones": [
+    "Cancelación de un derecho por una venta",
+    "Salida de fondos",
+    "Una compra"
+   ],
+   "correcta": 0,
+   "explicacion": "Cobro: cancelación de un derecho por una venta."
+  },
+  {
+   "id": 181,
+   "modulo": 6,
+   "modulo_nombre": "Operaciones básicas",
+   "tema": "Cobros y pagos",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "¿Qué es un pago?",
+   "opciones": [
+    "Salida de fondos para cancelar una deuda o anticipo",
+    "Entrada de fondos por una venta",
+    "Una nota de crédito"
+   ],
+   "correcta": 0,
+   "explicacion": "Pago: salida de fondos para cancelar una deuda o un anticipo."
+  },
+  {
+   "id": 182,
+   "modulo": 6,
+   "modulo_nombre": "Operaciones básicas",
+   "tema": "Comprobantes",
+   "prioridad": "tomada",
+   "modelos": [
+    "4",
+    "8"
+   ],
+   "pregunta": "¿Qué documento va primero en una compra?",
+   "opciones": [
+    "Nota de pedido",
+    "Factura",
+    "Remito"
+   ],
+   "correcta": 0,
+   "explicacion": "Nota de pedido → pedido de cotización → orden de compra → remito del proveedor → factura."
+  },
+  {
+   "id": 183,
+   "modulo": 6,
+   "modulo_nombre": "Operaciones básicas",
+   "tema": "Comprobantes",
+   "prioridad": "tomada",
+   "modelos": [
+    "4",
+    "8"
+   ],
+   "pregunta": "¿Qué documento va último en una compra?",
+   "opciones": [
+    "Factura",
+    "Orden de compra",
+    "Nota de pedido"
+   ],
+   "correcta": 0,
+   "explicacion": "La compra termina con la factura."
+  },
+  {
+   "id": 184,
+   "modulo": 6,
+   "modulo_nombre": "Operaciones básicas",
+   "tema": "Comprobantes",
+   "prioridad": "tomada",
+   "modelos": [
+    "4",
+    "8"
+   ],
+   "pregunta": "En una compra, después de la orden de compra viene…",
+   "opciones": [
+    "Remito del proveedor",
+    "Nota de pedido",
+    "Pedido de cotización"
+   ],
+   "correcta": 0,
+   "explicacion": "… orden de compra → remito del proveedor → factura."
+  },
+  {
+   "id": 185,
+   "modulo": 6,
+   "modulo_nombre": "Operaciones básicas",
+   "tema": "Comprobantes",
+   "prioridad": "tomada",
+   "modelos": [
+    "5"
+   ],
+   "pregunta": "Documentación de una venta:",
+   "opciones": [
+    "Presupuesto → remito → factura",
+    "Factura → remito → presupuesto",
+    "Nota de pedido → factura"
+   ],
+   "correcta": 0,
+   "explicacion": "Venta: presupuesto → remito → factura."
+  },
+  {
+   "id": 186,
+   "modulo": 6,
+   "modulo_nombre": "Operaciones básicas",
+   "tema": "Comprobantes",
+   "prioridad": "tomada",
+   "modelos": [
+    "3"
+   ],
+   "pregunta": "La factura original es para…",
+   "opciones": [
+    "El comprador",
+    "El vendedor",
+    "El banco"
+   ],
+   "correcta": 0,
+   "explicacion": "Original para el comprador, duplicado para el vendedor."
+  },
+  {
+   "id": 187,
+   "modulo": 6,
+   "modulo_nombre": "Operaciones básicas",
+   "tema": "Comprobantes",
+   "prioridad": "tomada",
+   "modelos": [
+    "3"
+   ],
+   "pregunta": "La factura es…",
+   "opciones": [
+    "El comprobante principal de la venta",
+    "Una promesa de pago",
+    "Prueba de la entrega sin precios"
+   ],
+   "correcta": 0,
+   "explicacion": "Factura: comprobante principal de la venta (contado o crédito); de ella sale el registro."
+  },
+  {
+   "id": 188,
+   "modulo": 6,
+   "modulo_nombre": "Operaciones básicas",
+   "tema": "Comprobantes",
+   "prioridad": "tomada",
+   "modelos": [
+    "1"
+   ],
+   "pregunta": "Una nota de débito avisa que…",
+   "opciones": [
+    "Aumenta la deuda del deudor",
+    "Disminuye la deuda del deudor",
+    "Se pagó"
+   ],
+   "correcta": 0,
+   "explicacion": "Nota de débito: avisa que aumenta la deuda del deudor (ej.: intereses)."
+  },
+  {
+   "id": 189,
+   "modulo": 6,
+   "modulo_nombre": "Operaciones básicas",
+   "tema": "Comprobantes",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Una nota de crédito avisa que…",
+   "opciones": [
+    "Disminuye la deuda del deudor",
+    "Aumenta la deuda",
+    "Se entregó la mercadería"
+   ],
+   "correcta": 0,
+   "explicacion": "Nota de crédito: disminuye la deuda (devolución, descuento)."
+  },
+  {
+   "id": 190,
+   "modulo": 6,
+   "modulo_nombre": "Operaciones básicas",
+   "tema": "Comprobantes",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "El recibo es prueba…",
+   "opciones": [
+    "Del pago",
+    "De la entrega",
+    "Del pedido"
+   ],
+   "correcta": 0,
+   "explicacion": "Recibo: prueba del pago. Remito: prueba de la entrega."
+  },
+  {
+   "id": 191,
+   "modulo": 6,
+   "modulo_nombre": "Operaciones básicas",
+   "tema": "Comprobantes",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "El remito es prueba de la entrega…",
+   "opciones": [
+    "Sin precios",
+    "Con precios e IVA",
+    "Y del pago"
+   ],
+   "correcta": 0,
+   "explicacion": "Remito: prueba de la entrega (sin precios)."
+  },
+  {
+   "id": 192,
+   "modulo": 6,
+   "modulo_nombre": "Operaciones básicas",
+   "tema": "Comprobantes",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "El pagaré es…",
+   "opciones": [
+    "Promesa escrita de pago a una fecha",
+    "Prueba del pago",
+    "Orden de pago al banco"
+   ],
+   "correcta": 0,
+   "explicacion": "Pagaré: promesa escrita de pago a una fecha; se transfiere por endoso."
+  },
+  {
+   "id": 193,
+   "modulo": 6,
+   "modulo_nombre": "Operaciones básicas",
+   "tema": "Comprobantes",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Un pagaré se transfiere por…",
+   "opciones": [
+    "Endoso",
+    "Remito",
+    "Nota de crédito"
+   ],
+   "correcta": 0,
+   "explicacion": "Se transfiere por endoso."
+  },
+  {
+   "id": 194,
+   "modulo": 6,
+   "modulo_nombre": "Operaciones básicas",
+   "tema": "Comprobantes",
+   "prioridad": "tomada",
+   "modelos": [
+    "8"
+   ],
+   "pregunta": "¿Qué es un cheque?",
+   "opciones": [
+    "Medio de pago librado contra una cuenta bancaria",
+    "Promesa de pago sin banco",
+    "Comprobante de entrega"
+   ],
+   "correcta": 0,
+   "explicacion": "Cheque: medio de pago librado contra una cuenta bancaria."
+  },
+  {
+   "id": 195,
+   "modulo": 6,
+   "modulo_nombre": "Operaciones básicas",
+   "tema": "Comprobantes",
+   "prioridad": "tomada",
+   "modelos": [
+    "8"
+   ],
+   "pregunta": "Un cheque común se cobra hasta…",
+   "opciones": [
+    "30 días",
+    "365 días",
+    "7 días"
+   ],
+   "correcta": 0,
+   "explicacion": "Común: hasta 30 días. Diferido: hasta 365."
+  },
+  {
+   "id": 196,
+   "modulo": 6,
+   "modulo_nombre": "Operaciones básicas",
+   "tema": "Comprobantes",
+   "prioridad": "tomada",
+   "modelos": [
+    "8"
+   ],
+   "pregunta": "Un cheque diferido puede ser hasta…",
+   "opciones": [
+    "365 días",
+    "30 días",
+    "90 días"
+   ],
+   "correcta": 0,
+   "explicacion": "Diferido: hasta 365 días."
+  },
+  {
+   "id": 197,
+   "modulo": 6,
+   "modulo_nombre": "Operaciones básicas",
+   "tema": "Comprobantes",
+   "prioridad": "tomada",
+   "modelos": [
+    "8"
+   ],
+   "pregunta": "Un cheque cruzado…",
+   "opciones": [
+    "Solo se deposita",
+    "Se cobra por ventanilla",
+    "No vence"
+   ],
+   "correcta": 0,
+   "explicacion": "Cruzado = sólo se deposita."
+  },
+  {
+   "id": 198,
+   "modulo": 6,
+   "modulo_nombre": "Operaciones básicas",
+   "tema": "Comprobantes",
+   "prioridad": "poco",
+   "modelos": [],
+   "pregunta": "La nota de débito bancaria indica que el banco…",
+   "opciones": [
+    "Descuenta fondos (comisiones, gastos)",
+    "Deposita fondos",
+    "Da un préstamo"
+   ],
+   "correcta": 0,
+   "explicacion": "El banco descuenta fondos de la cuenta."
+  },
+  {
+   "id": 199,
+   "modulo": 7,
+   "modulo_nombre": "Resultados",
+   "tema": "Hecho generador",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "¿Qué es el hecho generador?",
+   "opciones": [
+    "Lo que hace nacer el resultado",
+    "El cobro",
+    "El pago"
+   ],
+   "correcta": 0,
+   "explicacion": "Hecho generador: lo que hace nacer el resultado (entregar, consumir, que pase el tiempo)."
+  },
+  {
+   "id": 200,
+   "modulo": 7,
+   "modulo_nombre": "Resultados",
+   "tema": "Hecho generador",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "El resultado se registra cuando ocurre el hecho generador, aunque…",
+   "opciones": [
+    "No se haya cobrado ni pagado",
+    "No haya factura",
+    "El dueño no quiera"
+   ],
+   "correcta": 0,
+   "explicacion": "Se registra ahí aunque no se haya cobrado ni pagado (devengado)."
+  },
+  {
+   "id": 201,
+   "modulo": 7,
+   "modulo_nombre": "Resultados",
+   "tema": "Costos",
+   "prioridad": "poco",
+   "modelos": [],
+   "pregunta": "Un alquiler pagado por adelantado es costo…",
+   "opciones": [
+    "No consumido (activo)",
+    "Consumido (gasto)",
+    "Pasivo"
+   ],
+   "correcta": 0,
+   "explicacion": "Costo no consumido: todavía es activo (stock, alquiler pagado por adelantado)."
+  },
+  {
+   "id": 202,
+   "modulo": 7,
+   "modulo_nombre": "Resultados",
+   "tema": "Costos",
+   "prioridad": "poco",
+   "modelos": [],
+   "pregunta": "El CMV es costo…",
+   "opciones": [
+    "Consumido",
+    "No consumido",
+    "Ninguno"
+   ],
+   "correcta": 0,
+   "explicacion": "Costo consumido: ya es gasto (CMV, alquiler del mes que pasó)."
+  },
+  {
+   "id": 203,
+   "modulo": 7,
+   "modulo_nombre": "Resultados",
+   "tema": "Devengamiento",
+   "prioridad": "tomada",
+   "modelos": [
+    "todos"
+   ],
+   "pregunta": "Al cierre de cada mes se pasa a resultado…",
+   "opciones": [
+    "La parte que corresponde a lo transcurrido",
+    "Todo lo pagado",
+    "Nada hasta fin de año"
+   ],
+   "correcta": 0,
+   "explicacion": "Devengamiento: la parte que corresponde a lo transcurrido."
+  },
+  {
+   "id": 204,
+   "modulo": 7,
+   "modulo_nombre": "Resultados",
+   "tema": "Devengamiento",
+   "prioridad": "tomada",
+   "modelos": [
+    "todos"
+   ],
+   "pregunta": "Para un alquiler, lo que se devenga por mes es…",
+   "opciones": [
+    "Total ÷ meses de vigencia",
+    "Total × meses",
+    "Total ÷ 12 siempre"
+   ],
+   "correcta": 0,
+   "explicacion": "Total ÷ meses de vigencia."
+  },
+  {
+   "id": 205,
+   "modulo": 7,
+   "modulo_nombre": "Resultados",
+   "tema": "Devengamiento",
+   "prioridad": "tomada",
+   "modelos": [
+    "todos"
+   ],
+   "pregunta": "Para intereses, lo devengado del mes es…",
+   "opciones": [
+    "Interés del mes × días ÷ 30",
+    "Interés total ÷ 12",
+    "Interés × 30"
+   ],
+   "correcta": 0,
+   "explicacion": "Interés del mes × días transcurridos ÷ 30."
+  },
+  {
+   "id": 206,
+   "modulo": 7,
+   "modulo_nombre": "Resultados",
+   "tema": "Devengamiento",
+   "prioridad": "tomada",
+   "modelos": [
+    "8"
+   ],
+   "pregunta": "Deuda del 08-11, interés mensual 2.520. ¿Devengado al 30-11?",
+   "opciones": [
+    "1.848",
+    "2.520",
+    "672"
+   ],
+   "correcta": 0,
+   "explicacion": "Pasaron 22 días: 2.520 × 22 ÷ 30 = 1.848 (modelo 8)."
+  },
+  {
+   "id": 207,
+   "modulo": 7,
+   "modulo_nombre": "Resultados",
+   "tema": "Devengamiento",
+   "prioridad": "tomada",
+   "modelos": [
+    "1"
+   ],
+   "pregunta": "Alquiler mensual 4.000 desde el 09-06. ¿Devengado al 30-06?",
+   "opciones": [
+    "2.800",
+    "4.000",
+    "2.933"
+   ],
+   "correcta": 0,
+   "explicacion": "Pasaron 21 días: 4.000 × 21 ÷ 30 = 2.800 (modelo 1)."
+  },
+  {
+   "id": 208,
+   "modulo": 7,
+   "modulo_nombre": "Resultados",
+   "tema": "Devengamiento",
+   "prioridad": "tomada",
+   "modelos": [
+    "1",
+    "4",
+    "5"
+   ],
+   "pregunta": "Devengamiento del alquiler al cierre:",
+   "opciones": [
+    "D: Alq. negativos devengados · H: Alq. negativos a devengar",
+    "D: Alq. negativos a devengar · H: Caja",
+    "D: Caja · H: Alq. negativos devengados"
+   ],
+   "correcta": 0,
+   "explicacion": "Modificativa (+RN −A), egreso económico."
+  },
+  {
+   "id": 209,
+   "modulo": 7,
+   "modulo_nombre": "Resultados",
+   "tema": "Devengamiento",
+   "prioridad": "tomada",
+   "modelos": [
+    "2",
+    "3",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "pregunta": "Devengamiento de intereses de una deuda:",
+   "opciones": [
+    "D: Int. negativos devengados · H: Int. negativos a devengar",
+    "D: Int. negativos a devengar · H: Proveedores",
+    "D: Int. positivos a devengar · H: Int. positivos devengados"
+   ],
+   "correcta": 0,
+   "explicacion": "Modificativa (+RN), egreso económico."
+  },
+  {
+   "id": 210,
+   "modulo": 7,
+   "modulo_nombre": "Resultados",
+   "tema": "Devengamiento",
+   "prioridad": "tomada",
+   "modelos": [
+    "1",
+    "2",
+    "4",
+    "5",
+    "6",
+    "8"
+   ],
+   "pregunta": "Devengamiento de intereses de un crédito:",
+   "opciones": [
+    "D: Int. positivos a devengar · H: Int. positivos devengados",
+    "D: Int. negativos devengados · H: Int. negativos a devengar",
+    "D: Deudores por ventas · H: Ventas"
+   ],
+   "correcta": 0,
+   "explicacion": "Modificativa (+RP), ingreso económico."
+  },
+  {
+   "id": 211,
+   "modulo": 8,
+   "modulo_nombre": "Asientos e intereses",
+   "tema": "Intereses",
+   "prioridad": "tomada",
+   "modelos": [
+    "1"
+   ],
+   "pregunta": "112.500 a 30 días con 5 % mensual. ¿Interés?",
+   "opciones": [
+    "5.625",
+    "56.250",
+    "11.250"
+   ],
+   "correcta": 0,
+   "explicacion": "Interés = importe × tasa × tiempo: 112.500 × 5 % = 5.625 (modelo 1)."
+  },
+  {
+   "id": 212,
+   "modulo": 8,
+   "modulo_nombre": "Asientos e intereses",
+   "tema": "Intereses",
+   "prioridad": "tomada",
+   "modelos": [
+    "8"
+   ],
+   "pregunta": "72.000 a 60 días con 3,5 % mensual. ¿Interés?",
+   "opciones": [
+    "5.040",
+    "2.520",
+    "7.200"
+   ],
+   "correcta": 0,
+   "explicacion": "72.000 × 3,5 % × 2 meses = 5.040 (modelo 8)."
+  },
+  {
+   "id": 213,
+   "modulo": 8,
+   "modulo_nombre": "Asientos e intereses",
+   "tema": "Intereses",
+   "prioridad": "tomada",
+   "modelos": [
+    "8"
+   ],
+   "pregunta": "128.000 a 45 días con 3 % mensual. ¿Interés?",
+   "opciones": [
+    "5.760",
+    "3.840",
+    "11.520"
+   ],
+   "correcta": 0,
+   "explicacion": "45 días = 1,5 meses: 128.000 × 3 % × 1,5 = 5.760 (modelo 8)."
+  },
+  {
+   "id": 214,
+   "modulo": 8,
+   "modulo_nombre": "Asientos e intereses",
+   "tema": "Intereses",
+   "prioridad": "tomada",
+   "modelos": [
+    "5"
+   ],
+   "pregunta": "12 % anual equivale a…",
+   "opciones": [
+    "1 % mensual",
+    "12 % mensual",
+    "6 % mensual"
+   ],
+   "correcta": 0,
+   "explicacion": "Anual ÷ 12 = mensual."
+  },
+  {
+   "id": 215,
+   "modulo": 8,
+   "modulo_nombre": "Asientos e intereses",
+   "tema": "Intereses",
+   "prioridad": "tomada",
+   "modelos": [
+    "5"
+   ],
+   "pregunta": "2 % bimestral equivale a…",
+   "opciones": [
+    "1 % mensual",
+    "2 % mensual",
+    "4 % mensual"
+   ],
+   "correcta": 0,
+   "explicacion": "Bimestral ÷ 2 = mensual."
+  },
+  {
+   "id": 216,
+   "modulo": 8,
+   "modulo_nombre": "Asientos e intereses",
+   "tema": "Asientos",
+   "prioridad": "tomada",
+   "modelos": [
+    "3",
+    "7",
+    "8"
+   ],
+   "pregunta": "Abrir una cuenta corriente depositando efectivo:",
+   "opciones": [
+    "D: Banco X c/c · H: Caja",
+    "D: Caja · H: Banco X c/c",
+    "D: Capital · H: Banco"
+   ],
+   "correcta": 0,
+   "explicacion": "Permutativa, sin movimiento."
+  },
+  {
+   "id": 217,
+   "modulo": 8,
+   "modulo_nombre": "Asientos e intereses",
+   "tema": "Asientos",
+   "prioridad": "tomada",
+   "modelos": [
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "pregunta": "Nota de débito del banco por gastos:",
+   "opciones": [
+    "D: Gastos bancarios · H: Banco X c/c",
+    "D: Banco X c/c · H: Gastos bancarios",
+    "D: Gastos bancarios · H: Caja"
+   ],
+   "correcta": 0,
+   "explicacion": "Modificativa (+RN −A), egreso económico y financiero."
+  },
+  {
+   "id": 218,
+   "modulo": 8,
+   "modulo_nombre": "Asientos e intereses",
+   "tema": "Asientos",
+   "prioridad": "tomada",
+   "modelos": [
+    "1",
+    "2",
+    "7",
+    "8"
+   ],
+   "pregunta": "Recibir un cheque de terceros al día: ¿qué va al Debe?",
+   "opciones": [
+    "Valores a depositar",
+    "Banco X c/c",
+    "Documentos a cobrar"
+   ],
+   "correcta": 0,
+   "explicacion": "D: Valores a depositar. Ingreso financiero."
+  },
+  {
+   "id": 219,
+   "modulo": 8,
+   "modulo_nombre": "Asientos e intereses",
+   "tema": "Asientos",
+   "prioridad": "tomada",
+   "modelos": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "pregunta": "Depositar los cheques de terceros:",
+   "opciones": [
+    "D: Banco X c/c · H: Valores a depositar",
+    "D: Valores a depositar · H: Banco",
+    "D: Caja · H: Valores a depositar"
+   ],
+   "correcta": 0,
+   "explicacion": "Permutativa, sin movimiento."
+  },
+  {
+   "id": 220,
+   "modulo": 8,
+   "modulo_nombre": "Asientos e intereses",
+   "tema": "Asientos",
+   "prioridad": "tomada",
+   "modelos": [
+    "5",
+    "6"
+   ],
+   "pregunta": "Compra de mercadería en cta. cte. con interés: ¿qué va al Haber?",
+   "opciones": [
+    "Proveedores",
+    "Acreedores varios",
+    "Documentos a pagar"
+   ],
+   "correcta": 0,
+   "explicacion": "D: Mercaderías; Intereses negativos a devengar · H: Proveedores."
+  },
+  {
+   "id": 221,
+   "modulo": 8,
+   "modulo_nombre": "Asientos e intereses",
+   "tema": "Asientos",
+   "prioridad": "tomada",
+   "modelos": [
+    "3",
+    "7"
+   ],
+   "pregunta": "Compra firmando un pagaré: ¿qué va al Haber?",
+   "opciones": [
+    "Documentos a pagar",
+    "Proveedores",
+    "Acreedores varios"
+   ],
+   "correcta": 0,
+   "explicacion": "D: Mercaderías; Int. negativos a devengar · H: Documentos a pagar."
+  },
+  {
+   "id": 222,
+   "modulo": 8,
+   "modulo_nombre": "Asientos e intereses",
+   "tema": "Asientos",
+   "prioridad": "tomada",
+   "modelos": [
+    "2",
+    "8"
+   ],
+   "pregunta": "Compra de muebles en cta. cte.: ¿qué va al Haber?",
+   "opciones": [
+    "Acreedores varios",
+    "Proveedores",
+    "Documentos a cobrar"
+   ],
+   "correcta": 0,
+   "explicacion": "Proveedores solo para mercaderías; muebles o estanterías → Acreedores varios."
+  },
+  {
+   "id": 223,
+   "modulo": 8,
+   "modulo_nombre": "Asientos e intereses",
+   "tema": "Asientos",
+   "prioridad": "tomada",
+   "modelos": [
+    "1"
+   ],
+   "pregunta": "Anticipo a un proveedor:",
+   "opciones": [
+    "D: Anticipos a proveedores · H: Caja",
+    "D: Caja · H: Anticipos de clientes",
+    "D: Mercaderías · H: Caja"
+   ],
+   "correcta": 0,
+   "explicacion": "Permutativa, egreso financiero."
+  },
+  {
+   "id": 224,
+   "modulo": 8,
+   "modulo_nombre": "Asientos e intereses",
+   "tema": "Asientos",
+   "prioridad": "tomada",
+   "modelos": [
+    "7"
+   ],
+   "pregunta": "Venta al contado: el costo se registra…",
+   "opciones": [
+    "D: CMV · H: Mercaderías",
+    "D: Mercaderías · H: CMV",
+    "D: Ventas · H: CMV"
+   ],
+   "correcta": 0,
+   "explicacion": "D: Caja · H: Ventas — y — D: CMV · H: Mercaderías."
+  },
+  {
+   "id": 225,
+   "modulo": 8,
+   "modulo_nombre": "Asientos e intereses",
+   "tema": "Asientos",
+   "prioridad": "tomada",
+   "modelos": [
+    "1",
+    "4",
+    "5",
+    "6",
+    "8"
+   ],
+   "pregunta": "Venta en cta. cte. con interés: ¿qué va al Debe?",
+   "opciones": [
+    "Deudores por ventas",
+    "Documentos a pagar",
+    "Proveedores"
+   ],
+   "correcta": 0,
+   "explicacion": "D: Deudores por ventas · H: Ventas; Intereses positivos a devengar (y el CMV)."
+  },
+  {
+   "id": 226,
+   "modulo": 8,
+   "modulo_nombre": "Asientos e intereses",
+   "tema": "Asientos",
+   "prioridad": "tomada",
+   "modelos": [
+    "1",
+    "4",
+    "5",
+    "6",
+    "8"
+   ],
+   "pregunta": "Venta con pagaré: ¿qué cuenta va al Debe?",
+   "opciones": [
+    "Documentos a cobrar",
+    "Deudores por ventas",
+    "Documentos a pagar"
+   ],
+   "correcta": 0,
+   "explicacion": "Si la venta es con pagaré: Documentos a cobrar. En cta. cte.: Deudores por ventas."
+  },
+  {
+   "id": 227,
+   "modulo": 8,
+   "modulo_nombre": "Asientos e intereses",
+   "tema": "Asientos",
+   "prioridad": "tomada",
+   "modelos": [
+    "1",
+    "3"
+   ],
+   "pregunta": "Flete de una venta a cargo nuestro:",
+   "opciones": [
+    "D: Fletes · H: Caja",
+    "D: Mercaderías · H: Caja",
+    "D: Deudores varios · H: Caja"
+   ],
+   "correcta": 0,
+   "explicacion": "Es gasto: Modificativa (+RN −A)."
+  },
+  {
+   "id": 228,
+   "modulo": 8,
+   "modulo_nombre": "Asientos e intereses",
+   "tema": "Asientos",
+   "prioridad": "tomada",
+   "modelos": [
+    "5"
+   ],
+   "pregunta": "Flete a cargo del comprador que pagamos y le cargamos:",
+   "opciones": [
+    "D: Deudores varios · H: Caja",
+    "D: Fletes · H: Caja",
+    "No se registra"
+   ],
+   "correcta": 0,
+   "explicacion": "Permutativa: lo vamos a cobrar al cliente."
+  },
+  {
+   "id": 229,
+   "modulo": 8,
+   "modulo_nombre": "Asientos e intereses",
+   "tema": "Asientos",
+   "prioridad": "tomada",
+   "modelos": [
+    "6"
+   ],
+   "pregunta": "Flete a cargo del comprador que paga él directamente:",
+   "opciones": [
+    "No se registra nada",
+    "D: Fletes · H: Caja",
+    "D: Deudores varios · H: Caja"
+   ],
+   "correcta": 0,
+   "explicacion": "No es un gasto nuestro: no se registra."
+  },
+  {
+   "id": 230,
+   "modulo": 8,
+   "modulo_nombre": "Asientos e intereses",
+   "tema": "Asientos",
+   "prioridad": "tomada",
+   "modelos": [
+    "2"
+   ],
+   "pregunta": "Anticipo recibido de un cliente: ¿qué va al Haber?",
+   "opciones": [
+    "Anticipos de clientes",
+    "Ventas",
+    "Anticipos a proveedores"
+   ],
+   "correcta": 0,
+   "explicacion": "D: Valores a depositar · H: Anticipos de clientes. Permutativa (+A +P)."
+  },
+  {
+   "id": 231,
+   "modulo": 8,
+   "modulo_nombre": "Asientos e intereses",
+   "tema": "Asientos",
+   "prioridad": "tomada",
+   "modelos": [
+    "3"
+   ],
+   "pregunta": "Nota de débito al cliente por intereses de mora:",
+   "opciones": [
+    "D: Deudores por ventas · H: Int. positivos devengados",
+    "D: Int. positivos devengados · H: Deudores por ventas",
+    "D: Caja · H: Ventas"
+   ],
+   "correcta": 0,
+   "explicacion": "Modificativa (+A +RP), ingreso económico."
+  },
+  {
+   "id": 232,
+   "modulo": 8,
+   "modulo_nombre": "Asientos e intereses",
+   "tema": "Asientos",
+   "prioridad": "tomada",
+   "modelos": [
+    "2",
+    "3",
+    "4"
+   ],
+   "pregunta": "Factura de luz del mes, sin pagar:",
+   "opciones": [
+    "D: Servicios · H: Servicios a pagar",
+    "D: Servicios a pagar · H: Caja",
+    "D: Servicios · H: Proveedores"
+   ],
+   "correcta": 0,
+   "explicacion": "Modificativa (+RN +P), egreso económico."
+  },
+  {
+   "id": 233,
+   "modulo": 8,
+   "modulo_nombre": "Asientos e intereses",
+   "tema": "Asientos",
+   "prioridad": "tomada",
+   "modelos": [
+    "1",
+    "4",
+    "5"
+   ],
+   "pregunta": "Alquiler pagado por adelantado + depósito en garantía:",
+   "opciones": [
+    "D: Alq. neg. a devengar; Depósitos en garantía · H: Banco",
+    "D: Alq. neg. devengados · H: Banco",
+    "D: Depósitos en garantía · H: Alq. a devengar"
+   ],
+   "correcta": 0,
+   "explicacion": "Permutativa, egreso financiero."
+  },
+  {
+   "id": 234,
+   "modulo": 8,
+   "modulo_nombre": "Asientos e intereses",
+   "tema": "Asientos",
+   "prioridad": "tomada",
+   "modelos": [
+    "6",
+    "7",
+    "8"
+   ],
+   "pregunta": "Pago a un proveedor: variación…",
+   "opciones": [
+    "Permutativa (−A −P)",
+    "Modificativa (+RN −A)",
+    "De origen"
+   ],
+   "correcta": 0,
+   "explicacion": "Sale activo y baja el pasivo."
+  },
+  {
+   "id": 235,
+   "modulo": 9,
+   "modulo_nombre": "Analice la cuenta",
+   "tema": "Documentos a pagar",
+   "prioridad": "tomada",
+   "modelos": [
+    "1"
+   ],
+   "pregunta": "Documentos a pagar: naturaleza",
+   "opciones": [
+    "Pasivo",
+    "Activo",
+    "Resultado negativo"
+   ],
+   "correcta": 0,
+   "explicacion": "Patrimonial del Pasivo."
+  },
+  {
+   "id": 236,
+   "modulo": 9,
+   "modulo_nombre": "Analice la cuenta",
+   "tema": "Documentos a pagar",
+   "prioridad": "tomada",
+   "modelos": [
+    "1"
+   ],
+   "pregunta": "Documentos a pagar se acredita por…",
+   "opciones": [
+    "Firma de pagarés a favor de terceros",
+    "Pago de los pagarés",
+    "Cobro de pagarés"
+   ],
+   "correcta": 0,
+   "explicacion": "Se acredita por la firma de pagarés a favor de terceros; se debita por su pago."
+  },
+  {
+   "id": 237,
+   "modulo": 9,
+   "modulo_nombre": "Analice la cuenta",
+   "tema": "Documentos a pagar",
+   "prioridad": "tomada",
+   "modelos": [
+    "1"
+   ],
+   "pregunta": "Documentos a pagar: saldo",
+   "opciones": [
+    "Acreedor: deudas documentadas con pagarés",
+    "Deudor: pagarés en cartera",
+    "Cero al cierre"
+   ],
+   "correcta": 0,
+   "explicacion": "Saldo acreedor."
+  },
+  {
+   "id": 238,
+   "modulo": 9,
+   "modulo_nombre": "Analice la cuenta",
+   "tema": "Documentos a cobrar",
+   "prioridad": "tomada",
+   "modelos": [
+    "2"
+   ],
+   "pregunta": "Obligaciones a cobrar (= Documentos a cobrar): naturaleza",
+   "opciones": [
+    "Activo",
+    "Pasivo",
+    "PN"
+   ],
+   "correcta": 0,
+   "explicacion": "Son lo mismo; patrimonial del Activo."
+  },
+  {
+   "id": 239,
+   "modulo": 9,
+   "modulo_nombre": "Analice la cuenta",
+   "tema": "Documentos a cobrar",
+   "prioridad": "tomada",
+   "modelos": [
+    "2"
+   ],
+   "pregunta": "Documentos a cobrar se debita por…",
+   "opciones": [
+    "Ingreso de pagarés firmados por terceros",
+    "Firma de pagarés propios",
+    "Pago de deudas"
+   ],
+   "correcta": 0,
+   "explicacion": "Se acredita por el cobro del pagaré o su endoso."
+  },
+  {
+   "id": 240,
+   "modulo": 9,
+   "modulo_nombre": "Analice la cuenta",
+   "tema": "Documentos a cobrar",
+   "prioridad": "tomada",
+   "modelos": [
+    "2"
+   ],
+   "pregunta": "Documentos a cobrar: saldo",
+   "opciones": [
+    "Deudor: pagarés de terceros en cartera",
+    "Acreedor: deudas documentadas",
+    "Cero"
+   ],
+   "correcta": 0,
+   "explicacion": "Saldo deudor."
+  },
+  {
+   "id": 241,
+   "modulo": 9,
+   "modulo_nombre": "Analice la cuenta",
+   "tema": "Deudores por ventas",
+   "prioridad": "tomada",
+   "modelos": [
+    "3"
+   ],
+   "pregunta": "Deudores por ventas se debita por…",
+   "opciones": [
+    "Ventas en cta. cte. y notas de débito a clientes",
+    "Cobros a clientes",
+    "Compras en cta. cte."
+   ],
+   "correcta": 0,
+   "explicacion": "Ventas en cuenta corriente (actividad principal) y notas de débito emitidas a clientes."
+  },
+  {
+   "id": 242,
+   "modulo": 9,
+   "modulo_nombre": "Analice la cuenta",
+   "tema": "Deudores por ventas",
+   "prioridad": "tomada",
+   "modelos": [
+    "3"
+   ],
+   "pregunta": "Deudores por ventas se acredita por…",
+   "opciones": [
+    "Cobros, notas de crédito, pase a morosos",
+    "Ventas a crédito",
+    "Notas de débito emitidas"
+   ],
+   "correcta": 0,
+   "explicacion": "Cobros; notas de crédito emitidas; pase a morosos o gestión judicial; documentación; incobrabilidad."
+  },
+  {
+   "id": 243,
+   "modulo": 9,
+   "modulo_nombre": "Analice la cuenta",
+   "tema": "Deudores por ventas",
+   "prioridad": "tomada",
+   "modelos": [
+    "3"
+   ],
+   "pregunta": "Deudores por ventas: saldo",
+   "opciones": [
+    "Deudor: lo que deben los clientes en cta. cte.",
+    "Acreedor: lo que debemos",
+    "Cero"
+   ],
+   "correcta": 0,
+   "explicacion": "Saldo deudor."
+  },
+  {
+   "id": 244,
+   "modulo": 9,
+   "modulo_nombre": "Analice la cuenta",
+   "tema": "Intereses negativos devengados",
+   "prioridad": "tomada",
+   "modelos": [
+    "4"
+   ],
+   "pregunta": "Intereses negativos devengados: naturaleza",
+   "opciones": [
+    "Resultado negativo",
+    "Pasivo",
+    "Ajuste del pasivo"
+   ],
+   "correcta": 0,
+   "explicacion": "Resultado negativo; se debita por el devengamiento de intereses perdidos."
+  },
+  {
+   "id": 245,
+   "modulo": 9,
+   "modulo_nombre": "Analice la cuenta",
+   "tema": "Intereses negativos devengados",
+   "prioridad": "tomada",
+   "modelos": [
+    "4"
+   ],
+   "pregunta": "Intereses negativos devengados se acredita…",
+   "opciones": [
+    "Al cierre, contra Resultado del ejercicio",
+    "Por el devengamiento",
+    "Por el pago de la deuda"
+   ],
+   "correcta": 0,
+   "explicacion": "Las de resultado negativo se acreditan al cierre contra Resultado del ejercicio."
+  },
+  {
+   "id": 246,
+   "modulo": 9,
+   "modulo_nombre": "Analice la cuenta",
+   "tema": "Intereses positivos devengados",
+   "prioridad": "tomada",
+   "modelos": [
+    "5"
+   ],
+   "pregunta": "Intereses positivos devengados: saldo",
+   "opciones": [
+    "Acreedor",
+    "Deudor",
+    "Siempre cero"
+   ],
+   "correcta": 0,
+   "explicacion": "Resultado positivo: saldo acreedor."
+  },
+  {
+   "id": 247,
+   "modulo": 9,
+   "modulo_nombre": "Analice la cuenta",
+   "tema": "Intereses positivos devengados",
+   "prioridad": "tomada",
+   "modelos": [
+    "5"
+   ],
+   "pregunta": "Intereses positivos devengados se debita…",
+   "opciones": [
+    "Al cierre, contra Resultado del ejercicio",
+    "Por el devengamiento",
+    "Por la venta"
+   ],
+   "correcta": 0,
+   "explicacion": "Las de resultado positivo se debitan al cierre contra Resultado del ejercicio."
+  },
+  {
+   "id": 248,
+   "modulo": 9,
+   "modulo_nombre": "Analice la cuenta",
+   "tema": "Proveedores",
+   "prioridad": "tomada",
+   "modelos": [
+    "6"
+   ],
+   "pregunta": "Proveedores se acredita por…",
+   "opciones": [
+    "Compras de mercaderías en cta. cte.",
+    "Pagos",
+    "Notas de crédito recibidas"
+   ],
+   "correcta": 0,
+   "explicacion": "Compras de mercaderías en cuenta corriente; notas de débito recibidas."
+  },
+  {
+   "id": 249,
+   "modulo": 9,
+   "modulo_nombre": "Analice la cuenta",
+   "tema": "Proveedores",
+   "prioridad": "tomada",
+   "modelos": [
+    "6"
+   ],
+   "pregunta": "Proveedores se debita por…",
+   "opciones": [
+    "Pagos y notas de crédito recibidas",
+    "Compras en cta. cte.",
+    "Notas de débito recibidas"
+   ],
+   "correcta": 0,
+   "explicacion": "Se debita por pagos y notas de crédito recibidas."
+  },
+  {
+   "id": 250,
+   "modulo": 9,
+   "modulo_nombre": "Analice la cuenta",
+   "tema": "Proveedores",
+   "prioridad": "tomada",
+   "modelos": [
+    "6"
+   ],
+   "pregunta": "Proveedores: saldo",
+   "opciones": [
+    "Acreedor: lo que se debe por compras",
+    "Deudor",
+    "Cero"
+   ],
+   "correcta": 0,
+   "explicacion": "Acreedor: lo que se debe por compras de mercaderías en cta. cte."
+  },
+  {
+   "id": 251,
+   "modulo": 9,
+   "modulo_nombre": "Analice la cuenta",
+   "tema": "Accionistas",
+   "prioridad": "tomada",
+   "modelos": [
+    "7"
+   ],
+   "pregunta": "Accionistas se debita por…",
+   "opciones": [
+    "Suscripción de acciones no integradas",
+    "Integración de las acciones",
+    "Inscripción en la IGJ"
+   ],
+   "correcta": 0,
+   "explicacion": "Se debita por la suscripción; se acredita por la integración o la caducidad del derecho."
+  },
+  {
+   "id": 252,
+   "modulo": 9,
+   "modulo_nombre": "Analice la cuenta",
+   "tema": "Accionistas",
+   "prioridad": "tomada",
+   "modelos": [
+    "7"
+   ],
+   "pregunta": "Accionistas: saldo",
+   "opciones": [
+    "Deudor: acciones suscriptas pendientes de integrar",
+    "Acreedor: capital",
+    "Cero siempre"
+   ],
+   "correcta": 0,
+   "explicacion": "Saldo deudor."
+  },
+  {
+   "id": 253,
+   "modulo": 9,
+   "modulo_nombre": "Analice la cuenta",
+   "tema": "Anticipos de clientes",
+   "prioridad": "tomada",
+   "modelos": [
+    "8"
+   ],
+   "pregunta": "Anticipos de clientes: naturaleza",
+   "opciones": [
+    "Pasivo",
+    "Activo",
+    "Resultado positivo"
+   ],
+   "correcta": 0,
+   "explicacion": "Patrimonial del Pasivo: le debemos mercadería o la devolución al cliente."
+  },
+  {
+   "id": 254,
+   "modulo": 9,
+   "modulo_nombre": "Analice la cuenta",
+   "tema": "Anticipos de clientes",
+   "prioridad": "tomada",
+   "modelos": [
+    "8"
+   ],
+   "pregunta": "Anticipos de clientes se debita…",
+   "opciones": [
+    "Al hacerse la venta",
+    "Al recibir el anticipo",
+    "Al cierre"
+   ],
+   "correcta": 0,
+   "explicacion": "Se acredita por los anticipos recibidos y se debita al hacerse la venta."
+  },
+  {
+   "id": 255,
+   "modulo": 9,
+   "modulo_nombre": "Analice la cuenta",
+   "tema": "Otras cuentas",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Valores a depositar: saldo",
+   "opciones": [
+    "Deudor: cheques de terceros en poder del ente",
+    "Acreedor: cheques emitidos",
+    "Cero"
+   ],
+   "correcta": 0,
+   "explicacion": "Activo; se debita por cheques de terceros al día y se acredita al depositarlos o endosarlos."
+  },
+  {
+   "id": 256,
+   "modulo": 9,
+   "modulo_nombre": "Analice la cuenta",
+   "tema": "Otras cuentas",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Caja se acredita por…",
+   "opciones": [
+    "Pagos en efectivo y depósitos",
+    "Cobros en efectivo",
+    "Sobrantes de arqueo"
+   ],
+   "correcta": 0,
+   "explicacion": "Se debita por cobros y sobrantes; se acredita por pagos, depósitos y faltantes."
+  },
+  {
+   "id": 257,
+   "modulo": 9,
+   "modulo_nombre": "Analice la cuenta",
+   "tema": "Otras cuentas",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Mercaderías se acredita por…",
+   "opciones": [
+    "El costo de lo vendido",
+    "Las compras",
+    "Devoluciones de clientes"
+   ],
+   "correcta": 0,
+   "explicacion": "Se acredita por el CMV, devoluciones a proveedores y faltantes."
+  },
+  {
+   "id": 258,
+   "modulo": 9,
+   "modulo_nombre": "Analice la cuenta",
+   "tema": "Otras cuentas",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Gastos de organización es una cuenta de…",
+   "opciones": [
+    "Activo (intangible)",
+    "Resultado negativo",
+    "Pasivo"
+   ],
+   "correcta": 0,
+   "explicacion": "Activo intangible: gastos de constitución (escribano, inscripción, sellados)."
+  },
+  {
+   "id": 259,
+   "modulo": 9,
+   "modulo_nombre": "Analice la cuenta",
+   "tema": "Otras cuentas",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Intereses negativos a devengar es…",
+   "opciones": [
+    "Ajuste de valuación del pasivo",
+    "Resultado negativo",
+    "Activo"
+   ],
+   "correcta": 0,
+   "explicacion": "Regulariza una deuda; saldo deudor: intereses todavía no perdidos."
+  },
+  {
+   "id": 260,
+   "modulo": 9,
+   "modulo_nombre": "Analice la cuenta",
+   "tema": "Otras cuentas",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Intereses positivos a devengar es…",
+   "opciones": [
+    "Ajuste de valuación del activo",
+    "Resultado positivo",
+    "Pasivo"
+   ],
+   "correcta": 0,
+   "explicacion": "Regulariza un crédito; saldo acreedor: intereses todavía no ganados."
+  },
+  {
+   "id": 261,
+   "modulo": 9,
+   "modulo_nombre": "Analice la cuenta",
+   "tema": "Otras cuentas",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Alquileres negativos a devengar es una cuenta de…",
+   "opciones": [
+    "Activo",
+    "Resultado negativo",
+    "Pasivo"
+   ],
+   "correcta": 0,
+   "explicacion": "Activo: alquiler pagado que corresponde a meses futuros."
+  },
+  {
+   "id": 262,
+   "modulo": 9,
+   "modulo_nombre": "Analice la cuenta",
+   "tema": "Otras cuentas",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Acreedores varios se usa para…",
+   "opciones": [
+    "Deudas que no son por mercaderías",
+    "Compras de mercaderías",
+    "Cobros a clientes"
+   ],
+   "correcta": 0,
+   "explicacion": "Muebles, escribano, etc. Para mercaderías: Proveedores."
+  },
+  {
+   "id": 263,
+   "modulo": 9,
+   "modulo_nombre": "Analice la cuenta",
+   "tema": "Otras cuentas",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Capital social se acredita por…",
+   "opciones": [
+    "La suscripción del capital",
+    "La reducción de capital",
+    "La integración"
+   ],
+   "correcta": 0,
+   "explicacion": "Patrimonio neto: se acredita por la suscripción (S.R.L.)."
+  },
+  {
+   "id": 264,
+   "modulo": 9,
+   "modulo_nombre": "Analice la cuenta",
+   "tema": "Otras cuentas",
+   "prioridad": "puede",
+   "modelos": [],
+   "pregunta": "Ventas se debita…",
+   "opciones": [
+    "Por devoluciones y al cierre",
+    "Por cada venta",
+    "Por los cobros"
+   ],
+   "correcta": 0,
+   "explicacion": "Resultado positivo: se acredita por las ventas; se debita por devoluciones y al cierre."
+  },
+  {
+   "id": 265,
+   "modulo": 9,
+   "modulo_nombre": "Analice la cuenta",
+   "tema": "Regla",
+   "prioridad": "tomada",
+   "modelos": [
+    "todos"
+   ],
+   "pregunta": "Truco: las cuentas de resultado al cierre…",
+   "opciones": [
+    "Se cancelan contra Resultado del ejercicio",
+    "Pasan al año siguiente",
+    "Se suman al activo"
+   ],
+   "correcta": 0,
+   "explicacion": "Positivas: se debitan al cierre. Negativas: se acreditan al cierre."
+  },
+  {
+   "id": 266,
+   "modulo": 9,
+   "modulo_nombre": "Analice la cuenta",
+   "tema": "Regla",
+   "prioridad": "tomada",
+   "modelos": [
+    "todos"
+   ],
+   "pregunta": "Las cuentas de ajuste de valuación funcionan…",
+   "opciones": [
+    "Al revés que la cuenta que regularizan",
+    "Igual que la cuenta que regularizan",
+    "Como cuentas de resultado"
+   ],
+   "correcta": 0,
+   "explicacion": "Funcionan al revés que la cuenta que regularizan."
+  }
+ ]
+}

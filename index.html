@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b1720" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <title>Contabilidad Runner</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icon-192.png" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div id="app">
+    <canvas id="scene"></canvas>
+    <div id="flash"></div>
+
+    <!-- ===== Juego ===== -->
+    <div id="hud" class="hidden">
+      <div class="lives" id="lives"></div>
+      <div class="score"><span id="score">0</span></div>
+      <div class="combo" id="combo">x1</div>
+      <button class="icon-btn" id="btnMuteHud" aria-label="Sonido">🔊</button>
+      <button class="icon-btn" id="btnPause" aria-label="Pausa">⏸</button>
+    </div>
+
+    <div id="qcard" class="hidden">
+      <div class="qmeta"><span class="chip" id="qchip"></span><span class="qtema" id="qtema"></span></div>
+      <div class="qtext" id="qtext"></div>
+      <div class="qtimer"><div id="qtimerFill"></div></div>
+    </div>
+
+    <div id="answers" class="hidden">
+      <div class="ans" data-lane="0"><div class="ans-head"><b>A</b> ◀ Izquierda</div><div class="ans-text"></div></div>
+      <div class="ans" data-lane="1"><div class="ans-head"><b>B</b> Centro</div><div class="ans-text"></div></div>
+      <div class="ans" data-lane="2"><div class="ans-head"><b>C</b> Derecha ▶</div><div class="ans-text"></div></div>
+    </div>
+
+    <div id="popups"></div>
+    <div id="hint" class="hidden">Deslizá ◀ ▶ para cambiar de carril · ▲ para saltar</div>
+
+    <!-- ===== Menú ===== -->
+    <section id="menu" class="screen">
+      <div class="screen-inner">
+        <div class="brand">
+          <div class="logo">📒</div>
+          <h1>Contabilidad<br /><span>Runner</span></h1>
+        </div>
+        <div class="pills">
+          <div class="pill pill-exam" id="countdown"></div>
+          <div class="pill" id="streak"></div>
+        </div>
+        <div class="record-box">
+          <div><small>Récord</small><strong id="menuBest">0</strong></div>
+          <div><small>Mejor combo</small><strong id="menuCombo">0</strong></div>
+          <div><small>Partidas</small><strong id="menuGames">0</strong></div>
+        </div>
+        <div class="modes" id="modes"></div>
+        <div class="menu-row">
+          <button class="btn btn-ghost" id="btnStats">📊 Estadísticas</button>
+          <button class="btn btn-ghost" id="btnMute">🔊 Sonido</button>
+        </div>
+        <p class="howto">Deslizá a los costados para cambiar de carril y hacia arriba para saltar. Si el deslizar falla, tocá el lado izquierdo, el centro o el lado derecho de la pantalla. En la compu: flechas.</p>
+        <p class="cloud" id="cloud"></p>
+      </div>
+    </section>
+
+    <!-- ===== Elegir módulos ===== -->
+    <section id="modsel" class="screen hidden">
+      <div class="screen-inner">
+        <h2>Elegí los módulos</h2>
+        <div class="modgrid" id="modgrid"></div>
+        <button class="btn btn-primary btn-big" id="btnModGo" disabled>Jugar</button>
+        <button class="btn btn-ghost" id="btnModBack">Volver</button>
+      </div>
+    </section>
+
+    <!-- ===== Error: pausa con explicación ===== -->
+    <section id="wrong" class="overlay hidden">
+      <div class="sheet">
+        <div class="sheet-title bad">✗ Incorrecta <span id="wrongLives"></span></div>
+        <div class="wq" id="wrongQ"></div>
+        <div class="wrow bad-row"><small>Elegiste</small><div id="wrongMine"></div></div>
+        <div class="wrow good-row"><small>Correcta</small><div id="wrongOk"></div></div>
+        <div class="wexp" id="wrongExp"></div>
+        <button class="btn btn-primary btn-big" id="btnWrongGo">Seguir</button>
+      </div>
+    </section>
+
+    <!-- ===== Pausa ===== -->
+    <section id="pause" class="overlay hidden">
+      <div class="sheet">
+        <div class="sheet-title">Pausa</div>
+        <button class="btn btn-primary btn-big" id="btnResume">Seguir</button>
+        <button class="btn btn-ghost" id="btnQuit">Terminar partida</button>
+      </div>
+    </section>
+
+    <!-- ===== Fin de partida ===== -->
+    <section id="over" class="screen hidden">
+      <div class="screen-inner">
+        <div class="newrec hidden" id="newRecord">¡NUEVO RÉCORD!</div>
+        <div class="final-score"><small>Puntaje</small><strong id="finalScore">0</strong></div>
+        <div class="record-box">
+          <div><small>Aciertos</small><strong id="finalRight" class="good">0</strong></div>
+          <div><small>Errores</small><strong id="finalWrong" class="bad">0</strong></div>
+          <div><small>Mejor combo</small><strong id="finalCombo">0</strong></div>
+        </div>
+        <div class="best-line" id="finalBest"></div>
+        <h3 id="missedTitle">Para repasar</h3>
+        <div class="missed" id="missedList"></div>
+        <button class="btn btn-primary btn-big" id="btnAgain">Jugar de nuevo</button>
+        <button class="btn btn-ghost" id="btnMenu">Menú</button>
+      </div>
+    </section>
+
+    <!-- ===== Estadísticas ===== -->
+    <section id="stats" class="screen hidden">
+      <div class="screen-inner">
+        <h2>Tu progreso</h2>
+        <h3>Últimas partidas</h3>
+        <div class="bars" id="histBars"></div>
+        <h3>Aciertos por módulo</h3>
+        <div class="modbars" id="modBars"></div>
+        <h3>Récords por modo</h3>
+        <div class="modebest" id="modeBest"></div>
+        <h3>Las 10 que más erraste</h3>
+        <div class="missed" id="topMissed"></div>
+        <button class="btn btn-ghost" id="btnStatsBack">Volver</button>
+      </div>
+    </section>
+
+    <canvas id="confetti"></canvas>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
