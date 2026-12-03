@@ -5,6 +5,10 @@ export const ALL = bank.preguntas;
 export const MODULOS = bank.modulos;
 export const BY_ID = new Map(ALL.map((q) => [q.id, q]));
 
+// Preguntas que necesitan calculadora: no van en el Runner, pasan al Preguntados (categoría Calculá).
+export const CALC_IDS = [176, 206, 207, 211, 212, 213];
+export const RUNNER_QS = ALL.filter((q) => !CALC_IDS.includes(q.id));
+
 export const MODES = {
   normal:  { name: 'Partida normal',        desc: 'Todo mezclado, con más peso a lo que se tomó' },
   modulo:  { name: 'Por módulo',            desc: 'Elegí uno o varios módulos' },
@@ -32,16 +36,16 @@ function weightedOrder(list, wfn) {
 }
 
 export function reviewList() {
-  return ALL.filter((q) => needsReview(q.id));
+  return RUNNER_QS.filter((q) => needsReview(q.id));
 }
 
 export function poolFor(mode, modules) {
   switch (mode) {
-    case 'modulo':  return ALL.filter((q) => modules.includes(q.modulo));
-    case 'tomadas': return ALL.filter((q) => q.prioridad === 'tomada' || q.prioridad === 'clase');
+    case 'modulo':  return RUNNER_QS.filter((q) => modules.includes(q.modulo));
+    case 'tomadas': return RUNNER_QS.filter((q) => q.prioridad === 'tomada' || q.prioridad === 'clase');
     case 'repaso':  return reviewList();
-    case 'analice': return ALL.filter((q) => q.modulo === 9);
-    default:        return ALL.slice();
+    case 'analice': return RUNNER_QS.filter((q) => q.modulo === 9);
+    default:        return RUNNER_QS.slice();
   }
 }
 

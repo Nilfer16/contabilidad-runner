@@ -56,10 +56,10 @@ function play(fn) {
 export const sfx = {
   correct: () => play(() => { tone(523, 0, 0.12, 'triangle'); tone(659, 0.08, 0.12, 'triangle'); tone(784, 0.16, 0.22, 'triangle'); tone(1047, 0.24, 0.3, 'sine', 0.3); }),
   wrong:   () => play(() => { tone(300, 0, 0.35, 'sawtooth', 0.25, 120); tone(220, 0.12, 0.4, 'square', 0.12, 90); }),
-  coin:    () => play(() => { tone(988, 0, 0.06, 'square', 0.15); tone(1319, 0.05, 0.12, 'square', 0.15); }),
-  jump:    () => play(() => tone(320, 0, 0.18, 'triangle', 0.25, 640)),
-  hit:     () => play(() => { noise(0, 0.25, 0.6); tone(140, 0, 0.25, 'square', 0.2, 60); }),
   lane:    () => play(() => tone(600, 0, 0.05, 'sine', 0.08, 700)),
+  tick:    () => play(() => tone(1400, 0, 0.03, 'square', 0.08)),
+  land:    () => play(() => { tone(660, 0, 0.1, 'triangle', 0.3); tone(990, 0.08, 0.18, 'triangle', 0.3); }),
+  medal:   () => play(() => { [784, 988, 1175, 1568].forEach((f, i) => tone(f, i * 0.1, 0.3, 'triangle', 0.3)); }),
   record:  () => play(() => { [523, 659, 784, 1047, 1319].forEach((f, i) => tone(f, i * 0.09, 0.25, 'triangle', 0.3)); }),
 };
 

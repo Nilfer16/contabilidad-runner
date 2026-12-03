@@ -1,0 +1,1142 @@
+{
+ "version": 1,
+ "nota": "Asientos verificados contra enunciado y manual. 'confirmar_con_profe' = criterio todavía no confirmado en clase. No inventar contenido contable.",
+ "asientos": [
+  {
+   "id": "m2-0409",
+   "tipo": "asiento",
+   "fuente": "Modelo 2 · 04/09",
+   "tema": "Asientos",
+   "enunciado": "Se adquieren muebles, útiles y equipos por $22.000 en cuenta corriente a 60 días, interés 4% mensual.",
+   "lineas": [
+    {
+     "lado": "D",
+     "cuenta": "Muebles y útiles",
+     "naturaleza": "A+",
+     "monto": 22000,
+     "alias": []
+    },
+    {
+     "lado": "D",
+     "cuenta": "Intereses (−) a devengar",
+     "naturaleza": "AVP+",
+     "monto": 1760,
+     "alias": [
+      "Intereses negativos a devengar"
+     ]
+    },
+    {
+     "lado": "H",
+     "cuenta": "Acreedores varios",
+     "naturaleza": "P+",
+     "monto": 23760,
+     "alias": []
+    }
+   ],
+   "variacion": "VP",
+   "clasificacion": [],
+   "calculo": {
+    "formula": "22000 × 4% × 2",
+    "resultado": 1760,
+    "pista": "60 días = 2 meses"
+   },
+   "explicacion": "El bien se registra sin intereses. La deuda incluye los intereses (22.000 + 1.760) y los intereses van a 'Intereses (−) a devengar' (AVP). No es mercadería: va Acreedores varios, no Proveedores.",
+   "confianza": "verificado"
+  },
+  {
+   "id": "m2-0709",
+   "tipo": "asiento",
+   "fuente": "Modelo 2 · 07/09",
+   "tema": "Asientos",
+   "enunciado": "Un cliente entrega un cheque de $7.000 como anticipo reservando mercaderías.",
+   "lineas": [
+    {
+     "lado": "D",
+     "cuenta": "Valores a depositar",
+     "naturaleza": "A+",
+     "monto": 7000,
+     "alias": [
+      "Cheques a depositar"
+     ]
+    },
+    {
+     "lado": "H",
+     "cuenta": "Anticipos de clientes",
+     "naturaleza": "P+",
+     "monto": 7000,
+     "alias": [
+      "Anticipo de cliente"
+     ]
+    }
+   ],
+   "variacion": "VP",
+   "clasificacion": [
+    "I.F"
+   ],
+   "calculo": null,
+   "explicacion": "Cheque de terceros = Valores a depositar. Es plata que entra (I.F). Todavía no hay venta: es una deuda de entregar mercadería.",
+   "confianza": "verificado"
+  },
+  {
+   "id": "m2-0909",
+   "tipo": "asiento",
+   "fuente": "Modelo 2 · 09/09",
+   "tema": "Asientos",
+   "enunciado": "Se pagan con cheques propios los honorarios del escribano y gastos de inscripción de la sociedad por $4.500.",
+   "lineas": [
+    {
+     "lado": "D",
+     "cuenta": "Gastos de organización",
+     "naturaleza": "A+",
+     "monto": 4500,
+     "alias": [
+      "Gastos de constitución"
+     ]
+    },
+    {
+     "lado": "H",
+     "cuenta": "Banco c/c",
+     "naturaleza": "A−",
+     "monto": 4500,
+     "alias": [
+      "Banco Nación c/c",
+      "Banco cuenta corriente"
+     ]
+    }
+   ],
+   "variacion": "VP",
+   "clasificacion": [
+    "E.F"
+   ],
+   "calculo": null,
+   "explicacion": "Gastos de constitución de la sociedad = Gastos de organización (activo). Cheque propio = sale de la cuenta corriente (E.F).",
+   "confianza": "verificado"
+  },
+  {
+   "id": "m2-1209",
+   "tipo": "asiento",
+   "fuente": "Modelo 2 · 12/09",
+   "tema": "Asientos",
+   "enunciado": "Se venden 12.500 unidades en $18.000 al cliente que entregó el anticipo de $7.000. El resto se cobra con un documento a 45 días, interés 3% mensual.",
+   "lineas": [
+    {
+     "lado": "D",
+     "cuenta": "Documentos a cobrar",
+     "naturaleza": "A+",
+     "monto": 11495,
+     "alias": [
+      "Documentos por cobrar"
+     ]
+    },
+    {
+     "lado": "D",
+     "cuenta": "Anticipos de clientes",
+     "naturaleza": "P−",
+     "monto": 7000,
+     "alias": [
+      "Anticipo de cliente"
+     ]
+    },
+    {
+     "lado": "H",
+     "cuenta": "Ventas",
+     "naturaleza": "RP+",
+     "monto": 18000,
+     "alias": [
+      "Venta"
+     ]
+    },
+    {
+     "lado": "H",
+     "cuenta": "Intereses (+) a devengar",
+     "naturaleza": "AVA+",
+     "monto": 495,
+     "alias": [
+      "Intereses positivos a devengar"
+     ]
+    }
+   ],
+   "variacion": "VM",
+   "clasificacion": [
+    "I.E"
+   ],
+   "calculo": {
+    "formula": "(18000 − 7000) × 3% × 1,5",
+    "resultado": 495,
+    "pista": "Se financia solo lo que no estaba pagado"
+   },
+   "explicacion": "El interés se calcula sobre lo financiado (18.000 − 7.000 = 11.000), por todo el plazo (45 días = 1,5 meses × 3% = 4,5%). El documento incluye el interés (11.000 + 495). El anticipo se cancela (P−). Es I.E por la venta; no entra plata en este asiento.",
+   "confianza": "verificado"
+  },
+  {
+   "id": "m2-cmv",
+   "tipo": "asiento",
+   "fuente": "Modelo 2 · 12/09",
+   "tema": "Asientos",
+   "enunciado": "Costo de las 12.500 unidades vendidas (mercadería inicial: 30.000 u a $1 c/u).",
+   "lineas": [
+    {
+     "lado": "D",
+     "cuenta": "CMV",
+     "naturaleza": "RN+",
+     "monto": 12500,
+     "alias": [
+      "Costo de mercadería vendida"
+     ]
+    },
+    {
+     "lado": "H",
+     "cuenta": "Mercaderías",
+     "naturaleza": "A−",
+     "monto": 12500,
+     "alias": []
+    }
+   ],
+   "variacion": "VM",
+   "clasificacion": [
+    "E.E"
+   ],
+   "calculo": {
+    "formula": "12500 × 1",
+    "resultado": 12500,
+    "pista": "Costo unitario $1"
+   },
+   "explicacion": "El costo de lo vendido es un resultado negativo (E.E), no mueve plata.",
+   "confianza": "verificado"
+  },
+  {
+   "id": "m2-1809",
+   "tipo": "asiento",
+   "fuente": "Modelo 2 · 18/09",
+   "tema": "Asientos",
+   "enunciado": "Se compran 4.000 unidades a $1,25 c/u con bonificación del 2%. Se abona en efectivo.",
+   "lineas": [
+    {
+     "lado": "D",
+     "cuenta": "Mercaderías",
+     "naturaleza": "A+",
+     "monto": 4900,
+     "alias": []
+    },
+    {
+     "lado": "H",
+     "cuenta": "Caja",
+     "naturaleza": "A−",
+     "monto": 4900,
+     "alias": [
+      "Efectivo"
+     ]
+    }
+   ],
+   "variacion": "VP",
+   "clasificacion": [
+    "E.F"
+   ],
+   "calculo": {
+    "formula": "4000 × 1,25 × (1 − 0,02)",
+    "resultado": 4900,
+    "pista": "Primero el total, después la bonificación"
+   },
+   "explicacion": "La bonificación baja el precio: 5.000 − 2% = 4.900.",
+   "confianza": "verificado"
+  },
+  {
+   "id": "m2-3009",
+   "tipo": "asiento",
+   "fuente": "Modelo 2 · 30/09",
+   "tema": "Asientos",
+   "enunciado": "Se reciben las boletas de luz, gas y teléfono de septiembre por $2.500.",
+   "lineas": [
+    {
+     "lado": "D",
+     "cuenta": "Servicios",
+     "naturaleza": "RN+",
+     "monto": 2500,
+     "alias": [
+      "Servicios luz gas y teléfono",
+      "Gastos de servicios"
+     ]
+    },
+    {
+     "lado": "H",
+     "cuenta": "Servicios a pagar",
+     "naturaleza": "P+",
+     "monto": 2500,
+     "alias": []
+    }
+   ],
+   "variacion": "VM",
+   "clasificacion": [
+    "E.E"
+   ],
+   "calculo": null,
+   "explicacion": "Factura recibida y sin pagar: solo resultado (E.E). Cuando se pague, será E.F.",
+   "confianza": "verificado"
+  },
+  {
+   "id": "m2-cierre-compra",
+   "tipo": "asiento",
+   "fuente": "Modelo 2 · cierre 30/09",
+   "tema": "Asientos",
+   "enunciado": "Devengá los intereses de la compra del 04/09 (total 1.760 a 60 días) al cierre del 30/09.",
+   "lineas": [
+    {
+     "lado": "D",
+     "cuenta": "Intereses (−) devengados",
+     "naturaleza": "RN+",
+     "monto": 762.67,
+     "alias": [
+      "Intereses negativos devengados"
+     ]
+    },
+    {
+     "lado": "H",
+     "cuenta": "Intereses (−) a devengar",
+     "naturaleza": "AVP−",
+     "monto": 762.67,
+     "alias": []
+    }
+   ],
+   "variacion": "VM",
+   "clasificacion": [
+    "E.E"
+   ],
+   "calculo": {
+    "formula": "1760 × 26 / 60",
+    "resultado": 762.67,
+    "pista": "Días = 30/09 − 04/09"
+   },
+   "explicacion": "Se devenga solo el tiempo transcurrido, en proporción al plazo total.",
+   "confianza": "confirmar_con_profe",
+   "nota": "Criterio de días: fecha de cierre − fecha de la operación (como 4.200 × 10/15 de la profe). Confirmar si ella cuenta el día de la operación."
+  },
+  {
+   "id": "m2-cierre-venta",
+   "tipo": "asiento",
+   "fuente": "Modelo 2 · cierre 30/09",
+   "tema": "Asientos",
+   "enunciado": "Devengá los intereses de la venta del 12/09 (total 495 a 45 días) al cierre del 30/09.",
+   "lineas": [
+    {
+     "lado": "D",
+     "cuenta": "Intereses (+) a devengar",
+     "naturaleza": "AVA−",
+     "monto": 198,
+     "alias": [
+      "Intereses positivos a devengar"
+     ]
+    },
+    {
+     "lado": "H",
+     "cuenta": "Intereses (+) devengados",
+     "naturaleza": "RP+",
+     "monto": 198,
+     "alias": [
+      "Intereses positivos devengados"
+     ]
+    }
+   ],
+   "variacion": "VM",
+   "clasificacion": [
+    "I.E"
+   ],
+   "calculo": {
+    "formula": "495 × 18 / 45",
+    "resultado": 198,
+    "pista": "Días = 30/09 − 12/09"
+   },
+   "explicacion": "Ganancia financiera ya devengada.",
+   "confianza": "confirmar_con_profe",
+   "nota": "Mismo criterio de días que el asiento anterior."
+  },
+  {
+   "id": "m2-especial",
+   "tipo": "asiento",
+   "fuente": "Modelo 2 · 01/09",
+   "tema": "Asientos",
+   "enunciado": "Se deposita en la cuenta especial del Banco Nación el efectivo recibido: $13.750.",
+   "lineas": [
+    {
+     "lado": "D",
+     "cuenta": "Banco Nación cuenta especial",
+     "naturaleza": "A+",
+     "monto": 13750,
+     "alias": [
+      "Banco cuenta especial"
+     ]
+    },
+    {
+     "lado": "H",
+     "cuenta": "Caja",
+     "naturaleza": "A−",
+     "monto": 13750,
+     "alias": [
+      "Efectivo"
+     ]
+    }
+   ],
+   "variacion": "VP",
+   "clasificacion": [
+    "E.F"
+   ],
+   "calculo": null,
+   "explicacion": "Cuenta especial: la profe marca E.F al depositar (e I.F al retirar).",
+   "confianza": "verificado"
+  },
+  {
+   "id": "m3-susc",
+   "tipo": "asiento",
+   "fuente": "Modelo 3 · 01/09",
+   "tema": "Asientos",
+   "enunciado": "Se constituye Ramos Mejía S.A. con 20.000 acciones de VN $10 c/u. Registrá la suscripción.",
+   "lineas": [
+    {
+     "lado": "D",
+     "cuenta": "Accionistas",
+     "naturaleza": "A+",
+     "monto": 200000,
+     "alias": []
+    },
+    {
+     "lado": "H",
+     "cuenta": "Acciones a emitir",
+     "naturaleza": "PN+",
+     "monto": 200000,
+     "alias": []
+    }
+   ],
+   "variacion": "VO",
+   "clasificacion": [],
+   "calculo": {
+    "formula": "20000 × 10",
+    "resultado": 200000,
+    "pista": "Acciones × valor nominal"
+   },
+   "explicacion": "En una S.A. el capital suscripto va a 'Acciones a emitir' (no 'Capital social', que es de la S.R.L.). Se cancela cuando se integra todo.",
+   "confianza": "verificado"
+  },
+  {
+   "id": "m3-integ",
+   "tipo": "asiento",
+   "fuente": "Modelo 3 · 01/09",
+   "tema": "Asientos",
+   "enunciado": "En el acto se integra el 50% en efectivo y el 40% con un local.",
+   "lineas": [
+    {
+     "lado": "D",
+     "cuenta": "Caja",
+     "naturaleza": "A+",
+     "monto": 100000,
+     "alias": [
+      "Efectivo"
+     ]
+    },
+    {
+     "lado": "D",
+     "cuenta": "Inmuebles",
+     "naturaleza": "A+",
+     "monto": 80000,
+     "alias": [
+      "Inmueble",
+      "Local"
+     ]
+    },
+    {
+     "lado": "H",
+     "cuenta": "Accionistas",
+     "naturaleza": "A−",
+     "monto": 180000,
+     "alias": []
+    }
+   ],
+   "variacion": "VP",
+   "clasificacion": [
+    "I.F"
+   ],
+   "calculo": {
+    "formula": "200000 × 50% ; 200000 × 40%",
+    "resultado": 180000,
+    "pista": "50% + 40% = 90%"
+   },
+   "explicacion": "Queda pendiente el 10% (20.000): Accionistas conserva ese saldo. Solo el efectivo es I.F.",
+   "confianza": "verificado"
+  },
+  {
+   "id": "m3-0509",
+   "tipo": "asiento",
+   "fuente": "Modelo 3 · 05/09",
+   "tema": "Asientos",
+   "enunciado": "Se abre una cuenta corriente en el Banco Nación depositando $10.000 en efectivo. El banco debita $400 por gastos de administración y chequera.",
+   "lineas": [
+    {
+     "lado": "D",
+     "cuenta": "Banco c/c",
+     "naturaleza": "A+",
+     "monto": 9600,
+     "alias": [
+      "Banco Nación c/c"
+     ]
+    },
+    {
+     "lado": "D",
+     "cuenta": "Gastos bancarios",
+     "naturaleza": "RN+",
+     "monto": 400,
+     "alias": []
+    },
+    {
+     "lado": "H",
+     "cuenta": "Caja",
+     "naturaleza": "A−",
+     "monto": 10000,
+     "alias": [
+      "Efectivo"
+     ]
+    }
+   ],
+   "variacion": "VM",
+   "clasificacion": [
+    "E.E",
+    "E.F"
+   ],
+   "calculo": {
+    "formula": "10000 − 400",
+    "resultado": 9600,
+    "pista": "Depósito menos gastos"
+   },
+   "explicacion": "Lo que queda en el banco son 9.600. Los 400 son gasto (E.E) y plata que se fue del sistema (E.F). Pasar plata de Caja a una cuenta corriente común no es E.F ni I.F.",
+   "confianza": "confirmar_con_profe",
+   "nota": "Confirmar con la profe la clasificación del depósito en cuenta corriente común."
+  },
+  {
+   "id": "m3-1009",
+   "tipo": "asiento",
+   "fuente": "Modelo 3 · 10/09",
+   "tema": "Asientos",
+   "enunciado": "Se compran 200 calzas a $100 c/u entregando un documento a 60 días con interés 3% mensual. Se pagan $800 de traslado con cheque propio.",
+   "lineas": [
+    {
+     "lado": "D",
+     "cuenta": "Mercaderías",
+     "naturaleza": "A+",
+     "monto": 20800,
+     "alias": []
+    },
+    {
+     "lado": "D",
+     "cuenta": "Intereses (−) a devengar",
+     "naturaleza": "AVP+",
+     "monto": 1200,
+     "alias": [
+      "Intereses negativos a devengar"
+     ]
+    },
+    {
+     "lado": "H",
+     "cuenta": "Documentos a pagar",
+     "naturaleza": "P+",
+     "monto": 21200,
+     "alias": [
+      "Documentos por pagar"
+     ]
+    },
+    {
+     "lado": "H",
+     "cuenta": "Banco c/c",
+     "naturaleza": "A−",
+     "monto": 800,
+     "alias": [
+      "Banco Nación c/c"
+     ]
+    }
+   ],
+   "variacion": "VP",
+   "clasificacion": [
+    "E.F"
+   ],
+   "calculo": {
+    "formula": "200 × 100 × 3% × 2",
+    "resultado": 1200,
+    "pista": "Interés sobre el precio, no sobre el traslado"
+   },
+   "explicacion": "El traslado forma parte del costo de la mercadería (20.000 + 800). El documento incluye el interés (20.000 + 1.200). Solo el cheque propio (800) es E.F.",
+   "confianza": "verificado"
+  },
+  {
+   "id": "m3-1509",
+   "tipo": "asiento",
+   "fuente": "Modelo 3 · 15/09",
+   "tema": "Asientos",
+   "enunciado": "Se contrata un seguro contra incendio del local abonando en efectivo los dos primeros meses. Costo mensual $3.200.",
+   "lineas": [
+    {
+     "lado": "D",
+     "cuenta": "Seguros (−) a devengar",
+     "naturaleza": "A+",
+     "monto": 6400,
+     "alias": [
+      "Seguros a devengar"
+     ]
+    },
+    {
+     "lado": "H",
+     "cuenta": "Caja",
+     "naturaleza": "A−",
+     "monto": 6400,
+     "alias": [
+      "Efectivo"
+     ]
+    }
+   ],
+   "variacion": "VP",
+   "clasificacion": [
+    "E.F"
+   ],
+   "calculo": {
+    "formula": "3200 × 2",
+    "resultado": 6400,
+    "pista": "Dos meses"
+   },
+   "explicacion": "Pago adelantado: queda como activo hasta que se devenga.",
+   "confianza": "verificado"
+  },
+  {
+   "id": "m3-2109",
+   "tipo": "asiento",
+   "fuente": "Modelo 3 · 21/09",
+   "tema": "Asientos",
+   "enunciado": "Se venden 120 calzas a $200 c/u. Se cobra por interdepósito el 50% y el resto en cuenta corriente a 30 días. El comprador paga $200 de gastos de traslado en efectivo.",
+   "lineas": [
+    {
+     "lado": "D",
+     "cuenta": "Banco c/c",
+     "naturaleza": "A+",
+     "monto": 12000,
+     "alias": [
+      "Banco Nación c/c"
+     ]
+    },
+    {
+     "lado": "D",
+     "cuenta": "Deudores por ventas",
+     "naturaleza": "A+",
+     "monto": 12000,
+     "alias": [
+      "Deudores por venta"
+     ]
+    },
+    {
+     "lado": "D",
+     "cuenta": "Fletes",
+     "naturaleza": "RN+",
+     "monto": 200,
+     "alias": [
+      "Gastos de traslado"
+     ]
+    },
+    {
+     "lado": "H",
+     "cuenta": "Ventas",
+     "naturaleza": "RP+",
+     "monto": 24000,
+     "alias": [
+      "Venta"
+     ]
+    },
+    {
+     "lado": "H",
+     "cuenta": "Caja",
+     "naturaleza": "A−",
+     "monto": 200,
+     "alias": [
+      "Efectivo"
+     ]
+    }
+   ],
+   "variacion": "VM",
+   "clasificacion": [
+    "I.F",
+    "I.E",
+    "E.E",
+    "E.F"
+   ],
+   "calculo": {
+    "formula": "120 × 200",
+    "resultado": 24000,
+    "pista": "Unidades × precio"
+   },
+   "explicacion": "Una sola venta. Mitad cobrada en banco, mitad a Deudores por ventas (cuenta corriente, no documento). El traslado lo paga el vendedor: gasto (E.E) y sale efectivo (E.F).",
+   "confianza": "verificado"
+  },
+  {
+   "id": "m3-cmv",
+   "tipo": "asiento",
+   "fuente": "Modelo 3 · 21/09",
+   "tema": "Asientos",
+   "enunciado": "Costo de las 120 calzas vendidas (compradas por 20.800 en total, 200 unidades).",
+   "lineas": [
+    {
+     "lado": "D",
+     "cuenta": "CMV",
+     "naturaleza": "RN+",
+     "monto": 12480,
+     "alias": [
+      "Costo de mercadería vendida"
+     ]
+    },
+    {
+     "lado": "H",
+     "cuenta": "Mercaderías",
+     "naturaleza": "A−",
+     "monto": 12480,
+     "alias": []
+    }
+   ],
+   "variacion": "VM",
+   "clasificacion": [
+    "E.E"
+   ],
+   "calculo": {
+    "formula": "20800 / 200 × 120",
+    "resultado": 12480,
+    "pista": "Costo unitario × unidades"
+   },
+   "explicacion": "El costo unitario incluye el traslado: 20.800 / 200 = $104. No incluye los intereses.",
+   "confianza": "verificado"
+  },
+  {
+   "id": "m3-0810",
+   "tipo": "asiento",
+   "fuente": "Modelo 3 · 08/10",
+   "tema": "Asientos",
+   "enunciado": "Se abona con cheque la factura de honorarios y gastos de escribanía de la constitución: $3.600.",
+   "lineas": [
+    {
+     "lado": "D",
+     "cuenta": "Gastos de organización",
+     "naturaleza": "A+",
+     "monto": 3600,
+     "alias": []
+    },
+    {
+     "lado": "H",
+     "cuenta": "Banco c/c",
+     "naturaleza": "A−",
+     "monto": 3600,
+     "alias": [
+      "Banco Nación c/c"
+     ]
+    }
+   ],
+   "variacion": "VP",
+   "clasificacion": [
+    "E.F"
+   ],
+   "calculo": null,
+   "explicacion": "Igual que el 09/09 del Modelo 2.",
+   "confianza": "verificado"
+  },
+  {
+   "id": "m3-cierre-sep-int",
+   "tipo": "asiento",
+   "fuente": "Modelo 3 · cierre 30/09",
+   "tema": "Asientos",
+   "enunciado": "Devengá los intereses de la compra del 10/09 (total 1.200 a 60 días) al 30/09.",
+   "lineas": [
+    {
+     "lado": "D",
+     "cuenta": "Intereses (−) devengados",
+     "naturaleza": "RN+",
+     "monto": 400,
+     "alias": []
+    },
+    {
+     "lado": "H",
+     "cuenta": "Intereses (−) a devengar",
+     "naturaleza": "AVP−",
+     "monto": 400,
+     "alias": []
+    }
+   ],
+   "variacion": "VM",
+   "clasificacion": [
+    "E.E"
+   ],
+   "calculo": {
+    "formula": "1200 × 20 / 60",
+    "resultado": 400,
+    "pista": "Días = 30/09 − 10/09"
+   },
+   "explicacion": "Del 10/09 al 30/09 pasaron 20 días.",
+   "confianza": "confirmar_con_profe"
+  },
+  {
+   "id": "m3-cierre-sep-seg",
+   "tipo": "asiento",
+   "fuente": "Modelo 3 · cierre 30/09",
+   "tema": "Asientos",
+   "enunciado": "Devengá el seguro contratado el 15/09 (6.400 por 2 meses) al 30/09.",
+   "lineas": [
+    {
+     "lado": "D",
+     "cuenta": "Seguros (−) devengados",
+     "naturaleza": "RN+",
+     "monto": 1600,
+     "alias": []
+    },
+    {
+     "lado": "H",
+     "cuenta": "Seguros (−) a devengar",
+     "naturaleza": "A−",
+     "monto": 1600,
+     "alias": []
+    }
+   ],
+   "variacion": "VM",
+   "clasificacion": [
+    "E.E"
+   ],
+   "calculo": {
+    "formula": "6400 × 15 / 60",
+    "resultado": 1600,
+    "pista": "2 meses = 60 días"
+   },
+   "explicacion": "Del 15/09 al 30/09 pasaron 15 días de 60.",
+   "confianza": "confirmar_con_profe"
+  },
+  {
+   "id": "m3-cierre-oct-int",
+   "tipo": "asiento",
+   "fuente": "Modelo 3 · cierre 31/10",
+   "tema": "Asientos",
+   "enunciado": "Devengá los intereses de la compra del 10/09 (total 1.200 a 60 días) al 31/10. Ya se devengaron 400 al 30/09.",
+   "lineas": [
+    {
+     "lado": "D",
+     "cuenta": "Intereses (−) devengados",
+     "naturaleza": "RN+",
+     "monto": 620,
+     "alias": []
+    },
+    {
+     "lado": "H",
+     "cuenta": "Intereses (−) a devengar",
+     "naturaleza": "AVP−",
+     "monto": 620,
+     "alias": []
+    }
+   ],
+   "variacion": "VM",
+   "clasificacion": [
+    "E.E"
+   ],
+   "calculo": {
+    "formula": "1200 × 31 / 60",
+    "resultado": 620,
+    "pista": "Días desde el último devengamiento"
+   },
+   "explicacion": "Los días se cuentan desde el último devengamiento (30/09 → 31/10 = 31 días), sobre el plazo total de 60. Total devengado: 400 + 620 = 1.020.",
+   "confianza": "confirmar_con_profe"
+  },
+  {
+   "id": "m3-cierre-oct-seg",
+   "tipo": "asiento",
+   "fuente": "Modelo 3 · cierre 31/10",
+   "tema": "Asientos",
+   "enunciado": "Devengá el seguro (6.400 por 2 meses) al 31/10. Ya se devengaron 1.600 al 30/09.",
+   "lineas": [
+    {
+     "lado": "D",
+     "cuenta": "Seguros (−) devengados",
+     "naturaleza": "RN+",
+     "monto": 3306.67,
+     "alias": []
+    },
+    {
+     "lado": "H",
+     "cuenta": "Seguros (−) a devengar",
+     "naturaleza": "A−",
+     "monto": 3306.67,
+     "alias": []
+    }
+   ],
+   "variacion": "VM",
+   "clasificacion": [
+    "E.E"
+   ],
+   "calculo": {
+    "formula": "6400 × 31 / 60",
+    "resultado": 3306.67,
+    "pista": "Días desde el último devengamiento"
+   },
+   "explicacion": "Mismo criterio: 31 días desde el último devengamiento. Total devengado: 1.600 + 3.306,67 = 4.906,67.",
+   "confianza": "confirmar_con_profe"
+  },
+  {
+   "id": "m3-nd",
+   "tipo": "asiento",
+   "fuente": "Modelo 3 · 31/10",
+   "tema": "Asientos",
+   "enunciado": "Se envía nota de débito al cliente por los intereses de mora de la cuenta corriente ($12.000, vencida el 21/10), calculados al 0,2% diario.",
+   "lineas": [
+    {
+     "lado": "D",
+     "cuenta": "Deudores por ventas",
+     "naturaleza": "A+",
+     "monto": 240,
+     "alias": [
+      "Deudores por venta"
+     ]
+    },
+    {
+     "lado": "H",
+     "cuenta": "Intereses (+) devengados",
+     "naturaleza": "RP+",
+     "monto": 240,
+     "alias": [
+      "Intereses punitorios",
+      "Intereses positivos devengados"
+     ]
+    }
+   ],
+   "variacion": "VM",
+   "clasificacion": [
+    "I.E"
+   ],
+   "calculo": {
+    "formula": "12000 × 0,2% × 10",
+    "resultado": 240,
+    "pista": "Días de mora, no de plazo"
+   },
+   "explicacion": "Los intereses de mora cuentan desde el vencimiento (21/10 → 31/10 = 10 días), no desde la venta. Ya están ganados, por eso no van 'a devengar'. No entra plata todavía.",
+   "confianza": "confirmar_con_profe",
+   "nota": "Nombre de la cuenta a confirmar con la profe (Intereses (+) devengados o Intereses punitorios)."
+  },
+  {
+   "id": "profe-seguro-anual",
+   "tipo": "asiento",
+   "fuente": "Clase · profe",
+   "tema": "Asientos",
+   "enunciado": "Se contrata un seguro por 1 año a $6.500 por mes. Se paga la primera cuota con cheque propio.",
+   "lineas": [
+    {
+     "lado": "D",
+     "cuenta": "Seguros (−) a devengar",
+     "naturaleza": "A+",
+     "monto": 6500,
+     "alias": []
+    },
+    {
+     "lado": "D",
+     "cuenta": "Seguros (−) a devengar",
+     "naturaleza": "AVP+",
+     "monto": 71500,
+     "alias": []
+    },
+    {
+     "lado": "H",
+     "cuenta": "Banco c/c",
+     "naturaleza": "A−",
+     "monto": 6500,
+     "alias": []
+    },
+    {
+     "lado": "H",
+     "cuenta": "Seguros a pagar",
+     "naturaleza": "P+",
+     "monto": 71500,
+     "alias": []
+    }
+   ],
+   "variacion": "VP",
+   "clasificacion": [
+    "E.F"
+   ],
+   "calculo": {
+    "formula": "6500 × 11",
+    "resultado": 71500,
+    "pista": "12 cuotas menos la pagada"
+   },
+   "explicacion": "Un solo asiento: la parte pagada es activo (A+), la contratada y no pagada es AVP+ contra 'a pagar' (P+). Misma cuenta, dos naturalezas.",
+   "confianza": "verificado"
+  },
+  {
+   "id": "profe-alquiler",
+   "tipo": "asiento",
+   "fuente": "Clase · profe",
+   "tema": "Asientos",
+   "enunciado": "Alquiler por 12 meses a $4.000. Se pagan 2 meses con cheque propio y una garantía de $4.000 en efectivo.",
+   "lineas": [
+    {
+     "lado": "D",
+     "cuenta": "Alquileres (−) a devengar",
+     "naturaleza": "A+",
+     "monto": 8000,
+     "alias": []
+    },
+    {
+     "lado": "D",
+     "cuenta": "Alquileres (−) a devengar",
+     "naturaleza": "AVP+",
+     "monto": 40000,
+     "alias": []
+    },
+    {
+     "lado": "D",
+     "cuenta": "Depósitos efectuados en garantía",
+     "naturaleza": "A+",
+     "monto": 4000,
+     "alias": [
+      "Depósito en garantía"
+     ]
+    },
+    {
+     "lado": "H",
+     "cuenta": "Banco c/c",
+     "naturaleza": "A−",
+     "monto": 8000,
+     "alias": []
+    },
+    {
+     "lado": "H",
+     "cuenta": "Alquileres a pagar",
+     "naturaleza": "P+",
+     "monto": 40000,
+     "alias": []
+    },
+    {
+     "lado": "H",
+     "cuenta": "Caja",
+     "naturaleza": "A−",
+     "monto": 4000,
+     "alias": [
+      "Efectivo"
+     ]
+    }
+   ],
+   "variacion": "VP",
+   "clasificacion": [
+    "E.F"
+   ],
+   "calculo": {
+    "formula": "4000 × 2 ; 4000 × 10",
+    "resultado": 40000,
+    "pista": "12 meses − 2 pagados"
+   },
+   "explicacion": "Si el enunciado da el plazo, se registra el contrato completo en un solo asiento.",
+   "confianza": "verificado"
+  },
+  {
+   "id": "profe-patentes",
+   "tipo": "asiento",
+   "fuente": "Clase · profe",
+   "tema": "Asientos",
+   "enunciado": "El 10/05 se pagan en efectivo las patentes del bimestre mayo/junio: $7.500 (mes de 30 días).",
+   "lineas": [
+    {
+     "lado": "D",
+     "cuenta": "Patentes devengadas",
+     "naturaleza": "RN+",
+     "monto": 1250,
+     "alias": []
+    },
+    {
+     "lado": "D",
+     "cuenta": "Patentes (−) a devengar",
+     "naturaleza": "A+",
+     "monto": 6250,
+     "alias": []
+    },
+    {
+     "lado": "H",
+     "cuenta": "Caja",
+     "naturaleza": "A−",
+     "monto": 7500,
+     "alias": [
+      "Efectivo"
+     ]
+    }
+   ],
+   "variacion": "VM",
+   "clasificacion": [
+    "E.E",
+    "E.F"
+   ],
+   "calculo": {
+    "formula": "7500 / 60 × 10",
+    "resultado": 1250,
+    "pista": "Valor por día × días transcurridos"
+   },
+   "explicacion": "Si el período ya empezó, se separa en el mismo asiento: lo transcurrido va a resultado y lo que falta a 'a devengar'.",
+   "confianza": "verificado"
+  },
+  {
+   "id": "profe-dev-venta",
+   "tipo": "asiento",
+   "fuente": "Clase · profe",
+   "tema": "Asientos",
+   "enunciado": "Se devuelve mercadería de una venta ya cobrada (precio $1.000). Registrá la devolución.",
+   "lineas": [
+    {
+     "lado": "D",
+     "cuenta": "Ventas",
+     "naturaleza": "RP−",
+     "monto": 1000,
+     "alias": [
+      "Venta"
+     ]
+    },
+    {
+     "lado": "H",
+     "cuenta": "Anticipos de clientes",
+     "naturaleza": "P+",
+     "monto": 1000,
+     "alias": [
+      "Anticipo de cliente"
+     ]
+    }
+   ],
+   "variacion": "VM",
+   "clasificacion": [
+    "E.E"
+   ],
+   "calculo": null,
+   "explicacion": "La plata no se devuelve: queda como anticipo del cliente (P+), no sale de Caja. Después hay que revertir el costo (asiento aparte).",
+   "confianza": "confirmar_con_profe",
+   "nota": "Ventas (RP−) es una baja de un resultado positivo: egreso económico. No sale plata (queda como anticipo). Clasificación a confirmar con la profe."
+  },
+  {
+   "id": "profe-dev-costo",
+   "tipo": "asiento",
+   "fuente": "Clase · profe",
+   "tema": "Asientos",
+   "enunciado": "Revertí el costo de la mercadería devuelta (costo $600).",
+   "lineas": [
+    {
+     "lado": "D",
+     "cuenta": "Mercaderías",
+     "naturaleza": "A+",
+     "monto": 600,
+     "alias": []
+    },
+    {
+     "lado": "H",
+     "cuenta": "CMV",
+     "naturaleza": "RN−",
+     "monto": 600,
+     "alias": [
+      "Costo de mercadería vendida"
+     ]
+    }
+   ],
+   "variacion": "VM",
+   "clasificacion": [
+    "I.E"
+   ],
+   "calculo": null,
+   "explicacion": "La mercadería vuelve al stock al costo y se cancela el CMV: CMV (RN−) es un ingreso económico.",
+   "confianza": "confirmar_con_profe",
+   "nota": "Clasificación (I.E por RN−) a confirmar con la profe."
+  }
+ ]
+}

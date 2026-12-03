@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover, interactive-widget=resizes-content" />
   <meta name="theme-color" content="#0b1720" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="mobile-web-app-capable" content="yes" />
@@ -19,11 +19,11 @@
     <canvas id="scene"></canvas>
     <div id="flash"></div>
 
-    <!-- ===== Juego ===== -->
+    <!-- ===== Runner: juego ===== -->
     <div id="hud" class="hidden">
       <div class="lives" id="lives"></div>
-      <div class="score"><span id="score">0</span></div>
-      <div class="combo" id="combo">x1</div>
+      <div class="score"><span id="score">0</span><small>aciertos</small></div>
+      <div class="combo" id="combo">🔥 0</div>
       <button class="icon-btn" id="btnMuteHud" aria-label="Sonido">🔊</button>
       <button class="icon-btn" id="btnPause" aria-label="Pausa">⏸</button>
     </div>
@@ -41,45 +41,77 @@
     </div>
 
     <div id="popups"></div>
-    <div id="hint" class="hidden">Deslizá ◀ ▶ para cambiar de carril · ▲ para saltar</div>
+    <div id="hint" class="hidden">Deslizá ◀ ▶ o tocá un costado para cambiar de carril</div>
 
-    <!-- ===== Menú ===== -->
-    <section id="menu" class="screen">
+    <!-- ===== Inicio ===== -->
+    <section id="home" class="screen">
       <div class="screen-inner">
         <div class="brand">
           <div class="logo">📒</div>
-          <h1>Contabilidad<br /><span>Runner</span></h1>
+          <h1>Contabilidad<br /><span>para el examen</span></h1>
         </div>
         <div class="pills">
           <div class="pill pill-exam" id="countdown"></div>
           <div class="pill" id="streak"></div>
         </div>
+        <button class="game-card gc-runner" id="goRunner">
+          <span class="gc-icon">🏄</span>
+          <span class="gc-body"><span class="gc-title">Runner</span><span class="gc-desc">Corré y pasá por el portal de la respuesta correcta</span><span class="gc-stat" id="homeRunnerStat"></span></span>
+        </button>
+        <button class="game-card gc-pg" id="goPg">
+          <span class="gc-icon">🎡</span>
+          <span class="gc-body"><span class="gc-title">Preguntados</span><span class="gc-desc">Girá la ruleta: asientos, cálculos, teoría y más</span><span class="gc-stat" id="homePgStat"></span></span>
+        </button>
+        <button class="review-card" id="goReview">
+          <span>🔁</span><span class="rc-text"><b>Repaso de errores</b><span id="homeReview"></span></span>
+        </button>
+        <div class="menu-row">
+          <button class="btn btn-ghost" id="btnStats">📊 Estadísticas</button>
+          <button class="btn btn-ghost" id="btnSettings">⚙️ Ajustes</button>
+        </div>
+        <p class="cloud" id="cloud"></p>
+      </div>
+    </section>
+
+    <!-- ===== Runner: menú ===== -->
+    <section id="runmenu" class="screen hidden">
+      <div class="screen-inner">
+        <div class="topbar"><button class="back" data-go="home">‹ Inicio</button><h2>🏄 Runner</h2></div>
         <div class="record-box">
-          <div><small>Récord</small><strong id="menuBest">0</strong></div>
-          <div><small>Mejor combo</small><strong id="menuCombo">0</strong></div>
+          <div><small>Más aciertos</small><strong id="menuBest">0</strong></div>
+          <div><small>Mejor racha</small><strong id="menuCombo">0</strong></div>
           <div><small>Partidas</small><strong id="menuGames">0</strong></div>
         </div>
         <div class="modes" id="modes"></div>
-        <div class="menu-row">
-          <button class="btn btn-ghost" id="btnStats">📊 Estadísticas</button>
-          <button class="btn btn-ghost" id="btnMute">🔊 Sonido</button>
-        </div>
-        <p class="howto">Deslizá a los costados para cambiar de carril y hacia arriba para saltar. Si el deslizar falla, tocá el lado izquierdo, el centro o el lado derecho de la pantalla. En la compu: flechas.</p>
-        <p class="cloud" id="cloud"></p>
+        <p class="howto">Deslizá a los costados o tocá el lado izquierdo, el centro o el lado derecho de la pantalla para cambiar de carril. En la compu: flechas. Tenés 3 vidas: solo se pierden al elegir mal.</p>
       </div>
     </section>
 
     <!-- ===== Elegir módulos ===== -->
     <section id="modsel" class="screen hidden">
       <div class="screen-inner">
-        <h2>Elegí los módulos</h2>
+        <div class="topbar"><button class="back" data-go="runmenu">‹ Volver</button><h2>Elegí los módulos</h2></div>
         <div class="modgrid" id="modgrid"></div>
         <button class="btn btn-primary btn-big" id="btnModGo" disabled>Jugar</button>
-        <button class="btn btn-ghost" id="btnModBack">Volver</button>
       </div>
     </section>
 
-    <!-- ===== Error: pausa con explicación ===== -->
+    <!-- ===== Ajustes ===== -->
+    <section id="settings" class="screen hidden">
+      <div class="screen-inner">
+        <div class="topbar"><button class="back" data-go="home">‹ Inicio</button><h2>⚙️ Ajustes</h2></div>
+        <h3>Tiempo de lectura en el Runner</h3>
+        <p class="howto">El tiempo hasta los portales depende del largo de la pregunta. Si no te alcanza, multiplicalo.</p>
+        <div class="seg" id="readFactor">
+          <button data-f="1">×1</button><button data-f="1.5">×1,5</button><button data-f="2">×2</button>
+        </div>
+        <p class="howto" id="readExample"></p>
+        <h3>Sonido</h3>
+        <button class="btn btn-ghost" id="btnMute">🔊 Sonido</button>
+      </div>
+    </section>
+
+    <!-- ===== Runner: error ===== -->
     <section id="wrong" class="overlay hidden">
       <div class="sheet">
         <div class="sheet-title bad">✗ Incorrecta <span id="wrongLives"></span></div>
@@ -91,46 +123,97 @@
       </div>
     </section>
 
-    <!-- ===== Pausa ===== -->
     <section id="pause" class="overlay hidden">
       <div class="sheet">
         <div class="sheet-title">Pausa</div>
         <button class="btn btn-primary btn-big" id="btnResume">Seguir</button>
-        <button class="btn btn-ghost" id="btnQuit">Terminar partida</button>
+        <button class="btn btn-light" id="btnQuit">Terminar partida</button>
       </div>
     </section>
 
-    <!-- ===== Fin de partida ===== -->
+    <!-- ===== Runner: fin ===== -->
     <section id="over" class="screen hidden">
       <div class="screen-inner">
         <div class="newrec hidden" id="newRecord">¡NUEVO RÉCORD!</div>
-        <div class="final-score"><small>Puntaje</small><strong id="finalScore">0</strong></div>
+        <div class="final-score"><small>Aciertos</small><strong id="finalScore">0</strong><span id="finalPct"></span></div>
         <div class="record-box">
-          <div><small>Aciertos</small><strong id="finalRight" class="good">0</strong></div>
           <div><small>Errores</small><strong id="finalWrong" class="bad">0</strong></div>
-          <div><small>Mejor combo</small><strong id="finalCombo">0</strong></div>
+          <div><small>Mejor racha</small><strong id="finalCombo">0</strong></div>
+          <div><small>Preguntas</small><strong id="finalTotal">0</strong></div>
         </div>
         <div class="best-line" id="finalBest"></div>
         <h3 id="missedTitle">Para repasar</h3>
         <div class="missed" id="missedList"></div>
         <button class="btn btn-primary btn-big" id="btnAgain">Jugar de nuevo</button>
-        <button class="btn btn-ghost" id="btnMenu">Menú</button>
+        <button class="btn btn-ghost" id="btnMenu">Menú del Runner</button>
+      </div>
+    </section>
+
+    <!-- ===== Repaso ===== -->
+    <section id="review" class="screen hidden">
+      <div class="screen-inner">
+        <div class="topbar"><button class="back" data-go="home">‹ Inicio</button><h2>🔁 Repaso de errores</h2></div>
+        <p class="howto">Lo que erraste vuelve a salir hasta que lo aciertes 3 veces seguidas.</p>
+        <button class="mode-btn" id="revRunner"><span class="mi">🏄</span><span class="mt"><span class="mn">En el Runner</span><span class="md" id="revRunnerN"></span></span></button>
+        <button class="mode-btn" id="revPg"><span class="mi">🎡</span><span class="mt"><span class="mn">En el Preguntados</span><span class="md" id="revPgN"></span></span></button>
       </div>
     </section>
 
     <!-- ===== Estadísticas ===== -->
     <section id="stats" class="screen hidden">
       <div class="screen-inner">
-        <h2>Tu progreso</h2>
-        <h3>Últimas partidas</h3>
+        <div class="topbar"><button class="back" data-go="home">‹ Inicio</button><h2>📊 Tu progreso</h2></div>
+        <h3>Runner · aciertos por partida</h3>
         <div class="bars" id="histBars"></div>
-        <h3>Aciertos por módulo</h3>
-        <div class="modbars" id="modBars"></div>
-        <h3>Récords por modo</h3>
+        <div class="bars-legend" id="histLegend"></div>
+        <h3>Récords</h3>
         <div class="modebest" id="modeBest"></div>
-        <h3>Las 10 que más erraste</h3>
+        <h3>Preguntados · dominio por categoría</h3>
+        <div class="modbars" id="pgBars"></div>
+        <h3>Aciertos por módulo (preguntas)</h3>
+        <div class="modbars" id="modBars"></div>
+        <h3>Lo que más erraste</h3>
         <div class="missed" id="topMissed"></div>
-        <button class="btn btn-ghost" id="btnStatsBack">Volver</button>
+      </div>
+    </section>
+
+    <!-- ===== Preguntados ===== -->
+    <section id="pg" class="screen pg-screen hidden">
+      <div class="screen-inner">
+        <div class="topbar"><button class="back" data-go="home">‹ Inicio</button><h2>🎡 Preguntados</h2><button class="icon-btn small" id="pgMute">🔊</button></div>
+        <div class="wheel-wrap">
+          <div class="wheel-pointer">▼</div>
+          <canvas id="wheel" width="640" height="640" aria-label="Ruleta"></canvas>
+          <button class="wheel-hub" id="wheelHub">GIRAR</button>
+        </div>
+        <div class="wheel-result" id="wheelResult">Tocá la ruleta para girar</div>
+        <div class="menu-row">
+          <button class="btn btn-primary" id="btnSpin">🎡 Girar</button>
+          <button class="btn btn-ghost" id="btnPickCat">Elegir categoría</button>
+        </div>
+        <div class="pg-cats" id="pgCats"></div>
+      </div>
+    </section>
+
+    <section id="pgpick" class="screen pg-screen hidden">
+      <div class="screen-inner">
+        <div class="topbar"><button class="back" data-go="pg">‹ Ruleta</button><h2>Elegí una categoría</h2></div>
+        <div class="pg-cats big" id="pgPickList"></div>
+      </div>
+    </section>
+
+    <section id="pgq" class="screen pg-screen hidden">
+      <div class="screen-inner" id="pgqInner"></div>
+    </section>
+
+    <!-- ===== Calculadora ===== -->
+    <section id="calc" class="overlay hidden">
+      <div class="sheet calc-sheet">
+        <div class="calc-top"><b>🧮 Calculadora</b><button class="icon-btn small dark" id="calcClose" aria-label="Cerrar">✕</button></div>
+        <div class="calc-expr" id="calcExpr"></div>
+        <div class="calc-res" id="calcRes">0</div>
+        <div class="calc-keys" id="calcKeys"></div>
+        <button class="btn btn-primary" id="calcUse">Usar resultado</button>
       </div>
     </section>
 
