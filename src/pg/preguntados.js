@@ -1,9 +1,10 @@
 // 🎡 Preguntados: ruleta + 7 categorías. Sin vidas: siempre se muestra la respuesta y la explicación.
-import { CATS, CAT_BY_ID, BANK, ITEM_BY_ID, ASIENTOS, itemsOf, NATS, VARIACIONES, CLASIFS, baseNat, NAT_NAMES } from './items.js';
+import { BANKS, ASIENTOS, NATS, VARIACIONES, CLASIFS } from './items.js';
+import { checkWritten } from './texto.js';
 import { buildCatalog, gradeEntry, sameSet } from './match.js';
 import { evaluate, parseAmount } from './calc.js';
-import { store, recordAnswer, recordItem, needsReview, statOf, touchStreak } from '../storage.js';
-import { CALC_IDS } from '../questions.js';
+import { store, ctx, sub, setSubject, recordAnswer, recordItem, needsReview, statOf, touchStreak } from '../storage.js';
+import { SUBJECTS } from '../questions.js';
 import { audio, sfx, buzz, unlockAudio } from '../audio.js';
 import { $, el, fmtNum, confetti } from '../ui.js';
 
@@ -11,10 +12,10 @@ const CATALOG = buildCatalog(ASIENTOS);
 const RECENT_N = 10;
 
 // ---------- regla de la ruleta: nunca más de 2 veces seguidas la misma categoría ----------
-export function nextCat(history, rnd = Math.random) {
+export function nextCat(history, rnd = Math.random, cats = BANKS[ctx.subject].CATS) {
   const n = history.length;
   const banned = n >= 2 && history[n - 1] === history[n - 2] ? history[n - 1] : null;
-  const opts = CATS.map((c) => c.id).filter((id) => id !== banned);
+  const opts = cats.map((c) => c.id).filter((id) => id !== banned);
   return opts[Math.floor(rnd() * opts.length)];
 }
 
@@ -23,67 +24,75 @@ const fmtMoney = (n) => '$ ' + fmtNum(n);
 const sideName = (l) => (l === 'D' ? 'Debe' : 'Haber');
 
 export function initPreguntados({ show, missedItem }) {
+  const hist = { conta: [], ingles: [] };
+  const B = () => BANKS[ctx.subject];
+  const catOf = (it) => BANKS[it.subj].CAT_BY_ID[it.cat];
   const S = {
-    spinHist: [],        // categorías que salieron en la ruleta
-    mode: 'wheel',       // wheel | cat | review
+    get spinHist() { return hist[ctx.subject]; },        // categorías que salieron en la ruleta
+    set spinHist(v) { hist[ctx.subject] = v; },
+    mode: 'wheel',       // wheel | cat | review | tema | mix
+    tema: null,
     cat: null,
     item: null,
     lastShown: [],       // ids recientes (para no repetir)
     spinning: false,
     angle: 0,
-    reviewQueue: [],
+    queue: [],           // repaso, práctica de un tema y repaso mixto
   };
 
   // ---------- estado por categoría ----------
-  function catData(cat) {
-    const c = store.data.pg.cats;
+  function catData(cat, subject) {
+    const c = sub(subject).pg.cats;
     if (!c[cat]) c[cat] = { recent: [], k: 0, medal: false, right: 0, total: 0 };
     return c[cat];
   }
-  function catState(cat) {
-    const d = catData(cat);
+  function catState(cat, subject) {
+    const d = catData(cat, subject);
     const pct = d.recent.length ? Math.round((100 * d.recent.reduce((s, x) => s + x, 0)) / d.recent.length) : 0;
     return { recent: d.recent.slice(), medal: !!d.medal, total: d.total, right: d.right, pct, k: d.k };
   }
-  function medalCount() { return CATS.filter((c) => catData(c.id).medal).length; }
+  function medalCount(subject = ctx.subject) { return BANKS[subject].CATS.filter((c) => catData(c.id, subject).medal).length; }
 
-  // ítems que vuelven: los errados hasta acertarlos 3 veces seguidas
+  // ítems que vuelven: los errados hasta acertarlos 3 veces seguidas (sin repetir los de dos categorías)
   const tracked = (it) => !it.untracked;
-  function reviewItems(onlyOwn) {
-    return BANK.filter((it) => tracked(it) && needsReview(it.id) && (!onlyOwn || typeof it.id === 'string' || CALC_IDS.includes(it.id)));
+  function reviewItems(subject = ctx.subject) {
+    return [...BANKS[subject].ITEM_BY_ID.values()].filter((it) => tracked(it) && needsReview(it.id, subject));
   }
-  function reviewCount() { return reviewItems(true).length; }
+  function reviewIds(subject = ctx.subject) { return reviewItems(subject).map((it) => it.id); }
+  function reviewCount(subject = ctx.subject) { return reviewItems(subject).length; }
 
   function record(it, ok) {
-    if (typeof it.id === 'number') recordAnswer(it.id, ok); else recordItem(it.id, ok);
+    if (typeof it.id === 'number') recordAnswer(it.id, ok, it.subj); else recordItem(it.id, ok, it.subj);
   }
-  function recordCat(cat, ok) {
-    const d = catData(cat);
+  function recordCat(cat, ok, subject) {
+    const d = catData(cat, subject);
     d.recent.push(ok ? 1 : 0);
     if (d.recent.length > RECENT_N) d.recent = d.recent.slice(-RECENT_N);
     d.total++; if (ok) d.right++;
     d.k = ok ? d.k + 1 : 0;
     let newMedal = false;
     if (d.k >= 3 && !d.medal) { d.medal = true; newMedal = true; }
-    store.data.pg.answered = (store.data.pg.answered || 0) + 1;
-    touchStreak();
+    const pgd = sub(subject).pg;
+    pgd.answered = (pgd.answered || 0) + 1;
+    touchStreak(subject);
     store.save();
     return newMedal;
   }
 
   // elegir ítem: los pendientes de repaso pesan más; evita repetir los últimos
   function pickItem(cat) {
-    const pool = itemsOf(cat);
+    const pool = B().itemsOf(cat);
     const avoid = new Set(S.lastShown);
-    const weighted = [];
-    for (const it of pool) {
-      if (avoid.has(it.id) && pool.length > S.lastShown.length) continue;
-      const st = tracked(it) ? statOf(it.id) : null;
-      const w = needsReview(it.id) ? 5 : !st ? 3 : 1;
-      for (let i = 0; i < w; i++) weighted.push(it);
-    }
-    const list = weighted.length ? weighted : pool;
-    return list[Math.floor(Math.random() * list.length)];
+    const list = pool.length > S.lastShown.length ? pool.filter((it) => !avoid.has(it.id)) : pool;
+    // lo errado pesa más, después lo no visto; lo que se tomó en examen, un poco más
+    const weight = (it) => {
+      const st = tracked(it) ? statOf(it.id, it.subj) : null;
+      const w = needsReview(it.id, it.subj) ? 5 : !st ? 3 : 1;
+      return it.prioridad === 'tomada' ? w * 1.4 : w;
+    };
+    let r = Math.random() * list.reduce((s, it) => s + weight(it), 0);
+    for (const it of list) { r -= weight(it); if (r <= 0) return it; }
+    return list[list.length - 1];
   }
   function remember(it) {
     S.lastShown.push(it.id);
@@ -93,8 +102,9 @@ export function initPreguntados({ show, missedItem }) {
   // ---------- ruleta ----------
   const wheel = $('wheel');
   const wctx = wheel.getContext('2d');
-  const SEG = (Math.PI * 2) / CATS.length;
+  const seg = () => (Math.PI * 2) / B().CATS.length;
   function drawWheel() {
+    const CATS = B().CATS, SEG = seg();
     const W = wheel.width, R = W / 2 - 8;
     wctx.clearRect(0, 0, W, W);
     wctx.save();
@@ -123,12 +133,13 @@ export function initPreguntados({ show, missedItem }) {
   // índice de la categoría bajo el puntero (arriba)
   function catUnderPointer(angle) {
     const t = ((-angle % (Math.PI * 2)) + Math.PI * 2) % (Math.PI * 2);
-    return Math.floor(t / SEG) % CATS.length;
+    return Math.floor(t / seg()) % B().CATS.length;
   }
 
   function spin() {
     if (S.spinning) return;
     unlockAudio();
+    const CATS = B().CATS, SEG = seg();
     const target = nextCat(S.spinHist);
     const idx = CATS.findIndex((c) => c.id === target);
     const theta = (idx + 0.2 + Math.random() * 0.6) * SEG;      // dentro del gajo, lejos de los bordes
@@ -177,7 +188,8 @@ export function initPreguntados({ show, missedItem }) {
     b.querySelector('.pc-icon').textContent = c.icon;
     b.querySelector('.pc-name').textContent = c.name;
     b.querySelector('.pc-fill').style.width = st.pct + '%';
-    b.querySelector('.pc-sub').textContent = st.total ? `Dominio ${st.pct}% (últimas ${st.recent.length}) · ${itemsOf(c.id).length} ítems` : `${itemsOf(c.id).length} ítems · sin jugar`;
+    const n = B().itemsOf(c.id).length;
+    b.querySelector('.pc-sub').textContent = st.total ? `Dominio ${st.pct}% (últimas ${st.recent.length}) · ${n} ítems` : `${n} ítems · sin jugar`;
     b.querySelector('.pc-medal').textContent = st.medal ? '🏅' : '';
     if (onClick) b.addEventListener('click', onClick); else b.tabIndex = -1;
     return b;
@@ -185,14 +197,14 @@ export function initPreguntados({ show, missedItem }) {
   function renderWheelScreen() {
     const box = $('pgCats');
     box.innerHTML = '';
-    for (const c of CATS) box.appendChild(catRow(c, null));
+    for (const c of B().CATS) box.appendChild(catRow(c, null));
     $('pgMute').textContent = audio.muted ? '🔇' : '🔊';
     drawWheel();
   }
   function renderPick() {
     const box = $('pgPickList');
     box.innerHTML = '';
-    for (const c of CATS) box.appendChild(catRow(c, () => { S.mode = 'cat'; startCat(c.id); }));
+    for (const c of B().CATS) box.appendChild(catRow(c, () => { S.mode = 'cat'; startCat(c.id); }));
   }
 
   function open() {
@@ -204,25 +216,67 @@ export function initPreguntados({ show, missedItem }) {
   }
   function openReview() {
     S.mode = 'review';
-    S.reviewQueue = shuffle(reviewItems(false).map((it) => it.id));
-    nextReview();
+    S.queue = shuffle(reviewItems());
+    nextQueued();
   }
-  function nextReview() {
-    while (S.reviewQueue.length) {
-      const id = S.reviewQueue.shift();
-      const it = ITEM_BY_ID.get(String(id));
-      if (it && needsReview(it.id)) { S.cat = it.cat; return presentItem(it); }
+  // practicar un solo tema de Inglés (desde Estadísticas): primero lo pendiente
+  function openTema(tema) {
+    setSubject('ingles');
+    S.mode = 'tema';
+    S.tema = tema;
+    const list = shuffle([...BANKS.ingles.ITEM_BY_ID.values()].filter((it) => it.temaName === tema));
+    list.sort((x, y) => (needsReview(y.id, 'ingles') ? 1 : 0) - (needsReview(x.id, 'ingles') ? 1 : 0));
+    S.queue = list;
+    nextQueued();
+  }
+  // repaso mixto: 20 preguntas de las dos materias, primero lo que está pendiente
+  const MIX_N = 20;
+  function openMix() {
+    S.mode = 'mix';
+    const picked = [];
+    const used = new Set();
+    const take = (it) => { const k = it.subj + ':' + it.id; if (!used.has(k)) { used.add(k); picked.push(it); } };
+    const pend = { conta: shuffle(reviewItems('conta')), ingles: shuffle(reviewItems('ingles')) };
+    const rest = {};
+    for (const s of ['conta', 'ingles']) rest[s] = shuffle([...BANKS[s].ITEM_BY_ID.values()].filter(tracked));
+    // alternando materias: mitad y mitad
+    for (let i = 0; picked.length < MIX_N && i < 400; i++) {
+      const s = i % 2 ? 'ingles' : 'conta';
+      const it = pend[s].shift() || rest[s].shift();
+      if (it) take(it);
     }
-    // no queda nada
+    S.queue = shuffle(picked);
+    nextQueued();
+  }
+  function nextQueued() {
+    while (S.queue.length) {
+      const it = S.queue.shift();
+      if (S.mode === 'review' && !needsReview(it.id, it.subj)) continue;
+      S.cat = it.cat;
+      return presentItem(it);
+    }
     const box = $('pgqInner');
     box.innerHTML = '';
     box.appendChild(topbar(null));
-    box.appendChild(el('h2', null, '¡Repaso terminado! 🎉'));
-    box.appendChild(el('p', 'howto', 'No te quedan errores pendientes en el Preguntados.'));
-    const b = el('button', 'btn btn-primary', 'Volver al inicio');
-    b.addEventListener('click', () => show('home'));
-    box.appendChild(b);
+    const title = { review: '¡Repaso terminado! 🎉', tema: '¡Tema practicado! 🎉', mix: '¡Repaso mixto terminado! 🎉' };
+    box.appendChild(el('h2', null, title[S.mode]));
+    if (S.mode === 'review') box.appendChild(el('p', 'howto', 'No te quedan preguntas en esta tanda.'));
+    if (S.mode !== 'review') {
+      const again = el('button', 'btn btn-primary', 'Otra ronda');
+      again.addEventListener('click', () => (S.mode === 'mix' ? openMix() : openTema(S.tema)));
+      box.appendChild(again);
+    }
+    const back = el('button', 'btn btn-ghost', S.mode === 'mix' ? 'Volver a las materias' : 'Volver');
+    back.addEventListener('click', leave);
+    box.appendChild(back);
     show('pgq');
+  }
+  function leave() {
+    if (S.mode === 'mix') show('subjects');
+    else if (S.mode === 'tema') show('stats');
+    else if (S.mode === 'review') show('home');
+    else if (S.mode === 'cat') { renderPick(); show('pgpick'); }
+    else open();
   }
 
   function startCat(cat) {
@@ -231,20 +285,18 @@ export function initPreguntados({ show, missedItem }) {
   }
 
   // ---------- pantalla de pregunta ----------
-  function topbar(cat) {
+  function topbar(it) {
     const t = el('div', 'topbar');
-    const back = el('button', 'back', S.mode === 'review' ? '‹ Inicio' : S.mode === 'cat' ? '‹ Categorías' : '‹ Ruleta');
-    back.addEventListener('click', () => {
-      if (S.mode === 'review') show('home');
-      else if (S.mode === 'cat') { renderPick(); show('pgpick'); }
-      else open();
-    });
+    const label = { review: '‹ Inicio', cat: '‹ Categorías', wheel: '‹ Ruleta', tema: '‹ Estadísticas', mix: '‹ Materias' };
+    const back = el('button', 'back', label[S.mode]);
+    back.addEventListener('click', leave);
     t.appendChild(back);
-    if (cat) {
-      const c = CAT_BY_ID[cat];
+    if (it) {
+      const c = catOf(it);
       const badge = el('span', 'cat-badge', `${c.icon} ${c.name}`);
       badge.style.background = c.color; badge.style.color = c.ink;
       t.appendChild(badge);
+      if (S.mode === 'mix') t.appendChild(el('span', 'pg-src', `${SUBJECTS[it.subj].icon} ${SUBJECTS[it.subj].name} · quedan ${S.queue.length}`));
     }
     return t;
   }
@@ -275,10 +327,10 @@ export function initPreguntados({ show, missedItem }) {
     S.item = it;
     const box = $('pgqInner');
     box.innerHTML = '';
-    box.appendChild(topbar(it.cat));
+    box.appendChild(topbar(it));
     box.appendChild(metaChips(it));
     current = { it, box, done: false };
-    const kinds = { mc: renderMC, haber: renderHaber, monto: renderMonto, calc: renderCalc, entry: renderEntry, variacion: renderVariacion, match: renderMatch };
+    const kinds = { write: renderWrite, mc: renderMC, haber: renderHaber, monto: renderMonto, calc: renderCalc, entry: renderEntry, variacion: renderVariacion, match: renderMatch };
     kinds[it.kind](it, box);
     show('pgq');
     $('pgq').scrollTop = 0;
@@ -290,14 +342,14 @@ export function initPreguntados({ show, missedItem }) {
     current.done = true;
     const it = current.it;
     if (tracked(it)) record(it, ok);
-    const newMedal = recordCat(it.cat, ok);
+    const newMedal = recordCat(it.cat, ok, it.subj);
     if (ok) { sfx.correct(); buzz(25); } else { sfx.wrong(); buzz([60, 40, 60]); }
     const fb = el('div', 'pg-feedback ' + (ok ? 'ok' : 'bad'));
     fb.appendChild(el('div', 'fb-title', ok ? '✅ ¡Correcto!' : '❌ No era así'));
     for (const p of parts || []) if (p) fb.appendChild(p);
     if (it.nota) fb.appendChild(expBlock('Nota', it.nota));
     if (newMedal) {
-      const c = CAT_BY_ID[it.cat];
+      const c = catOf(it);
       fb.appendChild(el('div', 'fb-medal', `🏅 ¡Medalla en ${c.name}! 3 seguidas bien.`));
       setTimeout(() => { sfx.medal(); confetti(); }, 350);
     }
@@ -313,8 +365,8 @@ export function initPreguntados({ show, missedItem }) {
       b.addEventListener('click', () => startCat(it.cat));
       row.append(b);
     } else {
-      const b = el('button', 'btn btn-primary', S.reviewQueue.length ? 'Siguiente ›' : 'Terminar');
-      b.addEventListener('click', nextReview);
+      const b = el('button', 'btn btn-primary', S.queue.length ? 'Siguiente ›' : 'Terminar');
+      b.addEventListener('click', nextQueued);
       row.append(b);
     }
     fb.appendChild(row);
@@ -368,6 +420,61 @@ export function initPreguntados({ show, missedItem }) {
     renderOptions(box, b.options, b.correct, (ok) => {
       finish(ok, [answerBlock(b.options[b.correct]), asientoTable(it.asiento), it.asiento.explicacion ? expBlock('Explicación', it.asiento.explicacion) : null]);
     });
+  }
+
+  // ---------- Inglés: escribir la respuesta ----------
+  function wordChips(palabras) {
+    const w = el('div', 'en-words');
+    for (const p of palabras) w.appendChild(el('span', null, p));
+    return w;
+  }
+  function renderWrite(it, box) {
+    const card = promptCard(it.prompt);
+    if (it.palabras) card.appendChild(wordChips(it.palabras));
+    box.appendChild(card);
+    const hint = it.tipo === 'completar' || it.tipo === 'transformar' ? 'Escribí solo lo que va en el hueco (___).' : 'Escribí la oración completa.';
+    const zone = el('div');
+    const input = el('textarea', 'en-input');
+    input.rows = it.tipo === 'completar' ? 1 : 2;
+    input.placeholder = 'Tu respuesta';
+    input.autocomplete = 'off'; input.spellcheck = false;
+    input.setAttribute('autocorrect', 'off');
+    input.setAttribute('autocapitalize', 'off');
+    input.setAttribute('lang', 'en');
+    input.addEventListener('focus', () => keepVisible(zone));
+    const acts = el('div', 'pg-actions');
+    const go = el('button', 'btn btn-primary', 'Comprobar');
+    const opts = el('button', 'btn btn-light', 'Ver opciones');
+    const submit = () => {
+      if (current.done) return;
+      const mine = input.value.trim();
+      if (!mine) { input.classList.add('shake'); setTimeout(() => input.classList.remove('shake'), 400); input.focus(); return; }
+      const ok = checkWritten(mine, it.answerText, it.aceptadas);
+      input.disabled = true; input.classList.add(ok ? 'ok' : 'bad'); input.blur();
+      const parts = [];
+      if (ok) parts.push(answerBlock(it.answerText));
+      else {
+        const cmp = el('div', 'en-compare');
+        const m = el('div', 'wrow bad-row'); m.append(el('small', null, 'Tu respuesta'), document.createTextNode(mine));
+        cmp.append(m, answerBlock(it.answerText));
+        parts.push(cmp);
+      }
+      if (it.aceptadas.length) parts.push(el('div', 'fb-line en-also', 'También vale: ' + it.aceptadas.join(' · ')));
+      parts.push(expBlock('Explicación', it.explanation));
+      finish(ok, parts);
+    };
+    go.addEventListener('click', submit);
+    input.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); submit(); } });
+    opts.addEventListener('click', () => {
+      if (current.done) return;
+      zone.innerHTML = '';
+      renderOptions(zone, it.options, it.correct, (ok) => {
+        finish(ok, [answerBlock(it.answerText), expBlock('Explicación', it.explanation)]);
+      });
+    });
+    acts.append(go, opts);
+    zone.append(el('p', 'en-hint', hint), input, acts);
+    box.appendChild(zone);
   }
 
   // ---------- tabla de asiento ----------
@@ -714,7 +821,7 @@ export function initPreguntados({ show, missedItem }) {
         redraw();
         status.textContent = `${matched} de 4 unidas${mistakes ? ` · ${mistakes} ${mistakes === 1 ? 'error' : 'errores'}` : ''}`;
         if (matched === pairs.length) {
-          for (const p of pairs) recordAnswer(p.id, firstTry.get(p.id));
+          for (const p of pairs) recordAnswer(p.id, firstTry.get(p.id), it.subj);
           finish(mistakes === 0, [mistakes ? el('div', 'fb-line', `Tuviste ${mistakes} ${mistakes === 1 ? 'error' : 'errores'} al unir.`) : null,
             ...pairs.map((p) => expBlock(p.term, p.def))]);
         }
@@ -800,9 +907,9 @@ export function initPreguntados({ show, missedItem }) {
 
   // descripción corta de un ítem (para estadísticas: "lo que más erraste")
   function describe(id) {
-    const it = ITEM_BY_ID.get(String(id));
+    const it = B().ITEM_BY_ID.get(String(id));
     if (!it) return null;
-    const c = CAT_BY_ID[it.cat];
+    const c = catOf(it);
     let a = '';
     if (it.asiento) a = it.asiento.lineas.map((l) => `${l.lado === 'H' ? 'a ' : ''}${l.cuenta} ${fmtMoney(l.monto)}`).join(' · ');
     else if (it.kind === 'calc') a = it.answerText || fmtMoney(it.answer);
@@ -810,13 +917,22 @@ export function initPreguntados({ show, missedItem }) {
     return { q: `${c.icon} ${it.question ? it.question + ' — ' : ''}${it.prompt}`, a };
   }
 
+  // al cambiar de materia
+  function reset() {
+    S.lastShown = [];
+    S.angle = 0;
+    S.queue = [];
+  }
   drawWheel();
-  void missedItem; void baseNat; void NAT_NAMES;
+  void missedItem;
 
   return {
-    open, openReview, reviewCount, medalCount, CATS, catState, describe,
+    open, openReview, openMix, openTema, reset, reviewCount, reviewIds, medalCount, catState, describe,
+    get CATS() { return B().CATS; },
     // ganchos para las pruebas
-    nextCat, spin, presentItem, startCat, BANK, ITEM_BY_ID, CATALOG, state: S,
+    nextCat, spin, presentItem, startCat, CATALOG, state: S,
+    get BANK() { return B().BANK; },
+    get ITEM_BY_ID() { return B().ITEM_BY_ID; },
     openCalc, press, calcText: () => $('calcRes').textContent,
     setMode: (m) => { S.mode = m; },
   };

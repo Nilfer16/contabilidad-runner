@@ -1,15 +1,14 @@
 import './style.css';
 import './pg/pg.css';
 import { createGame, readSecondsFor } from './game.js';
-import { ALL, RUNNER_QS, MODULOS, MODES, Deck, dealOptions, chipFor, reviewList, BY_ID } from './questions.js';
-import { store, touchStreak, currentStreak, recordAnswer } from './storage.js';
+import { ALL, RUNNER_QS, SUBJECTS, subject, Deck, dealOptions, chipFor, reviewList } from './questions.js';
+import { store, ctx, sub, setSubject, SUBJECT_IDS, touchStreak, currentStreak, recordAnswer } from './storage.js';
 import { audio, unlockAudio, sfx, buzz } from './audio.js';
 import { initPreguntados } from './pg/preguntados.js';
 import { $, fmtInt, confetti } from './ui.js';
 
-const EXAM = new Date(2026, 11, 9); // 9/12/2026
 const MAX_LIVES = 3;
-const SCREENS = ['home', 'runmenu', 'modsel', 'settings', 'over', 'stats', 'review', 'pg', 'pgpick', 'pgq'];
+const SCREENS = ['subjects', 'home', 'runmenu', 'modsel', 'settings', 'over', 'stats', 'review', 'pg', 'pgpick', 'pgq'];
 
 // ---------- estado de partida del Runner ----------
 const R = {
@@ -32,9 +31,10 @@ const R = {
 // ---------- navegación ----------
 export function show(id) {
   for (const s of SCREENS) $(s).classList.toggle('hidden', s !== id);
-  game.setVisible(id === null || ['home', 'runmenu', 'modsel', 'settings', 'over', 'stats', 'review'].includes(id));
+  game.setVisible(id === null || ['subjects', 'home', 'runmenu', 'modsel', 'settings', 'over', 'stats', 'review'].includes(id));
   const el = id && $(id);
   if (el) el.scrollTop = 0;
+  if (id === 'subjects') renderSubjects();
   if (id === 'home') renderHome();
   if (id === 'runmenu') renderRunMenu();
   if (id === 'settings') renderSettings();
@@ -52,7 +52,7 @@ const game = createGame($('scene'), {
     R.q = q;
     R.deal = dealOptions(q);
     showQuestion(q, R.deal);
-    const text = q.pregunta + R.deal.lanes.join('');
+    const text = q.pregunta + (q.palabras ? q.palabras.join(' ') : '') + R.deal.lanes.join('');
     return { ...R.deal, readSeconds: readSecondsFor(text, store.data.readFactor || 1) };
   },
   questionShown(info, t) { R.qTiming = t; },
@@ -65,6 +65,7 @@ window.__qs = ALL;
 window.__runnerQs = RUNNER_QS;
 window.__deal = dealOptions;
 window.__store = store;
+window.__subjects = SUBJECTS;
 window.__readSeconds = readSecondsFor;
 
 function setPlayUI(on) {
@@ -89,8 +90,9 @@ function showQuestion(q, deal) {
   const chipEl = $('qchip');
   chipEl.textContent = chip.text;
   chipEl.className = 'chip ' + chip.cls;
-  $('qtema').textContent = `Módulo ${q.modulo} · ${q.tema}`;
+  $('qtema').textContent = `${subject().group} ${q.modulo} · ${q.tema}`;
   $('qtext').textContent = q.pregunta;
+  showWords(q.palabras);
   const card = $('qcard');
   card.classList.remove('enter'); void card.offsetWidth; card.classList.add('enter');
   document.querySelectorAll('.ans').forEach((el, i) => {
@@ -99,6 +101,14 @@ function showQuestion(q, deal) {
   });
   markLane(game.S.lane);
   requestAnimationFrame(layoutViewport);
+}
+
+// palabras desordenadas (preguntas de "ordenar")
+function showWords(palabras) {
+  const w = $('qwords');
+  w.innerHTML = '';
+  w.classList.toggle('hidden', !palabras);
+  for (const p of palabras || []) { const s = document.createElement('span'); s.textContent = p; w.appendChild(s); }
 }
 
 function markLane(l) {
@@ -188,14 +198,15 @@ function startGame(mode, modules = []) {
   game.setVisible(true);
   setPlayUI(true);
   $('qtext').textContent = '¡Preparate!';
-  $('qchip').textContent = MODES[mode].name.toUpperCase();
+  showWords(null);
+  $('qchip').textContent = subject().modes[mode].name.toUpperCase();
   $('qchip').className = 'chip chip-poco';
   $('qtema').textContent = '';
   document.querySelectorAll('.ans-text').forEach((e) => (e.textContent = ''));
   updateHud();
   requestAnimationFrame(layoutViewport);
   game.start();
-  if (store.data.totalGames < 3) {
+  if (sub().totalGames < 3) {
     $('hint').classList.remove('hidden');
     setTimeout(() => $('hint').classList.add('hidden'), 4500);
   }
@@ -215,7 +226,7 @@ function endGame() {
   $('pause').classList.add('hidden');
   $('hint').classList.add('hidden');
 
-  const d = store.data, rn = d.runner;
+  const d = sub(), rn = d.runner;
   const prevHits = rn.bestHits, prevStreak = rn.bestStreak;
   const key = modeKey();
   const prevMode = rn.byMode[key] || { hits: 0, streak: 0 };
@@ -246,7 +257,7 @@ function endGame() {
   list.innerHTML = '';
   $('missedTitle').textContent = R.missed.length ? `Para repasar (${R.missed.length})` : 'Para repasar';
   if (!R.missed.length) list.innerHTML = '<p class="empty">¡No erraste ninguna! 🎉</p>';
-  for (const m of R.missed) list.appendChild(missedItem(BY_ID.get(m.id), `Elegiste: ${m.mine}`));
+  for (const m of R.missed) list.appendChild(missedItem(subject().byId.get(m.id), `Elegiste: ${m.mine}`));
   show('over');
   if (isRecord) { sfx.record(); confetti(); }
 }
@@ -261,18 +272,53 @@ export function missedItem(q, extra, answerText) {
   return el;
 }
 
-// ---------- inicio ----------
-function renderHome() {
-  const d = store.data;
+// ---------- materias ----------
+function examDays(id) {
+  const [y, m, d] = String(store.data.exams[id] || '').split('-').map(Number);
+  if (!y) return null;
   const today = new Date(); today.setHours(0, 0, 0, 0);
-  const days = Math.round((EXAM - today) / 86400000);
-  $('countdown').textContent = days > 1 ? `📅 Faltan ${days} días para el examen` : days === 1 ? '📅 ¡El examen es mañana!' : days === 0 ? '📅 ¡Hoy es el examen! Éxitos' : '🎓 ¡Examen rendido!';
+  return Math.round((new Date(y, m - 1, d) - today) / 86400000);
+}
+function countdownText(id) {
+  const days = examDays(id);
+  if (days == null) return '📅 Poné la fecha del examen en Ajustes';
+  return days > 1 ? `📅 Faltan ${days} días para el examen` : days === 1 ? '📅 ¡El examen es mañana!' : days === 0 ? '📅 ¡Hoy es el examen! Éxitos' : '🎓 ¡Examen rendido!';
+}
+// errores pendientes de una materia (Runner y Preguntados, sin contar dos veces)
+function pendingCount(id) {
+  return new Set([...reviewList(id).map((q) => q.id), ...pg.reviewIds(id)]).size;
+}
+function renderSubjects() {
+  for (const id of SUBJECT_IDS) {
+    $('subjExam-' + id).textContent = countdownText(id);
+    const st = currentStreak(id), n = pendingCount(id);
+    $('subjStat-' + id).textContent = [st ? `🔥 ${st} ${st === 1 ? 'día' : 'días'}` : 'Sin racha', n ? `${n} para repasar` : 'sin errores pendientes'].join(' · ');
+  }
+  const total = SUBJECT_IDS.reduce((t, id) => t + pendingCount(id), 0);
+  $('mixInfo').textContent = total ? `Las dos materias juntas · ${total} errores pendientes` : 'Preguntas de las dos materias juntas';
+  renderCloud();
+}
+function chooseSubject(id) {
+  setSubject(id);
+  pg.reset();
+  show('home');
+}
+document.querySelectorAll('[data-subj]').forEach((b) => b.addEventListener('click', () => { unlockAudio(); chooseSubject(b.dataset.subj); }));
+$('goMix').addEventListener('click', () => { unlockAudio(); pg.reset(); pg.openMix(); });
+
+// ---------- inicio de la materia ----------
+function renderHome() {
+  const m = subject(), d = sub();
+  $('homeLogo').textContent = m.icon;
+  $('homeTitle').textContent = m.name;
+  $('countdown').textContent = countdownText(m.id);
   const st = currentStreak();
   $('streak').textContent = st > 0 ? `🔥 ${st} ${st === 1 ? 'día' : 'días'} seguidos` : '🔥 Jugá hoy y empezá tu racha';
   $('homeRunnerStat').textContent = d.totalGames ? `Récord: ${d.runner.bestHits} aciertos · racha ${d.runner.bestStreak}` : 'Todavía no jugaste';
+  $('pgDesc').textContent = m.pgDesc;
   const medals = pg.medalCount();
   $('homePgStat').textContent = d.pg.answered ? `${d.pg.answered} respuestas · ${medals} 🏅` : 'Todavía no jugaste';
-  const n = reviewList().length + pg.reviewCount();
+  const n = pendingCount(m.id);
   $('homeReview').textContent = n ? `${n} para repasar` : 'No tenés errores pendientes';
   $('goReview').disabled = !n;
   renderCloud();
@@ -281,12 +327,18 @@ $('goRunner').addEventListener('click', () => { unlockAudio(); show('runmenu'); 
 $('goPg').addEventListener('click', () => { unlockAudio(); pg.open(); });
 $('goReview').addEventListener('click', () => show('review'));
 $('btnStats').addEventListener('click', () => show('stats'));
-$('btnSettings').addEventListener('click', () => show('settings'));
+
+let settingsFrom = 'subjects';
+const openSettings = (from) => { settingsFrom = from; show('settings'); };
+$('btnSettings').addEventListener('click', () => openSettings('home'));
+$('btnSettingsTop').addEventListener('click', () => openSettings('subjects'));
+$('setBack').addEventListener('click', () => show(settingsFrom));
 
 function renderReview() {
   const a = reviewList().length, b = pg.reviewCount();
   $('revRunnerN').textContent = a ? `${a} ${a === 1 ? 'pregunta' : 'preguntas'}` : 'Nada para repasar';
-  $('revPgN').textContent = b ? `${b} ${b === 1 ? 'ítem' : 'ítems'} (asientos, cálculos, teoría…)` : 'Nada para repasar';
+  const detail = ctx.subject === 'conta' ? ' (asientos, cálculos, teoría…)' : '';
+  $('revPgN').textContent = b ? `${b} ${b === 1 ? 'ítem' : 'ítems'}${detail}` : 'Nada para repasar';
   $('revRunner').disabled = !a;
   $('revPg').disabled = !b;
 }
@@ -296,14 +348,14 @@ $('revPg').addEventListener('click', () => pg.openReview());
 // ---------- menú del Runner ----------
 const MODE_ICONS = { normal: '🏃', modulo: '📚', tomadas: '⭐', repaso: '🔁', analice: '🔍' };
 function renderRunMenu() {
-  const d = store.data;
+  const d = sub();
   $('menuBest').textContent = d.runner.bestHits;
   $('menuCombo').textContent = d.runner.bestStreak;
   $('menuGames').textContent = d.totalGames;
   const box = $('modes');
   box.innerHTML = '';
   const nReview = reviewList().length;
-  for (const [k, m] of Object.entries(MODES)) {
+  for (const [k, m] of Object.entries(subject().modes)) {
     const b = document.createElement('button');
     b.className = 'mode-btn' + (k === 'normal' ? ' main' : '');
     b.dataset.mode = k;
@@ -330,12 +382,13 @@ function renderCloud() {
     error: '💾 Guardado en este dispositivo (no se pudo conectar con tu cuenta; se reintenta al guardar).',
     none: '💾 Tu progreso se guarda en este dispositivo.',
   };
-  $('cloud').textContent = map[store.cloud] || map.none;
+  $('cloud').textContent = $('cloudTop').textContent = map[store.cloud] || map.none;
 }
 store.listeners.push(() => {
   audio.muted = !!store.data.muted;
   renderMute();
-  if (!$('home').classList.contains('hidden')) renderHome();
+  if (!$('subjects').classList.contains('hidden')) renderSubjects();
+  else if (!$('home').classList.contains('hidden')) renderHome();
   else renderCloud();
 });
 
@@ -361,9 +414,11 @@ $('pgMute').addEventListener('click', toggleMute);
 function renderSettings() {
   const f = store.data.readFactor || 1;
   document.querySelectorAll('#readFactor button').forEach((b) => b.classList.toggle('on', Number(b.dataset.f) === f));
-  const short = RUNNER_QS.find((q) => q.id === 70);
-  const long = RUNNER_QS.find((q) => q.id === 233);
+  const len = (q) => (q.pregunta + q.opciones.join('')).length;
+  const sorted = subject().runner.slice().sort((x, y) => len(x) - len(y));
+  const short = sorted[0], long = sorted[sorted.length - 1];
   const sec = (q) => Math.round(readSecondsFor(q.pregunta + q.opciones.join(''), f));
+  for (const id of SUBJECT_IDS) $('exam-' + id).value = store.data.exams[id] || '';
   $('readExample').textContent = `Con ×${String(f).replace('.', ',')}: una pregunta corta te da ${sec(short)} s y una larga, ${sec(long)} s.`;
   renderMute();
 }
@@ -373,14 +428,25 @@ document.querySelectorAll('#readFactor button').forEach((b) => b.addEventListene
   renderSettings();
 }));
 
-// ---------- elegir módulos ----------
-const selMods = new Set();
+for (const id of SUBJECT_IDS) {
+  $('exam-' + id).addEventListener('change', (e) => {
+    store.data.exams[id] = e.target.value;
+    store.save();
+  });
+}
+
+// ---------- elegir módulos / unidades ----------
+const selBySubject = { conta: new Set(), ingles: new Set() };
+let selMods = selBySubject.conta;
 function openModSel() {
+  const m = subject();
+  selMods = selBySubject[m.id];
+  $('modTitle').textContent = m.id === 'conta' ? 'Elegí los módulos' : 'Elegí las unidades';
   const g = $('modgrid');
   g.innerHTML = '';
-  for (const [n, name] of Object.entries(MODULOS)) {
+  for (const [n, name] of Object.entries(m.groups)) {
     const num = Number(n);
-    const cnt = RUNNER_QS.filter((q) => q.modulo === num).length;
+    const cnt = m.runner.filter((q) => q.modulo === num).length;
     const b = document.createElement('button');
     b.className = selMods.has(num) ? 'on' : '';
     b.innerHTML = `<span class="num">${n}</span><span class="nm"></span><span class="cnt">${cnt} preg.</span>`;
@@ -417,7 +483,7 @@ $('btnMenu').addEventListener('click', () => show('runmenu'));
 
 // ---------- estadísticas ----------
 function renderStats() {
-  const d = store.data, rn = d.runner;
+  const m = subject(), d = sub(), rn = d.runner;
   const hb = $('histBars');
   hb.innerHTML = '';
   const hist = d.history;
@@ -441,10 +507,10 @@ function renderStats() {
     ['Preguntados · respuestas', d.pg.answered],
     ['Preguntados · medallas', pg.medalCount() + ' de ' + pg.CATS.length],
   ];
-  for (const [k, m] of Object.entries(MODES)) {
+  for (const [k, md] of Object.entries(m.modes)) {
     if (k === 'modulo') {
-      for (const kk of Object.keys(rn.byMode).filter((x) => x.startsWith('modulo:'))) rows.push([`Módulos ${kk.slice(7).replace(/-/g, ', ')}`, rn.byMode[kk].hits + ' aciertos']);
-    } else if (rn.byMode[k]) rows.push([m.name, rn.byMode[k].hits + ' aciertos']);
+      for (const kk of Object.keys(rn.byMode).filter((x) => x.startsWith('modulo:'))) rows.push([`${m.group} ${kk.slice(7).replace(/-/g, ', ')}`, rn.byMode[kk].hits + ' aciertos']);
+    } else if (rn.byMode[k]) rows.push([md.name, rn.byMode[k].hits + ' aciertos']);
   }
   if (rn.legacyBest) rows.push(['Récord de puntos (versión anterior)', fmtInt(rn.legacyBest)]);
   for (const [label, val] of rows) {
@@ -464,14 +530,39 @@ function renderStats() {
     pgb.appendChild(barRow(`${c.icon} ${c.name}${st.medal ? ' 🏅' : ''}`, st.recent.length ? `${pct}% · ${st.total} resp.` : 'sin jugar', pct));
   }
 
+  // por módulo (Contabilidad, en orden) o por unidad y tema (Inglés, de peor a mejor)
+  const english = m.id === 'ingles';
+  const tally = (list) => {
+    let r = 0, w = 0;
+    for (const q of list) { const e = d.q[q.id]; if (e) { r += e.r; w += e.w; } }
+    return { r, w, tot: r + w, pct: r + w ? Math.round((r / (r + w)) * 100) : 0 };
+  };
+  const worstFirst = (a, b) => (a.tot ? 0 : 1) - (b.tot ? 0 : 1) || a.pct - b.pct || b.w - a.w;
+  const info = (t) => (t.tot ? `${t.pct}% · ✔ ${t.r} · ✘ ${t.w}` : 'sin jugar');
+
+  $('groupTitle').textContent = english ? 'Por unidad · de peor a mejor' : 'Aciertos por módulo (preguntas)';
   const mb = $('modBars');
   mb.innerHTML = '';
-  for (const [n, name] of Object.entries(MODULOS)) {
-    let r = 0, w = 0;
-    for (const q of ALL) if (q.modulo === Number(n)) { const e = d.q[q.id]; if (e) { r += e.r; w += e.w; } }
-    const tot = r + w;
-    const pct = tot ? Math.round((r / tot) * 100) : 0;
-    mb.appendChild(barRow(`${n}. ${name}`, tot ? pct + '% · ' + tot + ' resp.' : 'sin jugar', pct));
+  const groups = Object.entries(m.groups).map(([n, name]) => ({ n, name, ...tally(m.all.filter((q) => q.modulo === Number(n))) }));
+  if (english) groups.sort(worstFirst);
+  for (const g of groups) mb.appendChild(barRow(`${english ? 'Unit ' : ''}${g.n}. ${g.name}`, info(g), g.pct));
+
+  $('themeSec').classList.toggle('hidden', !english);
+  const th = $('themeBars');
+  th.innerHTML = '';
+  if (english) {
+    const temas = [...new Set(m.all.map((q) => q.tema))].map((tema) => ({ tema, ...tally(m.all.filter((q) => q.tema === tema)) }));
+    temas.sort(worstFirst);
+    for (const t of temas) {
+      const row = barRow(t.tema, info(t), t.pct);
+      const b = document.createElement('button');
+      b.className = 'btn btn-light small practice';
+      b.dataset.tema = t.tema;
+      b.textContent = 'Practicar este tema';
+      b.addEventListener('click', () => { unlockAudio(); pg.openTema(t.tema); });
+      row.appendChild(b);
+      th.appendChild(row);
+    }
   }
 
   const tm = $('topMissed');
@@ -483,7 +574,7 @@ function renderStats() {
   if (!worst.length) tm.innerHTML = '<p class="empty">Todavía no erraste ninguna.</p>';
   for (const { id, e } of worst) {
     const extra = `Errada ${e.w} ${e.w === 1 ? 'vez' : 'veces'} · acertada ${e.r}` + (e.k >= 3 ? ' · ✅ ya la dominás' : '');
-    if (typeof id === 'number') { const q = BY_ID.get(id); if (q) tm.appendChild(missedItem(q, extra)); }
+    if (typeof id === 'number') { const q = m.byId.get(id); if (q) tm.appendChild(missedItem(q, extra)); }
     else { const it = pg.describe(id); if (it) tm.appendChild(missedItem({ pregunta: it.q }, extra, it.a)); }
   }
 }
@@ -556,11 +647,11 @@ window.__pg = pg;
 
 // ---------- inicio ----------
 audio.muted = !!store.data.muted;
-show('home');
+show('subjects');
 store.connectCloud();
 
 try {
-  if ('serviceWorker' in navigator && location.protocol === 'https:' && window.self === window.top) {
+  if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost') && window.self === window.top) {
     navigator.serviceWorker.register('./sw.js').catch(() => {});
   }
 } catch (e) { /* no disponible */ }

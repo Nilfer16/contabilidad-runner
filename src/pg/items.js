@@ -1,6 +1,6 @@
 // Banco de ítems del Preguntados, armado SOLO a partir de los dos archivos de datos.
 import asientosData from '../data/asientos_contabilidad.json';
-import { ALL, CALC_IDS, BY_ID } from '../questions.js';
+import { ALL, CALC_IDS, BY_ID, EN } from '../questions.js';
 import { parseAmount } from './calc.js';
 
 export const ASIENTOS = asientosData.asientos;
@@ -190,6 +190,65 @@ export function buildBank() {
   return bank;
 }
 
-export const BANK = buildBank();
-export const ITEM_BY_ID = new Map(BANK.map((it) => [String(it.id), it]));
-export function itemsOf(cat) { return BANK.filter((it) => it.cat === cat); }
+// ---------- Inglés ----------
+export const EN_CATS = [
+  { id: 'tenses', icon: '⏳', name: 'Tenses', color: '#2F7BFF', ink: '#ffffff' },
+  { id: 'modals', icon: '🔀', name: 'Modals & conditionals', color: '#0DDC62', ink: '#04220f' },
+  { id: 'passive', icon: '💬', name: 'Passive & reported speech', color: '#A14BFF', ink: '#ffffff' },
+  { id: 'clauses', icon: '🧩', name: 'Clauses & quantifiers', color: '#FF8A1F', ink: '#2b1500' },
+  { id: 'rewrite', icon: '✏️', name: 'Paraphrasing', color: '#FFD23F', ink: '#3b2c00' },
+  { id: 'mistake', icon: '🔍', name: 'Find the mistake', color: '#FF4D6D', ink: '#ffffff' },
+];
+
+const MODAL_TEMAS = ['Modales de obligación', 'Consejo', 'Deducción', 'Condicionales 0-1-2', 'unless', 'Third conditional'];
+const CLAUSE_TEMAS = ['Relative clauses', 'Quantifiers', 'some-, any-, no-, every-', 'so / such', 'I wish / If only', 'Gerundio e infinitivo'];
+
+// categoría "de tema" de cada pregunta
+export function temaCat(q) {
+  if (q.modulo <= 4) return 'tenses';
+  if (MODAL_TEMAS.includes(q.tema)) return 'modals';
+  if (CLAUSE_TEMAS.includes(q.tema)) return 'clauses';
+  if (q.tema === 'Voz pasiva' || q.tema === 'Have something done' || q.tema === 'Say vs tell' || q.tema.startsWith('Reported speech')) return 'passive';
+  return null;
+}
+// categoría "de tipo" (además de la de tema)
+const tipoCat = (q) => (q.tipo === 'transformar' ? 'rewrite' : q.tipo === 'error' || q.tipo === 'ordenar' ? 'mistake' : null);
+
+export function enItem(q, cat) {
+  return {
+    id: q.id, cat, subj: 'ingles', kind: q.tipo === 'opcion' ? 'mc' : 'write', tipo: q.tipo,
+    prompt: q.pregunta, palabras: q.palabras,
+    options: q.opciones.slice(), correct: 0,
+    answerText: q.respuesta, aceptadas: q.aceptadas,
+    explanation: q.explicacion, chip: q.prioridad, prioridad: q.prioridad,
+    confirm: q.confianza === 'confirmar',
+    tema: `Unit ${q.modulo} · ${q.tema}`, temaName: q.tema,
+  };
+}
+
+function buildEnBank() {
+  const bank = [];
+  for (const q of EN) {
+    for (const cat of [temaCat(q), tipoCat(q)]) if (cat) bank.push(enItem(q, cat));
+  }
+  return bank;
+}
+
+// ---------- bancos por materia ----------
+function makeBank(subj, cats, list) {
+  for (const it of list) it.subj = subj;
+  const byId = new Map();
+  for (const it of list) if (!byId.has(String(it.id))) byId.set(String(it.id), it);
+  return {
+    CATS: cats,
+    CAT_BY_ID: Object.fromEntries(cats.map((c) => [c.id, c])),
+    BANK: list,
+    ITEM_BY_ID: byId,
+    itemsOf: (cat) => list.filter((it) => it.cat === cat),
+  };
+}
+
+export const BANKS = {
+  conta: makeBank('conta', CATS, buildBank()),
+  ingles: makeBank('ingles', EN_CATS, buildEnBank()),
+};

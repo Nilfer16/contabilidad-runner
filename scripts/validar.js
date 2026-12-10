@@ -20,29 +20,42 @@ export function validarAsientos(data) {
   return errores;
 }
 
+export function validarIngles(data) {
+  const errores = [];
+  if (data.length !== 206) errores.push(`inglés: se esperaban 206 preguntas y hay ${data.length}`);
+  if (new Set(data.map((q) => q.id)).size !== data.length) errores.push('inglés: hay ids repetidos');
+  for (const q of data) {
+    if (!Array.isArray(q.opciones) || q.opciones.length !== 3) errores.push(`inglés ${q.id}: no tiene 3 opciones`);
+    else if (q.opciones[q.correcta] !== q.respuesta) errores.push(`inglés ${q.id}: la respuesta no coincide con la opción correcta`);
+  }
+  return errores;
+}
+
+const leer = (nombre) => JSON.parse(readFileSync(new URL('../src/data/' + nombre, import.meta.url), 'utf8'));
+
 export function validarDatos() {
-  const url = new URL('../src/data/asientos_contabilidad.json', import.meta.url);
-  const data = JSON.parse(readFileSync(url, 'utf8'));
-  return { total: data.asientos.length, errores: validarAsientos(data) };
+  const data = leer('asientos_contabilidad.json');
+  const en = leer('preguntas_ingles.json');
+  return { total: data.asientos.length, ingles: en.length, errores: [...validarAsientos(data), ...validarIngles(en)] };
 }
 
 export function validarPlugin() {
   return {
     name: 'validar-asientos',
     buildStart() {
-      const { total, errores } = validarDatos();
+      const { total, ingles, errores } = validarDatos();
       if (errores.length) {
-        console.warn(`\n⚠️  Validación de asientos: ${errores.length} problema(s)`);
+        console.warn(`\n⚠️  Validación de datos: ${errores.length} problema(s)`);
         for (const e of errores) console.warn('   - ' + e);
       } else {
-        console.log(`✔ Validación: los ${total} asientos balancean.`);
+        console.log(`✔ Validación: los ${total} asientos balancean y las ${ingles} preguntas de inglés están bien armadas.`);
       }
     },
   };
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
-  const { total, errores } = validarDatos();
+  const { total, ingles, errores } = validarDatos();
   if (errores.length) { console.error(errores.join('\n')); process.exit(1); }
-  console.log(`✔ Los ${total} asientos balancean.`);
+  console.log(`✔ Los ${total} asientos balancean y las ${ingles} preguntas de inglés están bien armadas.`);
 }

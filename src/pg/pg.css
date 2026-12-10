@@ -189,3 +189,23 @@ input { font-family: inherit; -webkit-user-select: text; user-select: text; touc
 .ck.op { background: #dbe9ff; color: #1d4ea8; }
 .ck.fn { background: #ffe1c4; color: #6b3400; }
 .mt-item.done { color: var(--ink); background: #fff; }
+
+/* ===== Inglés y selector de materia ===== */
+.gc-en { background: linear-gradient(135deg, #7fb0ff, #b98bff); color: #130b33; }
+.en-words { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+.en-words span { background: #e8eef2; color: var(--ink); border-radius: 8px; padding: 5px 10px; font-weight: 800; font-size: 16px; }
+.en-hint { font-size: 16px; color: #b9c7d0; margin: 12px 0 6px; }
+.en-input {
+  width: 100%; font-family: inherit; font-size: 19px; font-weight: 700; line-height: 1.35; padding: 12px; resize: none;
+  border-radius: 14px; border: 2px solid #cfd8de; background: #fff; color: var(--ink); outline: none;
+  -webkit-user-select: text; user-select: text;
+}
+.en-input:focus { border-color: var(--acc); }
+.en-input.ok { border-color: var(--acc); background: #dcfbe8; }
+.en-input.bad { border-color: var(--bad); background: #ffe8ea; }
+.en-compare { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; align-items: stretch; }
+.en-compare .wrow { overflow-wrap: anywhere; margin-bottom: 0; }
+.en-also { color: var(--muted); font-size: 16px; }
+.date-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 8px; font-weight: 700; }
+.date-row input { font-size: 17px; font-weight: 700; padding: 10px; border-radius: 12px; border: 2px solid rgba(255,255,255,.25); background: #fff; color: var(--ink); }
+.modbars .btn.practice { margin: 8px 0 6px; }

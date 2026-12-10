@@ -30,6 +30,7 @@
 
     <div id="qcard" class="hidden">
       <div class="qmeta"><span class="chip" id="qchip"></span><span class="qtema" id="qtema"></span></div>
+      <div class="en-words hidden" id="qwords"></div>
       <div class="qtext" id="qtext"></div>
       <div class="qtimer"><div id="qtimerFill"></div></div>
     </div>
@@ -43,12 +44,38 @@
     <div id="popups"></div>
     <div id="hint" class="hidden">Deslizá ◀ ▶ o tocá un costado para cambiar de carril</div>
 
-    <!-- ===== Inicio ===== -->
-    <section id="home" class="screen">
+    <!-- ===== Elegir materia ===== -->
+    <section id="subjects" class="screen">
       <div class="screen-inner">
         <div class="brand">
-          <div class="logo">📒</div>
-          <h1>Contabilidad<br /><span>para el examen</span></h1>
+          <div class="logo">📚</div>
+          <h1>¿Qué<br /><span>estudiamos hoy?</span></h1>
+        </div>
+        <button class="game-card gc-runner" data-subj="conta">
+          <span class="gc-icon">📒</span>
+          <span class="gc-body"><span class="gc-title">Contabilidad</span><span class="gc-desc" id="subjExam-conta"></span><span class="gc-stat" id="subjStat-conta"></span></span>
+        </button>
+        <button class="game-card gc-en" data-subj="ingles">
+          <span class="gc-icon">🔤</span>
+          <span class="gc-body"><span class="gc-title">Inglés</span><span class="gc-desc" id="subjExam-ingles"></span><span class="gc-stat" id="subjStat-ingles"></span></span>
+        </button>
+        <button class="review-card" id="goMix">
+          <span>🔀</span><span class="rc-text"><b>Repaso mixto</b><span id="mixInfo"></span></span>
+        </button>
+        <div class="menu-row">
+          <button class="btn btn-ghost" id="btnSettingsTop">⚙️ Ajustes</button>
+        </div>
+        <p class="cloud" id="cloudTop"></p>
+      </div>
+    </section>
+
+    <!-- ===== Inicio de la materia ===== -->
+    <section id="home" class="screen hidden">
+      <div class="screen-inner">
+        <div class="topbar"><button class="back" data-go="subjects">‹ Materias</button></div>
+        <div class="brand">
+          <div class="logo" id="homeLogo">📒</div>
+          <h1 id="homeTitle">Contabilidad</h1>
         </div>
         <div class="pills">
           <div class="pill pill-exam" id="countdown"></div>
@@ -60,7 +87,7 @@
         </button>
         <button class="game-card gc-pg" id="goPg">
           <span class="gc-icon">🎡</span>
-          <span class="gc-body"><span class="gc-title">Preguntados</span><span class="gc-desc">Girá la ruleta: asientos, cálculos, teoría y más</span><span class="gc-stat" id="homePgStat"></span></span>
+          <span class="gc-body"><span class="gc-title">Preguntados</span><span class="gc-desc" id="pgDesc"></span><span class="gc-stat" id="homePgStat"></span></span>
         </button>
         <button class="review-card" id="goReview">
           <span>🔁</span><span class="rc-text"><b>Repaso de errores</b><span id="homeReview"></span></span>
@@ -90,7 +117,7 @@
     <!-- ===== Elegir módulos ===== -->
     <section id="modsel" class="screen hidden">
       <div class="screen-inner">
-        <div class="topbar"><button class="back" data-go="runmenu">‹ Volver</button><h2>Elegí los módulos</h2></div>
+        <div class="topbar"><button class="back" data-go="runmenu">‹ Volver</button><h2 id="modTitle">Elegí los módulos</h2></div>
         <div class="modgrid" id="modgrid"></div>
         <button class="btn btn-primary btn-big" id="btnModGo" disabled>Jugar</button>
       </div>
@@ -99,7 +126,10 @@
     <!-- ===== Ajustes ===== -->
     <section id="settings" class="screen hidden">
       <div class="screen-inner">
-        <div class="topbar"><button class="back" data-go="home">‹ Inicio</button><h2>⚙️ Ajustes</h2></div>
+        <div class="topbar"><button class="back" id="setBack">‹ Volver</button><h2>⚙️ Ajustes</h2></div>
+        <h3>Fechas de examen</h3>
+        <label class="date-row"><span>📒 Contabilidad</span><input type="date" id="exam-conta" /></label>
+        <label class="date-row"><span>🔤 Inglés</span><input type="date" id="exam-ingles" /></label>
         <h3>Tiempo de lectura en el Runner</h3>
         <p class="howto">El tiempo hasta los portales depende del largo de la pregunta. Si no te alcanza, multiplicalo.</p>
         <div class="seg" id="readFactor">
@@ -170,8 +200,12 @@
         <div class="modebest" id="modeBest"></div>
         <h3>Preguntados · dominio por categoría</h3>
         <div class="modbars" id="pgBars"></div>
-        <h3>Aciertos por módulo (preguntas)</h3>
+        <h3 id="groupTitle">Aciertos por módulo (preguntas)</h3>
         <div class="modbars" id="modBars"></div>
+        <div id="themeSec" class="hidden">
+          <h3>Por tema · de peor a mejor</h3>
+          <div class="modbars" id="themeBars"></div>
+        </div>
         <h3>Lo que más erraste</h3>
         <div class="missed" id="topMissed"></div>
       </div>

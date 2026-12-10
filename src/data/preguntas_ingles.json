@@ -1,0 +1,4005 @@
+[
+  {
+    "id": 1,
+    "unidad": 1,
+    "unidad_nombre": "Present simple y continuous",
+    "tema": "Present simple vs continuous",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "She usually ___ to work by bus.",
+    "opciones": [
+      "is going",
+      "goes",
+      "go"
+    ],
+    "correcta": 1,
+    "respuesta": "goes",
+    "aceptadas": [],
+    "explicacion": "Rutina (usually) → present simple; con she se agrega -s/-es. Ej.: He usually gets up at 7.",
+    "confianza": "alta"
+  },
+  {
+    "id": 2,
+    "unidad": 1,
+    "unidad_nombre": "Present simple y continuous",
+    "tema": "Present simple vs continuous",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "Look! It ___.",
+    "opciones": [
+      "snow",
+      "snows",
+      "is snowing"
+    ],
+    "correcta": 2,
+    "respuesta": "is snowing",
+    "aceptadas": [],
+    "explicacion": "Algo que pasa ahora (Look!) → present continuous. Ej.: Listen! The baby is crying.",
+    "confianza": "alta"
+  },
+  {
+    "id": 3,
+    "unidad": 1,
+    "unidad_nombre": "Present simple y continuous",
+    "tema": "Present simple vs continuous",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "This week I ___ with my cousins.",
+    "opciones": [
+      "stay",
+      "stays",
+      "am staying"
+    ],
+    "correcta": 2,
+    "respuesta": "am staying",
+    "aceptadas": [],
+    "explicacion": "Situación temporal (this week) → present continuous. Ej.: We're living in London at the moment.",
+    "confianza": "alta"
+  },
+  {
+    "id": 4,
+    "unidad": 1,
+    "unidad_nombre": "Present simple y continuous",
+    "tema": "Present simple vs continuous",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "Water ___ at 100 °C.",
+    "opciones": [
+      "is boiling",
+      "boil",
+      "boils"
+    ],
+    "correcta": 2,
+    "respuesta": "boils",
+    "aceptadas": [],
+    "explicacion": "Hecho científico → present simple. Ej.: The Earth goes around the Sun.",
+    "confianza": "alta"
+  },
+  {
+    "id": 5,
+    "unidad": 1,
+    "unidad_nombre": "Present simple y continuous",
+    "tema": "Present simple vs continuous",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "My little brother is always ___ my things!",
+    "opciones": [
+      "take",
+      "taking",
+      "takes"
+    ],
+    "correcta": 1,
+    "respuesta": "taking",
+    "aceptadas": [],
+    "explicacion": "always + present continuous = algo que pasa mucho y molesta. Ej.: She's always complaining.",
+    "confianza": "alta"
+  },
+  {
+    "id": 6,
+    "unidad": 1,
+    "unidad_nombre": "Present simple y continuous",
+    "tema": "Present simple vs continuous",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "We ___ to the cinema once a month.",
+    "opciones": [
+      "go",
+      "are going",
+      "goes"
+    ],
+    "correcta": 0,
+    "respuesta": "go",
+    "aceptadas": [],
+    "explicacion": "Hábito con expresión de frecuencia (once a month) → present simple. Ej.: I watch TV twice a day.",
+    "confianza": "alta"
+  },
+  {
+    "id": 7,
+    "unidad": 1,
+    "unidad_nombre": "Present simple y continuous",
+    "tema": "Present simple vs continuous",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "___ your brother play football on Saturdays?",
+    "opciones": [
+      "Do",
+      "Is",
+      "Does"
+    ],
+    "correcta": 2,
+    "respuesta": "Does",
+    "aceptadas": [],
+    "explicacion": "Pregunta en present simple con he/she/it → Does + verbo base. Ej.: Does she like pizza?",
+    "confianza": "alta"
+  },
+  {
+    "id": 8,
+    "unidad": 1,
+    "unidad_nombre": "Present simple y continuous",
+    "tema": "Present simple vs continuous",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "I ___ a great time at this party!",
+    "opciones": [
+      "have",
+      "has",
+      "'m having"
+    ],
+    "correcta": 2,
+    "respuesta": "'m having",
+    "aceptadas": [],
+    "explicacion": "have en sentido de acción (pasarla bien) sí va en continuous. Ej.: We're having lunch now.",
+    "confianza": "alta"
+  },
+  {
+    "id": 9,
+    "unidad": 1,
+    "unidad_nombre": "Present simple y continuous",
+    "tema": "Present simple vs continuous",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "At the moment I ___ about what you said.",
+    "opciones": [
+      "think",
+      "thinks",
+      "'m thinking"
+    ],
+    "correcta": 2,
+    "respuesta": "'m thinking",
+    "aceptadas": [],
+    "explicacion": "think = proceso de pensar (acción) → continuous. think = opinión → simple. Ej.: I'm thinking about it.",
+    "confianza": "alta"
+  },
+  {
+    "id": 10,
+    "unidad": 1,
+    "unidad_nombre": "Present simple y continuous",
+    "tema": "Present simple vs continuous",
+    "prioridad": "tomada",
+    "tipo": "completar",
+    "pregunta": "My dad ___ (not/work) on Sundays.",
+    "opciones": [
+      "don't work",
+      "doesn't work",
+      "doesn't works"
+    ],
+    "correcta": 1,
+    "respuesta": "doesn't work",
+    "aceptadas": [
+      "does not work"
+    ],
+    "explicacion": "Negativo con he/she/it: doesn't + verbo base, sin -s. Ej.: She doesn't eat meat.",
+    "confianza": "alta"
+  },
+  {
+    "id": 11,
+    "unidad": 1,
+    "unidad_nombre": "Present simple y continuous",
+    "tema": "Present simple vs continuous",
+    "prioridad": "tomada",
+    "tipo": "completar",
+    "pregunta": "Be quiet! The baby ___ (sleep).",
+    "opciones": [
+      "is sleeping",
+      "sleeps",
+      "is sleep"
+    ],
+    "correcta": 0,
+    "respuesta": "is sleeping",
+    "aceptadas": [
+      "'s sleeping"
+    ],
+    "explicacion": "Pasa ahora → am/is/are + -ing. Ej.: Be quiet! Dad is working.",
+    "confianza": "alta"
+  },
+  {
+    "id": 12,
+    "unidad": 1,
+    "unidad_nombre": "Present simple y continuous",
+    "tema": "Present simple vs continuous",
+    "prioridad": "tomada",
+    "tipo": "completar",
+    "pregunta": "I'm ___ (get) better at English every week.",
+    "opciones": [
+      "got",
+      "get",
+      "getting"
+    ],
+    "correcta": 2,
+    "respuesta": "getting",
+    "aceptadas": [],
+    "explicacion": "Cambio en curso → present continuous (be + -ing). Ej.: It's getting colder.",
+    "confianza": "alta"
+  },
+  {
+    "id": 13,
+    "unidad": 1,
+    "unidad_nombre": "Present simple y continuous",
+    "tema": "State verbs",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "I ___ the answer to this question.",
+    "opciones": [
+      "know",
+      "am knowing",
+      "knowing"
+    ],
+    "correcta": 0,
+    "respuesta": "know",
+    "aceptadas": [],
+    "explicacion": "know es state verb (pensamiento): no va en continuous. Ej.: I understand you.",
+    "confianza": "alta"
+  },
+  {
+    "id": 14,
+    "unidad": 1,
+    "unidad_nombre": "Present simple y continuous",
+    "tema": "State verbs",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "I ___ coffee. I prefer tea.",
+    "opciones": [
+      "am not liking",
+      "doesn't like",
+      "don't like"
+    ],
+    "correcta": 2,
+    "respuesta": "don't like",
+    "aceptadas": [],
+    "explicacion": "like es state verb (gustos) → present simple. Con I: don't. Ej.: I don't want any sugar.",
+    "confianza": "alta"
+  },
+  {
+    "id": 15,
+    "unidad": 1,
+    "unidad_nombre": "Present simple y continuous",
+    "tema": "State verbs",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "She ___ two sisters.",
+    "opciones": [
+      "has",
+      "is having",
+      "have"
+    ],
+    "correcta": 0,
+    "respuesta": "has",
+    "aceptadas": [],
+    "explicacion": "have de posesión es state verb → no va en continuous. Ej.: They own a big house.",
+    "confianza": "alta"
+  },
+  {
+    "id": 16,
+    "unidad": 1,
+    "unidad_nombre": "Present simple y continuous",
+    "tema": "State verbs",
+    "prioridad": "clase",
+    "tipo": "error",
+    "pregunta": "Encontrá y corregí el error. Escribí la oración correcta: I'm wanting a new phone.",
+    "opciones": [
+      "I want a new phone.",
+      "I'm want a new phone.",
+      "I wanting a new phone."
+    ],
+    "correcta": 0,
+    "respuesta": "I want a new phone.",
+    "aceptadas": [],
+    "explicacion": "want es state verb: no se usa en continuous. Ej.: I need help.",
+    "confianza": "alta"
+  },
+  {
+    "id": 17,
+    "unidad": 1,
+    "unidad_nombre": "Present simple y continuous",
+    "tema": "Present simple vs continuous",
+    "prioridad": "tomada",
+    "tipo": "error",
+    "pregunta": "Encontrá y corregí el error. Escribí la oración correcta: She don't like horror films.",
+    "opciones": [
+      "She doesn't likes horror films.",
+      "She isn't liking horror films.",
+      "She doesn't like horror films."
+    ],
+    "correcta": 2,
+    "respuesta": "She doesn't like horror films.",
+    "aceptadas": [
+      "She does not like horror films."
+    ],
+    "explicacion": "Con he/she/it: doesn't + verbo base. Ej.: He doesn't play tennis.",
+    "confianza": "alta"
+  },
+  {
+    "id": 18,
+    "unidad": 1,
+    "unidad_nombre": "Present simple y continuous",
+    "tema": "Adverbios de frecuencia",
+    "prioridad": "clase",
+    "tipo": "ordenar",
+    "pregunta": "Ordená las palabras para formar una oración correcta.",
+    "palabras": [
+      "school",
+      "usually",
+      "to",
+      "I",
+      "walk"
+    ],
+    "opciones": [
+      "Usually walk I to school",
+      "I walk usually to school",
+      "I usually walk to school"
+    ],
+    "correcta": 2,
+    "respuesta": "I usually walk to school",
+    "aceptadas": [],
+    "explicacion": "El adverbio de frecuencia va antes del verbo principal. Ej.: They rarely eat out.",
+    "confianza": "alta"
+  },
+  {
+    "id": 19,
+    "unidad": 1,
+    "unidad_nombre": "Present simple y continuous",
+    "tema": "Adverbios de frecuencia",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "Which sentence is correct?",
+    "opciones": [
+      "He's always late for class.",
+      "Always he's late for class.",
+      "He always late is for class."
+    ],
+    "correcta": 0,
+    "respuesta": "He's always late for class.",
+    "aceptadas": [],
+    "explicacion": "Con el verbo be, el adverbio va después: is always, are never. Ej.: She's never tired.",
+    "confianza": "alta"
+  },
+  {
+    "id": 20,
+    "unidad": 2,
+    "unidad_nombre": "Past simple, continuous, perfect y used to",
+    "tema": "Past simple vs continuous",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "While I ___ to work, my car suddenly stopped.",
+    "opciones": [
+      "were driving",
+      "drove",
+      "was driving"
+    ],
+    "correcta": 2,
+    "respuesta": "was driving",
+    "aceptadas": [],
+    "explicacion": "Acción larga en progreso (while) → past continuous; con I: was. Ej.: While I was riding my bike, I saw Leo.",
+    "confianza": "alta"
+  },
+  {
+    "id": 21,
+    "unidad": 2,
+    "unidad_nombre": "Past simple, continuous, perfect y used to",
+    "tema": "Past simple vs continuous",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "When the bus arrived, we ___ on it.",
+    "opciones": [
+      "were getting",
+      "got",
+      "had got"
+    ],
+    "correcta": 1,
+    "respuesta": "got",
+    "aceptadas": [],
+    "explicacion": "Una acción después de otra → past simple. Ej.: When the film ended, we went home.",
+    "confianza": "alta"
+  },
+  {
+    "id": 22,
+    "unidad": 2,
+    "unidad_nombre": "Past simple, continuous, perfect y used to",
+    "tema": "Past simple vs continuous",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "At 7 am yesterday I ___.",
+    "opciones": [
+      "sleep",
+      "was sleeping",
+      "am sleeping"
+    ],
+    "correcta": 1,
+    "respuesta": "was sleeping",
+    "aceptadas": [],
+    "explicacion": "Acción en progreso en un momento del pasado → past continuous. Ej.: At 9 pm I was watching TV.",
+    "confianza": "alta"
+  },
+  {
+    "id": 23,
+    "unidad": 2,
+    "unidad_nombre": "Past simple, continuous, perfect y used to",
+    "tema": "Past simple vs continuous",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "We ___ to New York two years ago.",
+    "opciones": [
+      "flew",
+      "have flown",
+      "were flying"
+    ],
+    "correcta": 0,
+    "respuesta": "flew",
+    "aceptadas": [],
+    "explicacion": "ago → past simple. fly es irregular: fly-flew-flown. Ej.: I saw him two days ago.",
+    "confianza": "alta"
+  },
+  {
+    "id": 24,
+    "unidad": 2,
+    "unidad_nombre": "Past simple, continuous, perfect y used to",
+    "tema": "Past simple vs continuous",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "He ___ his homework when his friend called.",
+    "opciones": [
+      "was doing",
+      "did",
+      "does"
+    ],
+    "correcta": 0,
+    "respuesta": "was doing",
+    "aceptadas": [],
+    "explicacion": "Acción larga interrumpida por una corta (called) → past continuous. Ej.: I was texting when the accident happened.",
+    "confianza": "alta"
+  },
+  {
+    "id": 25,
+    "unidad": 2,
+    "unidad_nombre": "Past simple, continuous, perfect y used to",
+    "tema": "Past simple vs continuous",
+    "prioridad": "tomada",
+    "tipo": "completar",
+    "pregunta": "When the phone rang, I ___ (have) a shower.",
+    "opciones": [
+      "had",
+      "was having",
+      "am having"
+    ],
+    "correcta": 1,
+    "respuesta": "was having",
+    "aceptadas": [],
+    "explicacion": "Acción en progreso interrumpida (rang) → was/were + -ing. Ej.: She was cooking when I arrived.",
+    "confianza": "alta"
+  },
+  {
+    "id": 26,
+    "unidad": 2,
+    "unidad_nombre": "Past simple, continuous, perfect y used to",
+    "tema": "Past simple vs continuous",
+    "prioridad": "tomada",
+    "tipo": "error",
+    "pregunta": "Encontrá y corregí el error. Escribí la oración correcta: Did you went to the party?",
+    "opciones": [
+      "Did you gone to the party?",
+      "Did you go to the party?",
+      "Do you went to the party?"
+    ],
+    "correcta": 1,
+    "respuesta": "Did you go to the party?",
+    "aceptadas": [],
+    "explicacion": "Después de did va el verbo base. Ej.: Did she call you?",
+    "confianza": "alta"
+  },
+  {
+    "id": 27,
+    "unidad": 2,
+    "unidad_nombre": "Past simple, continuous, perfect y used to",
+    "tema": "Past simple vs continuous",
+    "prioridad": "tomada",
+    "tipo": "ordenar",
+    "pregunta": "Ordená las palabras para formar una oración correcta.",
+    "palabras": [
+      "we",
+      "when",
+      "left",
+      "raining",
+      "was",
+      "It"
+    ],
+    "opciones": [
+      "It was when raining we left",
+      "It raining was when we left",
+      "It was raining when we left"
+    ],
+    "correcta": 2,
+    "respuesta": "It was raining when we left",
+    "aceptadas": [],
+    "explicacion": "Past continuous: was/were + -ing; la acción corta (left) en past simple.",
+    "confianza": "alta"
+  },
+  {
+    "id": 28,
+    "unidad": 2,
+    "unidad_nombre": "Past simple, continuous, perfect y used to",
+    "tema": "Past perfect",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "By the time we arrived, the train ___.",
+    "opciones": [
+      "had left",
+      "leaves",
+      "has left"
+    ],
+    "correcta": 0,
+    "respuesta": "had left",
+    "aceptadas": [],
+    "explicacion": "By the time + pasado → past perfect (pasó antes). Ej.: By the time I got there, she had gone.",
+    "confianza": "alta"
+  },
+  {
+    "id": 29,
+    "unidad": 2,
+    "unidad_nombre": "Past simple, continuous, perfect y used to",
+    "tema": "Past perfect",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "When I had done my homework, I ___ TV.",
+    "opciones": [
+      "watched",
+      "had watched",
+      "was watched"
+    ],
+    "correcta": 0,
+    "respuesta": "watched",
+    "aceptadas": [],
+    "explicacion": "Primero la tarea (past perfect), después la tele (past simple). Ej.: After she had eaten, she went out.",
+    "confianza": "alta"
+  },
+  {
+    "id": 30,
+    "unidad": 2,
+    "unidad_nombre": "Past simple, continuous, perfect y used to",
+    "tema": "Past perfect",
+    "prioridad": "tomada",
+    "tipo": "completar",
+    "pregunta": "The train had already ___ (leave).",
+    "opciones": [
+      "leave",
+      "leaved",
+      "left"
+    ],
+    "correcta": 2,
+    "respuesta": "left",
+    "aceptadas": [],
+    "explicacion": "Past perfect = had + participio. leave es irregular: leave-left-left. Ej.: They had already gone.",
+    "confianza": "alta"
+  },
+  {
+    "id": 31,
+    "unidad": 2,
+    "unidad_nombre": "Past simple, continuous, perfect y used to",
+    "tema": "Past perfect",
+    "prioridad": "tomada",
+    "tipo": "completar",
+    "pregunta": "She had ___ (go) home before we arrived.",
+    "opciones": [
+      "goed",
+      "gone",
+      "went"
+    ],
+    "correcta": 1,
+    "respuesta": "gone",
+    "aceptadas": [],
+    "explicacion": "had + participio. go-went-gone: no confundir pasado con participio. Ej.: He had seen the film before.",
+    "confianza": "alta"
+  },
+  {
+    "id": 32,
+    "unidad": 2,
+    "unidad_nombre": "Past simple, continuous, perfect y used to",
+    "tema": "used to / would",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "When I was a child, I ___ have long hair.",
+    "opciones": [
+      "used to",
+      "would",
+      "was used to"
+    ],
+    "correcta": 0,
+    "respuesta": "used to",
+    "aceptadas": [],
+    "explicacion": "Estado del pasado (have long hair) → used to. would solo sirve para acciones. Ej.: I used to have a dog.",
+    "confianza": "alta"
+  },
+  {
+    "id": 33,
+    "unidad": 2,
+    "unidad_nombre": "Past simple, continuous, perfect y used to",
+    "tema": "used to / would",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "Every summer we ___ go to the beach with my grandparents.",
+    "opciones": [
+      "are used to",
+      "would",
+      "use to"
+    ],
+    "correcta": 1,
+    "respuesta": "would",
+    "aceptadas": [],
+    "explicacion": "Acción repetida del pasado → would (o used to). use to sin d solo va con did. Ej.: I would ride my bike to school.",
+    "confianza": "alta"
+  },
+  {
+    "id": 34,
+    "unidad": 2,
+    "unidad_nombre": "Past simple, continuous, perfect y used to",
+    "tema": "used to / would",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "___ you use to play football?",
+    "opciones": [
+      "Do",
+      "Did",
+      "Were"
+    ],
+    "correcta": 1,
+    "respuesta": "Did",
+    "aceptadas": [],
+    "explicacion": "Pregunta con used to: Did + use to (sin d). Ej.: What did you use to do?",
+    "confianza": "alta"
+  },
+  {
+    "id": 35,
+    "unidad": 2,
+    "unidad_nombre": "Past simple, continuous, perfect y used to",
+    "tema": "used to / would",
+    "prioridad": "tomada",
+    "tipo": "completar",
+    "pregunta": "My grandfather ___ (use) to work on a farm.",
+    "opciones": [
+      "use",
+      "used",
+      "uses"
+    ],
+    "correcta": 1,
+    "respuesta": "used",
+    "aceptadas": [],
+    "explicacion": "Afirmativo: used to + verbo. Ej.: I used to live in Morón.",
+    "confianza": "alta"
+  },
+  {
+    "id": 36,
+    "unidad": 2,
+    "unidad_nombre": "Past simple, continuous, perfect y used to",
+    "tema": "used to / would",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. I played the piano as a child, but I don't now. (USED) → I ___ the piano.",
+    "opciones": [
+      "use to play",
+      "was used to play",
+      "used to play"
+    ],
+    "correcta": 2,
+    "respuesta": "used to play",
+    "aceptadas": [],
+    "explicacion": "Hábito del pasado que ya no pasa → used to + verbo base. Ej.: She used to smoke.",
+    "confianza": "alta"
+  },
+  {
+    "id": 37,
+    "unidad": 2,
+    "unidad_nombre": "Past simple, continuous, perfect y used to",
+    "tema": "used to / would",
+    "prioridad": "tomada",
+    "tipo": "error",
+    "pregunta": "Encontrá y corregí el error. Escribí la oración correcta: I didn't used to like vegetables.",
+    "opciones": [
+      "I didn't use to like vegetables.",
+      "I wasn't use to like vegetables.",
+      "I didn't used like vegetables."
+    ],
+    "correcta": 0,
+    "respuesta": "I didn't use to like vegetables.",
+    "aceptadas": [],
+    "explicacion": "En negativo y pregunta: didn't use to (sin d). Ej.: She didn't use to have so many exams.",
+    "confianza": "alta"
+  },
+  {
+    "id": 38,
+    "unidad": 2,
+    "unidad_nombre": "Past simple, continuous, perfect y used to",
+    "tema": "be used to",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "I'm not ___ getting up early.",
+    "opciones": [
+      "use to",
+      "used to",
+      "used"
+    ],
+    "correcta": 1,
+    "respuesta": "used to",
+    "aceptadas": [],
+    "explicacion": "be used to + -ing = estar acostumbrado. Ej.: He isn't used to getting up early at the weekend.",
+    "confianza": "alta"
+  },
+  {
+    "id": 39,
+    "unidad": 2,
+    "unidad_nombre": "Past simple, continuous, perfect y used to",
+    "tema": "be used to",
+    "prioridad": "clase",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. Living in a big city is normal for me now. (USED) → I'm ___ in a big city.",
+    "opciones": [
+      "used to living",
+      "used to live",
+      "use to living"
+    ],
+    "correcta": 0,
+    "respuesta": "used to living",
+    "aceptadas": [],
+    "explicacion": "be used to + -ing o sustantivo. Ej.: I'm used to walking to school.",
+    "confianza": "alta"
+  },
+  {
+    "id": 40,
+    "unidad": 3,
+    "unidad_nombre": "Present perfect simple y continuous",
+    "tema": "Present perfect",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "They ___ in this city since 2018.",
+    "opciones": [
+      "lived",
+      "live",
+      "have lived"
+    ],
+    "correcta": 2,
+    "respuesta": "have lived",
+    "aceptadas": [],
+    "explicacion": "since + algo que sigue hasta hoy → present perfect. Ej.: Helen has lived here for three years.",
+    "confianza": "alta"
+  },
+  {
+    "id": 41,
+    "unidad": 3,
+    "unidad_nombre": "Present perfect simple y continuous",
+    "tema": "Present perfect",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "I ___ him yesterday.",
+    "opciones": [
+      "had seen",
+      "have seen",
+      "saw"
+    ],
+    "correcta": 2,
+    "respuesta": "saw",
+    "aceptadas": [],
+    "explicacion": "Con un momento terminado (yesterday) va past simple, no present perfect. Ej.: I flew to New York two years ago.",
+    "confianza": "alta"
+  },
+  {
+    "id": 42,
+    "unidad": 3,
+    "unidad_nombre": "Present perfect simple y continuous",
+    "tema": "Present perfect",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "Have you ___ been to Japan?",
+    "opciones": [
+      "ever",
+      "yet",
+      "never"
+    ],
+    "correcta": 0,
+    "respuesta": "ever",
+    "aceptadas": [],
+    "explicacion": "ever en preguntas = alguna vez en tu vida. Ej.: Have you ever eaten sushi?",
+    "confianza": "alta"
+  },
+  {
+    "id": 43,
+    "unidad": 3,
+    "unidad_nombre": "Present perfect simple y continuous",
+    "tema": "Present perfect",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "I've ___ seen snow. It doesn't snow in my city.",
+    "opciones": [
+      "ever",
+      "yet",
+      "never"
+    ],
+    "correcta": 2,
+    "respuesta": "never",
+    "aceptadas": [],
+    "explicacion": "never = nunca, con verbo afirmativo. Ej.: I've never lived in a big city.",
+    "confianza": "alta"
+  },
+  {
+    "id": 44,
+    "unidad": 3,
+    "unidad_nombre": "Present perfect simple y continuous",
+    "tema": "Present perfect",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "I've ___ seven books this year.",
+    "opciones": [
+      "read",
+      "been reading",
+      "reading"
+    ],
+    "correcta": 0,
+    "respuesta": "read",
+    "aceptadas": [],
+    "explicacion": "Cuántas veces / resultado → present perfect simple. Ej.: I've written seven books.",
+    "confianza": "alta"
+  },
+  {
+    "id": 45,
+    "unidad": 3,
+    "unidad_nombre": "Present perfect simple y continuous",
+    "tema": "Present perfect",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "I ___ him for ten years.",
+    "opciones": [
+      "know",
+      "'ve been knowing",
+      "'ve known"
+    ],
+    "correcta": 2,
+    "respuesta": "'ve known",
+    "aceptadas": [],
+    "explicacion": "know es state verb: siempre simple, también en present perfect. Ej.: I've known her since 2015.",
+    "confianza": "alta"
+  },
+  {
+    "id": 46,
+    "unidad": 3,
+    "unidad_nombre": "Present perfect simple y continuous",
+    "tema": "Present perfect",
+    "prioridad": "tomada",
+    "tipo": "completar",
+    "pregunta": "I ___ (not finish) my essay yet.",
+    "opciones": [
+      "haven't finished",
+      "haven't finish",
+      "didn't finish"
+    ],
+    "correcta": 0,
+    "respuesta": "haven't finished",
+    "aceptadas": [
+      "have not finished"
+    ],
+    "explicacion": "yet en negativas → present perfect: haven't + participio. Ej.: I haven't moved yet.",
+    "confianza": "alta"
+  },
+  {
+    "id": 47,
+    "unidad": 3,
+    "unidad_nombre": "Present perfect simple y continuous",
+    "tema": "Present perfect",
+    "prioridad": "tomada",
+    "tipo": "completar",
+    "pregunta": "Have you ever ___ (eat) sushi?",
+    "opciones": [
+      "eat",
+      "ate",
+      "eaten"
+    ],
+    "correcta": 2,
+    "respuesta": "eaten",
+    "aceptadas": [],
+    "explicacion": "have + participio. eat-ate-eaten. Ej.: Have you ever seen a ghost?",
+    "confianza": "alta"
+  },
+  {
+    "id": 48,
+    "unidad": 3,
+    "unidad_nombre": "Present perfect simple y continuous",
+    "tema": "Present perfect",
+    "prioridad": "tomada",
+    "tipo": "error",
+    "pregunta": "Encontrá y corregí el error. Escribí la oración correcta: I have seen that film last week.",
+    "opciones": [
+      "I have saw that film last week.",
+      "I seen that film last week.",
+      "I saw that film last week."
+    ],
+    "correcta": 2,
+    "respuesta": "I saw that film last week.",
+    "aceptadas": [],
+    "explicacion": "Con last week (momento terminado) → past simple. Ej.: We went there last year.",
+    "confianza": "alta"
+  },
+  {
+    "id": 49,
+    "unidad": 3,
+    "unidad_nombre": "Present perfect simple y continuous",
+    "tema": "for, since, just, already, yet",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "I've lived here ___ three years.",
+    "opciones": [
+      "for",
+      "since",
+      "ago"
+    ],
+    "correcta": 0,
+    "respuesta": "for",
+    "aceptadas": [],
+    "explicacion": "for + período de tiempo. Ej.: for three months, for a long time.",
+    "confianza": "alta"
+  },
+  {
+    "id": 50,
+    "unidad": 3,
+    "unidad_nombre": "Present perfect simple y continuous",
+    "tema": "for, since, just, already, yet",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "I've lived here ___ January.",
+    "opciones": [
+      "since",
+      "for",
+      "from"
+    ],
+    "correcta": 0,
+    "respuesta": "since",
+    "aceptadas": [],
+    "explicacion": "since + momento de inicio. Ej.: since 2020, since I was a child.",
+    "confianza": "alta"
+  },
+  {
+    "id": 51,
+    "unidad": 3,
+    "unidad_nombre": "Present perfect simple y continuous",
+    "tema": "for, since, just, already, yet",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "We've ___ arrived. Give us a minute.",
+    "opciones": [
+      "just",
+      "yet",
+      "ever"
+    ],
+    "correcta": 0,
+    "respuesta": "just",
+    "aceptadas": [],
+    "explicacion": "just = hace un ratito. Ej.: We've just arrived.",
+    "confianza": "alta"
+  },
+  {
+    "id": 52,
+    "unidad": 3,
+    "unidad_nombre": "Present perfect simple y continuous",
+    "tema": "for, since, just, already, yet",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "I haven't finished my homework ___.",
+    "opciones": [
+      "just",
+      "yet",
+      "already"
+    ],
+    "correcta": 1,
+    "respuesta": "yet",
+    "aceptadas": [],
+    "explicacion": "yet va al final, en negativas y preguntas. Ej.: Have you moved yet?",
+    "confianza": "alta"
+  },
+  {
+    "id": 53,
+    "unidad": 3,
+    "unidad_nombre": "Present perfect simple y continuous",
+    "tema": "for, since, just, already, yet",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "Don't go to the station. The train has ___ left!",
+    "opciones": [
+      "ever",
+      "yet",
+      "already"
+    ],
+    "correcta": 2,
+    "respuesta": "already",
+    "aceptadas": [],
+    "explicacion": "already = antes de lo esperado. Ej.: I've already been there.",
+    "confianza": "alta"
+  },
+  {
+    "id": 54,
+    "unidad": 3,
+    "unidad_nombre": "Present perfect simple y continuous",
+    "tema": "for, since, just, already, yet",
+    "prioridad": "clase",
+    "tipo": "error",
+    "pregunta": "Encontrá y corregí el error. Escribí la oración correcta: I've lived here since three years.",
+    "opciones": [
+      "I live here for three years.",
+      "I've lived here since three years ago.",
+      "I've lived here for three years."
+    ],
+    "correcta": 2,
+    "respuesta": "I've lived here for three years.",
+    "aceptadas": [
+      "I have lived here for three years."
+    ],
+    "explicacion": "Período (three years) → for; since va con un momento. Ej.: for three years / since 2021.",
+    "confianza": "alta"
+  },
+  {
+    "id": 55,
+    "unidad": 3,
+    "unidad_nombre": "Present perfect simple y continuous",
+    "tema": "Present perfect",
+    "prioridad": "tomada",
+    "tipo": "ordenar",
+    "pregunta": "Ordená las palabras para formar una oración correcta.",
+    "palabras": [
+      "Japan",
+      "been",
+      "ever",
+      "to",
+      "you",
+      "Have"
+    ],
+    "opciones": [
+      "Have ever you been to Japan",
+      "Have you ever been to Japan",
+      "You have ever been to Japan"
+    ],
+    "correcta": 1,
+    "respuesta": "Have you ever been to Japan",
+    "aceptadas": [],
+    "explicacion": "Pregunta: Have + sujeto + ever + participio. Ej.: Have you ever met a famous person?",
+    "confianza": "alta"
+  },
+  {
+    "id": 56,
+    "unidad": 3,
+    "unidad_nombre": "Present perfect simple y continuous",
+    "tema": "Present perfect continuous",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "She looks tired. She ___ for two hours.",
+    "opciones": [
+      "'s been running",
+      "is running",
+      "runs"
+    ],
+    "correcta": 0,
+    "respuesta": "'s been running",
+    "aceptadas": [],
+    "explicacion": "Duración + resultado visible ahora → present perfect continuous. Ej.: Have you been running? You look tired.",
+    "confianza": "alta"
+  },
+  {
+    "id": 57,
+    "unidad": 3,
+    "unidad_nombre": "Present perfect simple y continuous",
+    "tema": "Present perfect continuous",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "It ___ since this morning and it still hasn't stopped.",
+    "opciones": [
+      "'s been raining",
+      "rained",
+      "rains"
+    ],
+    "correcta": 0,
+    "respuesta": "'s been raining",
+    "aceptadas": [],
+    "explicacion": "Empezó antes y sigue (still) → have/has been + -ing. Ej.: I've been living here for a year.",
+    "confianza": "alta"
+  },
+  {
+    "id": 58,
+    "unidad": 3,
+    "unidad_nombre": "Present perfect simple y continuous",
+    "tema": "Present perfect continuous",
+    "prioridad": "tomada",
+    "tipo": "completar",
+    "pregunta": "We ___ (study) English for three years, and we still enjoy it.",
+    "opciones": [
+      "have been studying",
+      "studied",
+      "had studied"
+    ],
+    "correcta": 0,
+    "respuesta": "have been studying",
+    "aceptadas": [
+      "'ve been studying"
+    ],
+    "explicacion": "Duración (for) + sigue (still) → present perfect continuous. Ej.: I've been studying hard all summer.",
+    "confianza": "alta"
+  },
+  {
+    "id": 59,
+    "unidad": 3,
+    "unidad_nombre": "Present perfect simple y continuous",
+    "tema": "Present perfect continuous",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. I started working here three years ago. (FOR) → I have ___",
+    "opciones": [
+      "worked here since three years",
+      "worked here for three years",
+      "work here for three years"
+    ],
+    "correcta": 1,
+    "respuesta": "worked here for three years",
+    "aceptadas": [
+      "been working here for three years"
+    ],
+    "explicacion": "ago → present perfect con for + período. Ej.: I've lived here for three months.",
+    "confianza": "alta"
+  },
+  {
+    "id": 60,
+    "unidad": 3,
+    "unidad_nombre": "Present perfect simple y continuous",
+    "tema": "Present perfect",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. I have never seen the sea before. (TIME) → It's the first ___",
+    "opciones": [
+      "time I see the sea",
+      "time I have seen the sea",
+      "time I saw the sea"
+    ],
+    "correcta": 1,
+    "respuesta": "time I have seen the sea",
+    "aceptadas": [
+      "time I've seen the sea"
+    ],
+    "explicacion": "It's the first time + present perfect. Ej.: It's the first time I've flown.",
+    "confianza": "alta"
+  },
+  {
+    "id": 61,
+    "unidad": 4,
+    "unidad_nombre": "Futuros",
+    "tema": "will / going to",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "Look at those clouds! It ___ rain.",
+    "opciones": [
+      "'s going to",
+      "will",
+      "rains"
+    ],
+    "correcta": 0,
+    "respuesta": "'s going to",
+    "aceptadas": [],
+    "explicacion": "Predicción con evidencia (las nubes) → be going to. Ej.: The clouds are very dark. It's going to rain.",
+    "confianza": "alta"
+  },
+  {
+    "id": 62,
+    "unidad": 4,
+    "unidad_nombre": "Futuros",
+    "tema": "will / going to",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "It's really cold in here! I ___ shut the window.",
+    "opciones": [
+      "'ll",
+      "'m going to",
+      "shut"
+    ],
+    "correcta": 0,
+    "respuesta": "'ll",
+    "aceptadas": [],
+    "explicacion": "Decisión en el momento de hablar → will. Ej.: You look tired. I'll make dinner tonight.",
+    "confianza": "alta"
+  },
+  {
+    "id": 63,
+    "unidad": 4,
+    "unidad_nombre": "Futuros",
+    "tema": "will / going to",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "I think the next exam ___ easy.",
+    "opciones": [
+      "be",
+      "is being",
+      "will be"
+    ],
+    "correcta": 2,
+    "respuesta": "will be",
+    "aceptadas": [],
+    "explicacion": "Predicción u opinión con think, hope, expect → will. Ej.: I expect she will be late.",
+    "confianza": "alta"
+  },
+  {
+    "id": 64,
+    "unidad": 4,
+    "unidad_nombre": "Futuros",
+    "tema": "will / going to",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "We've decided. We ___ eat out tonight.",
+    "opciones": [
+      "eat",
+      "'re going to",
+      "'ll"
+    ],
+    "correcta": 1,
+    "respuesta": "'re going to",
+    "aceptadas": [],
+    "explicacion": "Plan ya decidido → be going to. Ej.: I'm going to play tennis tomorrow.",
+    "confianza": "alta"
+  },
+  {
+    "id": 65,
+    "unidad": 4,
+    "unidad_nombre": "Futuros",
+    "tema": "will / going to",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "It's my birthday next week. I ___ eighteen.",
+    "opciones": [
+      "am going be",
+      "'ll be",
+      "'m being"
+    ],
+    "correcta": 1,
+    "respuesta": "'ll be",
+    "aceptadas": [],
+    "explicacion": "Verdad objetiva sobre el futuro → will. Ej.: I'll be seventeen next week.",
+    "confianza": "alta"
+  },
+  {
+    "id": 66,
+    "unidad": 4,
+    "unidad_nombre": "Futuros",
+    "tema": "Presente con valor de futuro",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "My class ___ at 8 am tomorrow.",
+    "opciones": [
+      "starts",
+      "will starting",
+      "is start"
+    ],
+    "correcta": 0,
+    "respuesta": "starts",
+    "aceptadas": [],
+    "explicacion": "Horarios y calendarios → present simple. Ej.: The train leaves at 7.",
+    "confianza": "alta"
+  },
+  {
+    "id": 67,
+    "unidad": 4,
+    "unidad_nombre": "Futuros",
+    "tema": "Presente con valor de futuro",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "I ___ the dentist at 5 tomorrow. I booked it last week.",
+    "opciones": [
+      "'ll seeing",
+      "'m seeing",
+      "seeing"
+    ],
+    "correcta": 1,
+    "respuesta": "'m seeing",
+    "aceptadas": [],
+    "explicacion": "Plan confirmado (ya reservado) → present continuous. Ej.: Tomorrow I'm eating out. My parents booked last week.",
+    "confianza": "alta"
+  },
+  {
+    "id": 68,
+    "unidad": 4,
+    "unidad_nombre": "Futuros",
+    "tema": "Presente con valor de futuro",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "When I ___ home, I'll call you.",
+    "opciones": [
+      "will get",
+      "get",
+      "got"
+    ],
+    "correcta": 1,
+    "respuesta": "get",
+    "aceptadas": [],
+    "explicacion": "Después de when, as soon as, until, after, before → present simple, nunca will. Ej.: When I go to the shops, I'll buy something.",
+    "confianza": "alta"
+  },
+  {
+    "id": 69,
+    "unidad": 4,
+    "unidad_nombre": "Futuros",
+    "tema": "Presente con valor de futuro",
+    "prioridad": "clase",
+    "tipo": "completar",
+    "pregunta": "As soon as she ___ (arrive), we'll have dinner.",
+    "opciones": [
+      "arrives",
+      "will arrive",
+      "arrive"
+    ],
+    "correcta": 0,
+    "respuesta": "arrives",
+    "aceptadas": [],
+    "explicacion": "as soon as + present simple (con she: -s). Ej.: I'll tell you as soon as I know.",
+    "confianza": "alta"
+  },
+  {
+    "id": 70,
+    "unidad": 4,
+    "unidad_nombre": "Futuros",
+    "tema": "Presente con valor de futuro",
+    "prioridad": "clase",
+    "tipo": "error",
+    "pregunta": "Encontrá y corregí el error. Escribí la oración correcta: When I will get home, I'll call you.",
+    "opciones": [
+      "When I'll get home, I call you.",
+      "When I get home, I'll call you.",
+      "When I got home, I'll call you."
+    ],
+    "correcta": 1,
+    "respuesta": "When I get home, I'll call you.",
+    "aceptadas": [
+      "When I get home, I will call you."
+    ],
+    "explicacion": "No se usa will después de when. Ej.: When I finish, I'll help you.",
+    "confianza": "alta"
+  },
+  {
+    "id": 71,
+    "unidad": 4,
+    "unidad_nombre": "Futuros",
+    "tema": "Future continuous",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "This time tomorrow, we ___ to Madrid.",
+    "opciones": [
+      "fly",
+      "'re going to fly",
+      "'ll be flying"
+    ],
+    "correcta": 2,
+    "respuesta": "'ll be flying",
+    "aceptadas": [],
+    "explicacion": "En progreso en un momento del futuro (this time tomorrow) → will be + -ing. Ej.: She will be having lunch at one tomorrow.",
+    "confianza": "alta"
+  },
+  {
+    "id": 72,
+    "unidad": 4,
+    "unidad_nombre": "Futuros",
+    "tema": "Future continuous",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "Don't call me at 9 pm. I ___ dinner.",
+    "opciones": [
+      "'ll have had",
+      "have",
+      "'ll be having"
+    ],
+    "correcta": 2,
+    "respuesta": "'ll be having",
+    "aceptadas": [],
+    "explicacion": "Acción en progreso a esa hora → future continuous. Ej.: Will you be having breakfast at this time tomorrow?",
+    "confianza": "alta"
+  },
+  {
+    "id": 73,
+    "unidad": 4,
+    "unidad_nombre": "Futuros",
+    "tema": "Future continuous",
+    "prioridad": "tomada",
+    "tipo": "completar",
+    "pregunta": "This time tomorrow I ___ (lie) on the beach.",
+    "opciones": [
+      "will be lying",
+      "will lie",
+      "will be lie"
+    ],
+    "correcta": 0,
+    "respuesta": "will be lying",
+    "aceptadas": [
+      "'ll be lying"
+    ],
+    "explicacion": "will + be + -ing. lie → lying. Ej.: At 6 tomorrow I'll be working.",
+    "confianza": "alta"
+  },
+  {
+    "id": 74,
+    "unidad": 4,
+    "unidad_nombre": "Futuros",
+    "tema": "Future continuous",
+    "prioridad": "tomada",
+    "tipo": "ordenar",
+    "pregunta": "Ordená las palabras para formar una oración correcta.",
+    "palabras": [
+      "tomorrow",
+      "at",
+      "will",
+      "be",
+      "6 pm",
+      "I",
+      "working"
+    ],
+    "opciones": [
+      "I will working be at 6 pm tomorrow",
+      "I be will working at 6 pm tomorrow",
+      "I will be working at 6 pm tomorrow"
+    ],
+    "correcta": 2,
+    "respuesta": "I will be working at 6 pm tomorrow",
+    "aceptadas": [],
+    "explicacion": "Future continuous: will + be + -ing. Ej.: We won't be having dinner at 6 pm.",
+    "confianza": "alta"
+  },
+  {
+    "id": 75,
+    "unidad": 4,
+    "unidad_nombre": "Futuros",
+    "tema": "Future perfect",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "By the end of this year, she ___ her degree.",
+    "opciones": [
+      "will completed",
+      "will have completed",
+      "completes"
+    ],
+    "correcta": 1,
+    "respuesta": "will have completed",
+    "aceptadas": [],
+    "explicacion": "by + momento futuro → future perfect: will have + participio. Ej.: She will have had lunch by 3 pm.",
+    "confianza": "alta"
+  },
+  {
+    "id": 76,
+    "unidad": 4,
+    "unidad_nombre": "Futuros",
+    "tema": "Future perfect",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "By 2030, they ___ the new airport.",
+    "opciones": [
+      "built",
+      "will be build",
+      "will have built"
+    ],
+    "correcta": 2,
+    "respuesta": "will have built",
+    "aceptadas": [],
+    "explicacion": "Terminado antes de un momento futuro → will have + participio. build-built-built.",
+    "confianza": "alta"
+  },
+  {
+    "id": 77,
+    "unidad": 4,
+    "unidad_nombre": "Futuros",
+    "tema": "Future perfect",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "We ___ have finished the exam by half past nine.",
+    "opciones": [
+      "don't",
+      "aren't",
+      "won't"
+    ],
+    "correcta": 2,
+    "respuesta": "won't",
+    "aceptadas": [],
+    "explicacion": "Future perfect negativo: won't have + participio. Ej.: We won't have finished by 9:30.",
+    "confianza": "alta"
+  },
+  {
+    "id": 78,
+    "unidad": 4,
+    "unidad_nombre": "Futuros",
+    "tema": "Future perfect",
+    "prioridad": "tomada",
+    "tipo": "completar",
+    "pregunta": "By June, I ___ (finish) the course.",
+    "opciones": [
+      "will have finish",
+      "will finish",
+      "will have finished"
+    ],
+    "correcta": 2,
+    "respuesta": "will have finished",
+    "aceptadas": [
+      "'ll have finished"
+    ],
+    "explicacion": "by + futuro → will have + participio (con -ed). Ej.: Will you have done your homework by 9 pm?",
+    "confianza": "alta"
+  },
+  {
+    "id": 79,
+    "unidad": 4,
+    "unidad_nombre": "Futuros",
+    "tema": "Future perfect",
+    "prioridad": "tomada",
+    "tipo": "error",
+    "pregunta": "Encontrá y corregí el error. Escribí la oración correcta: She will have finish the report by Friday.",
+    "opciones": [
+      "She will has finished the report by Friday.",
+      "She will have finished the report by Friday.",
+      "She will be finish the report by Friday."
+    ],
+    "correcta": 1,
+    "respuesta": "She will have finished the report by Friday.",
+    "aceptadas": [],
+    "explicacion": "Future perfect: will have + participio. Ej.: They will have left by then.",
+    "confianza": "alta"
+  },
+  {
+    "id": 80,
+    "unidad": 5,
+    "unidad_nombre": "Modales y condicionales 0-1-2",
+    "tema": "Modales de obligación",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "You ___ wear a uniform at this school. It's compulsory.",
+    "opciones": [
+      "must",
+      "could",
+      "might"
+    ],
+    "correcta": 0,
+    "respuesta": "must",
+    "aceptadas": [],
+    "explicacion": "Obligación o regla → must / have to. Ej.: You must listen to the teacher.",
+    "confianza": "alta"
+  },
+  {
+    "id": 81,
+    "unidad": 5,
+    "unidad_nombre": "Modales y condicionales 0-1-2",
+    "tema": "Modales de obligación",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "You ___ pay. The museum is free.",
+    "opciones": [
+      "mustn't",
+      "can't",
+      "don't have to"
+    ],
+    "correcta": 2,
+    "respuesta": "don't have to",
+    "aceptadas": [],
+    "explicacion": "No es necesario → don't have to. mustn't = prohibido. Ej.: Students don't have to carry ID.",
+    "confianza": "alta"
+  },
+  {
+    "id": 82,
+    "unidad": 5,
+    "unidad_nombre": "Modales y condicionales 0-1-2",
+    "tema": "Modales de obligación",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "You ___ use your phone during the exam. It's forbidden.",
+    "opciones": [
+      "mustn't",
+      "don't have to",
+      "ought to"
+    ],
+    "correcta": 0,
+    "respuesta": "mustn't",
+    "aceptadas": [],
+    "explicacion": "Prohibición → mustn't. Ej.: You mustn't cheat in exams.",
+    "confianza": "alta"
+  },
+  {
+    "id": 83,
+    "unidad": 5,
+    "unidad_nombre": "Modales y condicionales 0-1-2",
+    "tema": "Modales de obligación",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "She ___ to work on Saturdays.",
+    "opciones": [
+      "has",
+      "must",
+      "have"
+    ],
+    "correcta": 0,
+    "respuesta": "has",
+    "aceptadas": [],
+    "explicacion": "have to se conjuga: he/she/it has to. Ej.: He has to wear a suit.",
+    "confianza": "alta"
+  },
+  {
+    "id": 84,
+    "unidad": 5,
+    "unidad_nombre": "Modales y condicionales 0-1-2",
+    "tema": "Modales de obligación",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "You ___ use the library, but you can't eat there.",
+    "opciones": [
+      "can",
+      "have",
+      "mustn't"
+    ],
+    "correcta": 0,
+    "respuesta": "can",
+    "aceptadas": [],
+    "explicacion": "can = dar permiso; can't = negar permiso. Ej.: You can use the computers here.",
+    "confianza": "alta"
+  },
+  {
+    "id": 85,
+    "unidad": 5,
+    "unidad_nombre": "Modales y condicionales 0-1-2",
+    "tema": "Modales de obligación",
+    "prioridad": "tomada",
+    "tipo": "error",
+    "pregunta": "Encontrá y corregí el error. Escribí la oración correcta: You must to wear a helmet.",
+    "opciones": [
+      "You must wearing a helmet.",
+      "You musts wear a helmet.",
+      "You must wear a helmet."
+    ],
+    "correcta": 2,
+    "respuesta": "You must wear a helmet.",
+    "aceptadas": [],
+    "explicacion": "Después de must va el verbo sin to. Ej.: I must call my sister.",
+    "confianza": "alta"
+  },
+  {
+    "id": 86,
+    "unidad": 5,
+    "unidad_nombre": "Modales y condicionales 0-1-2",
+    "tema": "Modales de obligación",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. It isn't necessary to bring food. (HAVE) → You ___",
+    "opciones": [
+      "mustn't bring food",
+      "haven't to bring food",
+      "don't have to bring food"
+    ],
+    "correcta": 2,
+    "respuesta": "don't have to bring food",
+    "aceptadas": [
+      "do not have to bring food"
+    ],
+    "explicacion": "No es necesario → don't have to. Ej.: You don't have to come if you're busy.",
+    "confianza": "alta"
+  },
+  {
+    "id": 87,
+    "unidad": 5,
+    "unidad_nombre": "Modales y condicionales 0-1-2",
+    "tema": "Consejo",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "You look tired. You ___ go to bed early.",
+    "opciones": [
+      "don't have to",
+      "should",
+      "mustn't"
+    ],
+    "correcta": 1,
+    "respuesta": "should",
+    "aceptadas": [],
+    "explicacion": "Consejo → should. Ej.: You should rest.",
+    "confianza": "alta"
+  },
+  {
+    "id": 88,
+    "unidad": 5,
+    "unidad_nombre": "Modales y condicionales 0-1-2",
+    "tema": "Consejo",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "You ___ arrive on time.",
+    "opciones": [
+      "ought",
+      "ought to",
+      "should to"
+    ],
+    "correcta": 1,
+    "respuesta": "ought to",
+    "aceptadas": [],
+    "explicacion": "Consejo: ought to + verbo (lleva to); should va sin to. Ej.: You ought to arrive on time.",
+    "confianza": "alta"
+  },
+  {
+    "id": 89,
+    "unidad": 5,
+    "unidad_nombre": "Modales y condicionales 0-1-2",
+    "tema": "Consejo",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "You'd better ___ an umbrella.",
+    "opciones": [
+      "to take",
+      "take",
+      "taking"
+    ],
+    "correcta": 1,
+    "respuesta": "take",
+    "aceptadas": [],
+    "explicacion": "had better + verbo base. Ej.: You'd better go now.",
+    "confianza": "alta"
+  },
+  {
+    "id": 90,
+    "unidad": 5,
+    "unidad_nombre": "Modales y condicionales 0-1-2",
+    "tema": "Condicionales 0-1-2",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "If you heat water to 100 °C, it ___.",
+    "opciones": [
+      "boiled",
+      "would boil",
+      "boils"
+    ],
+    "correcta": 2,
+    "respuesta": "boils",
+    "aceptadas": [],
+    "explicacion": "Zero conditional (siempre es verdad): If + present, present. Ej.: If you go to the US, you need a passport.",
+    "confianza": "alta"
+  },
+  {
+    "id": 91,
+    "unidad": 5,
+    "unidad_nombre": "Modales y condicionales 0-1-2",
+    "tema": "Condicionales 0-1-2",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "If you don't hurry, you ___ the bus.",
+    "opciones": [
+      "missed",
+      "'ll miss",
+      "would miss"
+    ],
+    "correcta": 1,
+    "respuesta": "'ll miss",
+    "aceptadas": [],
+    "explicacion": "First conditional (posible): If + present, will + verbo. Ej.: If you aren't careful, you'll have an accident.",
+    "confianza": "alta"
+  },
+  {
+    "id": 92,
+    "unidad": 5,
+    "unidad_nombre": "Modales y condicionales 0-1-2",
+    "tema": "Condicionales 0-1-2",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "If I ___ more money, I would travel around the world.",
+    "opciones": [
+      "have",
+      "would have",
+      "had"
+    ],
+    "correcta": 2,
+    "respuesta": "had",
+    "aceptadas": [],
+    "explicacion": "Second conditional (imaginario): If + past, would + verbo. Ej.: If I made films, I would live in Hollywood.",
+    "confianza": "alta"
+  },
+  {
+    "id": 93,
+    "unidad": 5,
+    "unidad_nombre": "Modales y condicionales 0-1-2",
+    "tema": "Condicionales 0-1-2",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "If I were you, I ___ tell her the truth.",
+    "opciones": [
+      "will",
+      "'ll",
+      "'d"
+    ],
+    "correcta": 2,
+    "respuesta": "'d",
+    "aceptadas": [],
+    "explicacion": "Consejo: If I were you, I'd + verbo. Ej.: If I were you, I'd study more.",
+    "confianza": "alta"
+  },
+  {
+    "id": 94,
+    "unidad": 5,
+    "unidad_nombre": "Modales y condicionales 0-1-2",
+    "tema": "Condicionales 0-1-2",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "If it ___ tomorrow, we'll stay at home.",
+    "opciones": [
+      "will rain",
+      "rained",
+      "rains"
+    ],
+    "correcta": 2,
+    "respuesta": "rains",
+    "aceptadas": [],
+    "explicacion": "En la parte del if no va will: If + present, will. Ej.: If it's sunny, we'll go out.",
+    "confianza": "alta"
+  },
+  {
+    "id": 95,
+    "unidad": 5,
+    "unidad_nombre": "Modales y condicionales 0-1-2",
+    "tema": "Condicionales 0-1-2",
+    "prioridad": "tomada",
+    "tipo": "completar",
+    "pregunta": "If you ___ (not/hurry), you'll be late.",
+    "opciones": [
+      "don't hurry",
+      "didn't hurry",
+      "won't hurry"
+    ],
+    "correcta": 0,
+    "respuesta": "don't hurry",
+    "aceptadas": [
+      "do not hurry"
+    ],
+    "explicacion": "First conditional: If + present simple. Ej.: If you don't study, you'll fail.",
+    "confianza": "alta"
+  },
+  {
+    "id": 96,
+    "unidad": 5,
+    "unidad_nombre": "Modales y condicionales 0-1-2",
+    "tema": "Condicionales 0-1-2",
+    "prioridad": "tomada",
+    "tipo": "completar",
+    "pregunta": "If she ___ (have) a car, she would drive to work.",
+    "opciones": [
+      "has",
+      "would have",
+      "had"
+    ],
+    "correcta": 2,
+    "respuesta": "had",
+    "aceptadas": [],
+    "explicacion": "Second conditional: If + past simple, would + verbo. Ej.: If I lived by the sea, I would swim every day.",
+    "confianza": "alta"
+  },
+  {
+    "id": 97,
+    "unidad": 5,
+    "unidad_nombre": "Modales y condicionales 0-1-2",
+    "tema": "Condicionales 0-1-2",
+    "prioridad": "tomada",
+    "tipo": "completar",
+    "pregunta": "If I ___ (be) you, I'd study more.",
+    "opciones": [
+      "were",
+      "am",
+      "would be"
+    ],
+    "correcta": 0,
+    "respuesta": "were",
+    "aceptadas": [
+      "was"
+    ],
+    "explicacion": "If I were/was you, I'd… para dar consejos. Ej.: If I were you, I'd apologise.",
+    "confianza": "alta"
+  },
+  {
+    "id": 98,
+    "unidad": 5,
+    "unidad_nombre": "Modales y condicionales 0-1-2",
+    "tema": "Condicionales 0-1-2",
+    "prioridad": "tomada",
+    "tipo": "error",
+    "pregunta": "Encontrá y corregí el error. Escribí la oración correcta: If I would have more time, I would read more.",
+    "opciones": [
+      "If I would had more time, I would read more.",
+      "If I have more time, I would read more.",
+      "If I had more time, I would read more."
+    ],
+    "correcta": 2,
+    "respuesta": "If I had more time, I would read more.",
+    "aceptadas": [
+      "If I had more time, I'd read more."
+    ],
+    "explicacion": "En la parte del if no va would: If + past, would + verbo.",
+    "confianza": "alta"
+  },
+  {
+    "id": 99,
+    "unidad": 5,
+    "unidad_nombre": "Modales y condicionales 0-1-2",
+    "tema": "unless",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "You won't pass the exam ___ you study harder.",
+    "opciones": [
+      "because",
+      "unless",
+      "if"
+    ],
+    "correcta": 1,
+    "respuesta": "unless",
+    "aceptadas": [],
+    "explicacion": "unless = if … not (si no). Ej.: You won't pass unless you study = if you don't study.",
+    "confianza": "alta"
+  },
+  {
+    "id": 100,
+    "unidad": 5,
+    "unidad_nombre": "Modales y condicionales 0-1-2",
+    "tema": "unless",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "I won't go to the party ___ you come with me.",
+    "opciones": [
+      "if",
+      "so",
+      "unless"
+    ],
+    "correcta": 2,
+    "respuesta": "unless",
+    "aceptadas": [],
+    "explicacion": "unless = a menos que, si no. Ej.: I won't go unless you come.",
+    "confianza": "alta"
+  },
+  {
+    "id": 101,
+    "unidad": 5,
+    "unidad_nombre": "Modales y condicionales 0-1-2",
+    "tema": "unless",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. You should study more or you won't pass the exam. (UNLESS) → You won't pass the exam ___",
+    "opciones": [
+      "unless you study more",
+      "unless you don't study more",
+      "if you study more"
+    ],
+    "correcta": 0,
+    "respuesta": "unless you study more",
+    "aceptadas": [],
+    "explicacion": "unless ya es negativo: nunca va con don't. Ej.: You'll be late unless you hurry.",
+    "confianza": "alta"
+  },
+  {
+    "id": 102,
+    "unidad": 6,
+    "unidad_nombre": "Pasiva, have something done, gerundio e infinitivo",
+    "tema": "Voz pasiva",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "The new bridge ___ next year.",
+    "opciones": [
+      "will be built",
+      "will have build",
+      "will build"
+    ],
+    "correcta": 0,
+    "respuesta": "will be built",
+    "aceptadas": [],
+    "explicacion": "Pasiva con will: will be + participio (el puente no se construye solo). Ej.: This energy will be used in the future.",
+    "confianza": "alta"
+  },
+  {
+    "id": 103,
+    "unidad": 6,
+    "unidad_nombre": "Pasiva, have something done, gerundio e infinitivo",
+    "tema": "Voz pasiva",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "This house ___ in 1950.",
+    "opciones": [
+      "was built",
+      "is built",
+      "built"
+    ],
+    "correcta": 0,
+    "respuesta": "was built",
+    "aceptadas": [],
+    "explicacion": "Pasiva en pasado: was/were + participio. Ej.: The library was built 300 years ago.",
+    "confianza": "alta"
+  },
+  {
+    "id": 104,
+    "unidad": 6,
+    "unidad_nombre": "Pasiva, have something done, gerundio e infinitivo",
+    "tema": "Voz pasiva",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "English ___ all over the world.",
+    "opciones": [
+      "speaks",
+      "is spoken",
+      "is speaking"
+    ],
+    "correcta": 1,
+    "respuesta": "is spoken",
+    "aceptadas": [],
+    "explicacion": "Pasiva en presente: is/are + participio. Ej.: English is spoken here.",
+    "confianza": "alta"
+  },
+  {
+    "id": 105,
+    "unidad": 6,
+    "unidad_nombre": "Pasiva, have something done, gerundio e infinitivo",
+    "tema": "Voz pasiva",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "The house ___ at the moment.",
+    "opciones": [
+      "is painting",
+      "is being painted",
+      "is painted"
+    ],
+    "correcta": 1,
+    "respuesta": "is being painted",
+    "aceptadas": [],
+    "explicacion": "Pasiva en present continuous: is being + participio. Ej.: This invention is being used by millions.",
+    "confianza": "alta"
+  },
+  {
+    "id": 106,
+    "unidad": 6,
+    "unidad_nombre": "Pasiva, have something done, gerundio e infinitivo",
+    "tema": "Voz pasiva",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "All the tickets ___ already.",
+    "opciones": [
+      "has been sold",
+      "have sold",
+      "have been sold"
+    ],
+    "correcta": 2,
+    "respuesta": "have been sold",
+    "aceptadas": [],
+    "explicacion": "Pasiva en present perfect: have/has been + participio. Ej.: These computers have been used by NASA.",
+    "confianza": "alta"
+  },
+  {
+    "id": 107,
+    "unidad": 6,
+    "unidad_nombre": "Pasiva, have something done, gerundio e infinitivo",
+    "tema": "Voz pasiva",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "Harry Potter was written ___ J. K. Rowling.",
+    "opciones": [
+      "by",
+      "from",
+      "of"
+    ],
+    "correcta": 0,
+    "respuesta": "by",
+    "aceptadas": [],
+    "explicacion": "En la pasiva, quien hace la acción se introduce con by. Ej.: It was painted by Picasso.",
+    "confianza": "alta"
+  },
+  {
+    "id": 108,
+    "unidad": 6,
+    "unidad_nombre": "Pasiva, have something done, gerundio e infinitivo",
+    "tema": "Voz pasiva",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "Where ___ most smartphones made?",
+    "opciones": [
+      "do",
+      "is",
+      "are"
+    ],
+    "correcta": 2,
+    "respuesta": "are",
+    "aceptadas": [],
+    "explicacion": "Pregunta en pasiva: el auxiliar (be) va antes del sujeto. Ej.: Is the ceremony being shown on TV?",
+    "confianza": "alta"
+  },
+  {
+    "id": 109,
+    "unidad": 6,
+    "unidad_nombre": "Pasiva, have something done, gerundio e infinitivo",
+    "tema": "Voz pasiva",
+    "prioridad": "tomada",
+    "tipo": "completar",
+    "pregunta": "Coffee ___ (grow) in Brazil.",
+    "opciones": [
+      "grows",
+      "is grow",
+      "is grown"
+    ],
+    "correcta": 2,
+    "respuesta": "is grown",
+    "aceptadas": [],
+    "explicacion": "Pasiva en presente: is + participio. grow-grew-grown. Ej.: Coffee is grown in Brazil.",
+    "confianza": "alta"
+  },
+  {
+    "id": 110,
+    "unidad": 6,
+    "unidad_nombre": "Pasiva, have something done, gerundio e infinitivo",
+    "tema": "Voz pasiva",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. They built this bridge in 1990. (WAS) → This bridge ___",
+    "opciones": [
+      "was built in 1990",
+      "built in 1990",
+      "is built in 1990"
+    ],
+    "correcta": 0,
+    "respuesta": "was built in 1990",
+    "aceptadas": [],
+    "explicacion": "Pasiva: be en el mismo tiempo que el verbo original (built = pasado → was built).",
+    "confianza": "alta"
+  },
+  {
+    "id": 111,
+    "unidad": 6,
+    "unidad_nombre": "Pasiva, have something done, gerundio e infinitivo",
+    "tema": "Voz pasiva",
+    "prioridad": "tomada",
+    "tipo": "error",
+    "pregunta": "Encontrá y corregí el error. Escribí la oración correcta: The car was invent in 1886.",
+    "opciones": [
+      "The car was inventing in 1886.",
+      "The car invented in 1886.",
+      "The car was invented in 1886."
+    ],
+    "correcta": 2,
+    "respuesta": "The car was invented in 1886.",
+    "aceptadas": [],
+    "explicacion": "Pasiva: be + participio (invented). Ej.: The car wasn't invented in 1930.",
+    "confianza": "alta"
+  },
+  {
+    "id": 112,
+    "unidad": 6,
+    "unidad_nombre": "Pasiva, have something done, gerundio e infinitivo",
+    "tema": "Have something done",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "I had my hair ___ yesterday.",
+    "opciones": [
+      "to cut",
+      "cutting",
+      "cut"
+    ],
+    "correcta": 2,
+    "respuesta": "cut",
+    "aceptadas": [],
+    "explicacion": "have + objeto + participio (cut-cut-cut). Ej.: He had his hair cut.",
+    "confianza": "alta"
+  },
+  {
+    "id": 113,
+    "unidad": 6,
+    "unidad_nombre": "Pasiva, have something done, gerundio e infinitivo",
+    "tema": "Have something done",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "She is having a pizza ___ to her house.",
+    "opciones": [
+      "delivering",
+      "delivered",
+      "deliver"
+    ],
+    "correcta": 1,
+    "respuesta": "delivered",
+    "aceptadas": [],
+    "explicacion": "have something done: have + objeto + participio. Ej.: She is having a pizza delivered.",
+    "confianza": "alta"
+  },
+  {
+    "id": 114,
+    "unidad": 6,
+    "unidad_nombre": "Pasiva, have something done, gerundio e infinitivo",
+    "tema": "Have something done",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "We'll get our photo ___.",
+    "opciones": [
+      "taking",
+      "take",
+      "taken"
+    ],
+    "correcta": 2,
+    "respuesta": "taken",
+    "aceptadas": [],
+    "explicacion": "get + objeto + participio (más informal que have). take-took-taken.",
+    "confianza": "alta"
+  },
+  {
+    "id": 115,
+    "unidad": 6,
+    "unidad_nombre": "Pasiva, have something done, gerundio e infinitivo",
+    "tema": "Have something done",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. Someone cleans our office every day. (CLEANED) → We ___",
+    "opciones": [
+      "had cleaned our office every day",
+      "have our office cleaned every day",
+      "have cleaned our office every day"
+    ],
+    "correcta": 1,
+    "respuesta": "have our office cleaned every day",
+    "aceptadas": [
+      "get our office cleaned every day"
+    ],
+    "explicacion": "have + objeto + participio, en el mismo tiempo (every day = presente). Ej.: I get my eyes tested once a year.",
+    "confianza": "alta"
+  },
+  {
+    "id": 116,
+    "unidad": 6,
+    "unidad_nombre": "Pasiva, have something done, gerundio e infinitivo",
+    "tema": "Have something done",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. A hairdresser cut my hair last week. (HAD) → I ___",
+    "opciones": [
+      "had cut my hair last week",
+      "had my hair cutting last week",
+      "had my hair cut last week"
+    ],
+    "correcta": 2,
+    "respuesta": "had my hair cut last week",
+    "aceptadas": [],
+    "explicacion": "have something done en pasado: had + objeto + participio. Ej.: He had his car repaired.",
+    "confianza": "alta"
+  },
+  {
+    "id": 117,
+    "unidad": 6,
+    "unidad_nombre": "Pasiva, have something done, gerundio e infinitivo",
+    "tema": "Gerundio e infinitivo",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "I enjoy ___ in the sea.",
+    "opciones": [
+      "to swim",
+      "swim",
+      "swimming"
+    ],
+    "correcta": 2,
+    "respuesta": "swimming",
+    "aceptadas": [],
+    "explicacion": "Después de enjoy, like, love, hate, don't mind → -ing. Ej.: I don't like waiting.",
+    "confianza": "alta"
+  },
+  {
+    "id": 118,
+    "unidad": 6,
+    "unidad_nombre": "Pasiva, have something done, gerundio e infinitivo",
+    "tema": "Gerundio e infinitivo",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "I'm worried about ___ mistakes.",
+    "opciones": [
+      "make",
+      "to make",
+      "making"
+    ],
+    "correcta": 2,
+    "respuesta": "making",
+    "aceptadas": [],
+    "explicacion": "Después de una preposición → -ing. Ej.: She's good at drawing.",
+    "confianza": "alta"
+  },
+  {
+    "id": 119,
+    "unidad": 6,
+    "unidad_nombre": "Pasiva, have something done, gerundio e infinitivo",
+    "tema": "Gerundio e infinitivo",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "She went to the shop ___ some bread.",
+    "opciones": [
+      "to buy",
+      "for buy",
+      "buying"
+    ],
+    "correcta": 0,
+    "respuesta": "to buy",
+    "aceptadas": [],
+    "explicacion": "Para explicar el motivo → to + verbo. Ej.: Why did he go to the lab? To do an experiment.",
+    "confianza": "alta"
+  },
+  {
+    "id": 120,
+    "unidad": 6,
+    "unidad_nombre": "Pasiva, have something done, gerundio e infinitivo",
+    "tema": "Gerundio e infinitivo",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "It's easy ___ that question.",
+    "opciones": [
+      "answer",
+      "answering",
+      "to answer"
+    ],
+    "correcta": 2,
+    "respuesta": "to answer",
+    "aceptadas": [],
+    "explicacion": "Después de un adjetivo → to + verbo. Ej.: It's difficult to understand.",
+    "confianza": "alta"
+  },
+  {
+    "id": 121,
+    "unidad": 6,
+    "unidad_nombre": "Pasiva, have something done, gerundio e infinitivo",
+    "tema": "Gerundio e infinitivo",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "I'm too young ___.",
+    "opciones": [
+      "voting",
+      "for vote",
+      "to vote"
+    ],
+    "correcta": 2,
+    "respuesta": "to vote",
+    "aceptadas": [],
+    "explicacion": "Después de too, enough, the first, the last → to + verbo. Ej.: She was the first to arrive.",
+    "confianza": "alta"
+  },
+  {
+    "id": 122,
+    "unidad": 6,
+    "unidad_nombre": "Pasiva, have something done, gerundio e infinitivo",
+    "tema": "Gerundio e infinitivo",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "On Saturdays we go ___.",
+    "opciones": [
+      "shop",
+      "shopping",
+      "to shop"
+    ],
+    "correcta": 1,
+    "respuesta": "shopping",
+    "aceptadas": [],
+    "explicacion": "go + -ing para actividades. Ej.: go running, go swimming.",
+    "confianza": "alta"
+  },
+  {
+    "id": 123,
+    "unidad": 6,
+    "unidad_nombre": "Pasiva, have something done, gerundio e infinitivo",
+    "tema": "Gerundio e infinitivo",
+    "prioridad": "clase",
+    "tipo": "completar",
+    "pregunta": "___ (do) homework is useful.",
+    "opciones": [
+      "Doing",
+      "To doing",
+      "Do"
+    ],
+    "correcta": 0,
+    "respuesta": "Doing",
+    "aceptadas": [],
+    "explicacion": "Como sujeto de la oración → -ing. Ej.: Swimming is good for you.",
+    "confianza": "alta"
+  },
+  {
+    "id": 124,
+    "unidad": 6,
+    "unidad_nombre": "Pasiva, have something done, gerundio e infinitivo",
+    "tema": "Gerundio e infinitivo",
+    "prioridad": "clase",
+    "tipo": "error",
+    "pregunta": "Encontrá y corregí el error. Escribí la oración correcta: I'm interested in learn Italian.",
+    "opciones": [
+      "I'm interested in learning Italian.",
+      "I'm interested in to learn Italian.",
+      "I'm interested to learning Italian."
+    ],
+    "correcta": 0,
+    "respuesta": "I'm interested in learning Italian.",
+    "aceptadas": [
+      "I am interested in learning Italian."
+    ],
+    "explicacion": "Después de preposición (in) → -ing. Ej.: I'm worried about making mistakes.",
+    "confianza": "alta"
+  },
+  {
+    "id": 125,
+    "unidad": 7,
+    "unidad_nombre": "Relative clauses y quantifiers",
+    "tema": "Relative clauses",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "The woman ___ lives next door is a doctor.",
+    "opciones": [
+      "who",
+      "where",
+      "which"
+    ],
+    "correcta": 0,
+    "respuesta": "who",
+    "aceptadas": [],
+    "explicacion": "Personas → who (o that). Ej.: Alex Honnold was the first person who climbed El Capitan.",
+    "confianza": "alta"
+  },
+  {
+    "id": 126,
+    "unidad": 7,
+    "unidad_nombre": "Relative clauses y quantifiers",
+    "tema": "Relative clauses",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "This is the house ___ I was born.",
+    "opciones": [
+      "which",
+      "who",
+      "where"
+    ],
+    "correcta": 2,
+    "respuesta": "where",
+    "aceptadas": [],
+    "explicacion": "Lugares → where. Ej.: That's the café where we met.",
+    "confianza": "alta"
+  },
+  {
+    "id": 127,
+    "unidad": 7,
+    "unidad_nombre": "Relative clauses y quantifiers",
+    "tema": "Relative clauses",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "I have a friend ___ father is a pilot.",
+    "opciones": [
+      "which",
+      "whose",
+      "who"
+    ],
+    "correcta": 1,
+    "respuesta": "whose",
+    "aceptadas": [],
+    "explicacion": "Posesión (cuyo) → whose. Ej.: That's the girl whose brother plays rugby.",
+    "confianza": "alta"
+  },
+  {
+    "id": 128,
+    "unidad": 7,
+    "unidad_nombre": "Relative clauses y quantifiers",
+    "tema": "Relative clauses",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "The phone ___ I bought last week is broken.",
+    "opciones": [
+      "who",
+      "where",
+      "that"
+    ],
+    "correcta": 2,
+    "respuesta": "that",
+    "aceptadas": [],
+    "explicacion": "Cosas → which o that. Ej.: The book that I read was great.",
+    "confianza": "alta"
+  },
+  {
+    "id": 129,
+    "unidad": 7,
+    "unidad_nombre": "Relative clauses y quantifiers",
+    "tema": "Relative clauses",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "Messi, ___ was born in Rosario, played for Barcelona.",
+    "opciones": [
+      "who",
+      "that",
+      "which"
+    ],
+    "correcta": 0,
+    "respuesta": "who",
+    "aceptadas": [],
+    "explicacion": "Non-defining (con comas) y persona → who. Nunca that. Ej.: Alex Honnold, who was born in Sacramento, …",
+    "confianza": "alta"
+  },
+  {
+    "id": 130,
+    "unidad": 7,
+    "unidad_nombre": "Relative clauses y quantifiers",
+    "tema": "Relative clauses",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "1986 was the year ___ Argentina won the World Cup.",
+    "opciones": [
+      "where",
+      "which",
+      "when"
+    ],
+    "correcta": 2,
+    "respuesta": "when",
+    "aceptadas": [],
+    "explicacion": "Momentos → when. Ej.: 2018 was the year when France won.",
+    "confianza": "alta"
+  },
+  {
+    "id": 131,
+    "unidad": 7,
+    "unidad_nombre": "Relative clauses y quantifiers",
+    "tema": "Relative clauses",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "Which sentence is correct?",
+    "opciones": [
+      "She's the player I like.",
+      "She's the player won the match.",
+      "She's the player who I like her."
+    ],
+    "correcta": 0,
+    "respuesta": "She's the player I like.",
+    "aceptadas": [],
+    "explicacion": "Se puede omitir el pronombre solo si después viene otro sujeto (I). Ej.: She's the tennis player that won (no se omite).",
+    "confianza": "alta"
+  },
+  {
+    "id": 132,
+    "unidad": 7,
+    "unidad_nombre": "Relative clauses y quantifiers",
+    "tema": "Relative clauses",
+    "prioridad": "tomada",
+    "tipo": "completar",
+    "pregunta": "That's the man ___ dog bit me.",
+    "opciones": [
+      "who",
+      "whose",
+      "who's"
+    ],
+    "correcta": 1,
+    "respuesta": "whose",
+    "aceptadas": [],
+    "explicacion": "Posesión → whose (no confundir con who's = who is). Ej.: I met a man whose son plays for Boca.",
+    "confianza": "alta"
+  },
+  {
+    "id": 133,
+    "unidad": 7,
+    "unidad_nombre": "Relative clauses y quantifiers",
+    "tema": "Relative clauses",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. This is the restaurant. We had dinner there. (WHERE) → This is the restaurant ___",
+    "opciones": [
+      "where we had dinner there",
+      "which we had dinner",
+      "where we had dinner"
+    ],
+    "correcta": 2,
+    "respuesta": "where we had dinner",
+    "aceptadas": [],
+    "explicacion": "where reemplaza a there: no se repite. Ej.: This is the stadium where they play.",
+    "confianza": "alta"
+  },
+  {
+    "id": 134,
+    "unidad": 7,
+    "unidad_nombre": "Relative clauses y quantifiers",
+    "tema": "Relative clauses",
+    "prioridad": "tomada",
+    "tipo": "error",
+    "pregunta": "Encontrá y corregí el error. Escribí la oración correcta: Usain Bolt, that won eight Olympic gold medals, is from Jamaica.",
+    "opciones": [
+      "Usain Bolt, which won eight Olympic gold medals, is from Jamaica.",
+      "Usain Bolt, won eight Olympic gold medals, is from Jamaica.",
+      "Usain Bolt, who won eight Olympic gold medals, is from Jamaica."
+    ],
+    "correcta": 2,
+    "respuesta": "Usain Bolt, who won eight Olympic gold medals, is from Jamaica.",
+    "aceptadas": [],
+    "explicacion": "En non-defining (con comas) no se usa that ni se omite el pronombre. Persona → who.",
+    "confianza": "alta"
+  },
+  {
+    "id": 135,
+    "unidad": 7,
+    "unidad_nombre": "Relative clauses y quantifiers",
+    "tema": "Quantifiers",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "There isn't ___ milk left.",
+    "opciones": [
+      "many",
+      "much",
+      "a few"
+    ],
+    "correcta": 1,
+    "respuesta": "much",
+    "aceptadas": [],
+    "explicacion": "Incontable en negativa → much (o any). Ej.: I don't have much time.",
+    "confianza": "alta"
+  },
+  {
+    "id": 136,
+    "unidad": 7,
+    "unidad_nombre": "Relative clauses y quantifiers",
+    "tema": "Quantifiers",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "How ___ goals did they score?",
+    "opciones": [
+      "much",
+      "many",
+      "a little"
+    ],
+    "correcta": 1,
+    "respuesta": "many",
+    "aceptadas": [],
+    "explicacion": "Contable plural en pregunta → many. Ej.: How many people came?",
+    "confianza": "alta"
+  },
+  {
+    "id": 137,
+    "unidad": 7,
+    "unidad_nombre": "Relative clauses y quantifiers",
+    "tema": "Quantifiers",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "I didn't buy ___ bread.",
+    "opciones": [
+      "many",
+      "any",
+      "some"
+    ],
+    "correcta": 1,
+    "respuesta": "any",
+    "aceptadas": [],
+    "explicacion": "Negativas y preguntas → any. Ej.: I haven't got any money.",
+    "confianza": "alta"
+  },
+  {
+    "id": 138,
+    "unidad": 7,
+    "unidad_nombre": "Relative clauses y quantifiers",
+    "tema": "Quantifiers",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "I've got ___ friends here, so I'm not lonely.",
+    "opciones": [
+      "few",
+      "a few",
+      "a little"
+    ],
+    "correcta": 1,
+    "respuesta": "a few",
+    "aceptadas": [],
+    "explicacion": "a few + contable plural = algunos, alcanza (idea positiva). Ej.: I have a few friends.",
+    "confianza": "alta"
+  },
+  {
+    "id": 139,
+    "unidad": 7,
+    "unidad_nombre": "Relative clauses y quantifiers",
+    "tema": "Quantifiers",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "___ people came to the party. It was a disaster.",
+    "opciones": [
+      "A few",
+      "Few",
+      "Little"
+    ],
+    "correcta": 1,
+    "respuesta": "Few",
+    "aceptadas": [],
+    "explicacion": "few = casi nadie (idea negativa), con contables. Ej.: Few people know the answer.",
+    "confianza": "alta"
+  },
+  {
+    "id": 140,
+    "unidad": 7,
+    "unidad_nombre": "Relative clauses y quantifiers",
+    "tema": "Quantifiers",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "There's ___ water in the bottle, but it's enough.",
+    "opciones": [
+      "a few",
+      "a little",
+      "few"
+    ],
+    "correcta": 1,
+    "respuesta": "a little",
+    "aceptadas": [],
+    "explicacion": "a little + incontable = poco, pero alcanza. Ej.: There's a little milk left.",
+    "confianza": "alta"
+  },
+  {
+    "id": 141,
+    "unidad": 7,
+    "unidad_nombre": "Relative clauses y quantifiers",
+    "tema": "Quantifiers",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "She has ___ trophies.",
+    "opciones": [
+      "a lot of",
+      "a little",
+      "much"
+    ],
+    "correcta": 0,
+    "respuesta": "a lot of",
+    "aceptadas": [],
+    "explicacion": "a lot of sirve con contables e incontables, en afirmativas. Ej.: She has a lot of friends.",
+    "confianza": "alta"
+  },
+  {
+    "id": 142,
+    "unidad": 7,
+    "unidad_nombre": "Relative clauses y quantifiers",
+    "tema": "Quantifiers",
+    "prioridad": "clase",
+    "tipo": "completar",
+    "pregunta": "Can I have ___ water, please?",
+    "opciones": [
+      "many",
+      "some",
+      "any"
+    ],
+    "correcta": 1,
+    "respuesta": "some",
+    "aceptadas": [],
+    "explicacion": "En pedidos y ofrecimientos se usa some. Ej.: Would you like some tea?",
+    "confianza": "alta"
+  },
+  {
+    "id": 143,
+    "unidad": 7,
+    "unidad_nombre": "Relative clauses y quantifiers",
+    "tema": "Quantifiers",
+    "prioridad": "clase",
+    "tipo": "error",
+    "pregunta": "Encontrá y corregí el error. Escribí la oración correcta: There aren't much chairs in the room.",
+    "opciones": [
+      "There aren't many chairs in the room.",
+      "There aren't a little chairs in the room.",
+      "There isn't much chairs in the room."
+    ],
+    "correcta": 0,
+    "respuesta": "There aren't many chairs in the room.",
+    "aceptadas": [],
+    "explicacion": "chairs es contable → many. much es para incontables.",
+    "confianza": "alta"
+  },
+  {
+    "id": 144,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: afirmaciones",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "\"I'm tired.\" → She said that she ___ tired.",
+    "opciones": [
+      "has been",
+      "is",
+      "was"
+    ],
+    "correcta": 2,
+    "respuesta": "was",
+    "aceptadas": [],
+    "explicacion": "Reported speech: el tiempo retrocede uno (present → past). Ej.: 'I walk home.' → He said he walked home.",
+    "confianza": "alta"
+  },
+  {
+    "id": 145,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: afirmaciones",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "\"I will call you.\" → He said he ___ call me.",
+    "opciones": [
+      "could",
+      "would",
+      "will"
+    ],
+    "correcta": 1,
+    "respuesta": "would",
+    "aceptadas": [],
+    "explicacion": "will → would. Ej.: 'I will walk.' → She said she would walk.",
+    "confianza": "alta"
+  },
+  {
+    "id": 146,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: afirmaciones",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "\"I can swim.\" → She said she ___ swim.",
+    "opciones": [
+      "could",
+      "can",
+      "would"
+    ],
+    "correcta": 0,
+    "respuesta": "could",
+    "aceptadas": [],
+    "explicacion": "can → could. Ej.: 'I can walk.' → He said he could walk.",
+    "confianza": "alta"
+  },
+  {
+    "id": 147,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: afirmaciones",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "\"I must study.\" → He said he ___ study.",
+    "opciones": [
+      "had to",
+      "musted",
+      "must to"
+    ],
+    "correcta": 0,
+    "respuesta": "had to",
+    "aceptadas": [],
+    "explicacion": "must / have to → had to. Ej.: 'I must walk.' → He said he had to walk.",
+    "confianza": "alta"
+  },
+  {
+    "id": 148,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: afirmaciones",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "\"I have finished.\" → Tom said he ___.",
+    "opciones": [
+      "has finished",
+      "finishes",
+      "had finished"
+    ],
+    "correcta": 2,
+    "respuesta": "had finished",
+    "aceptadas": [],
+    "explicacion": "Present perfect → past perfect. Ej.: 'I have walked.' → He said he had walked.",
+    "confianza": "alta"
+  },
+  {
+    "id": 149,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: afirmaciones",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "\"We saw the film yesterday.\" → They said they had seen the film ___.",
+    "opciones": [
+      "the next day",
+      "the day before",
+      "yesterday"
+    ],
+    "correcta": 1,
+    "respuesta": "the day before",
+    "aceptadas": [],
+    "explicacion": "En reported speech cambian las palabras de tiempo: yesterday → the day before.",
+    "confianza": "alta"
+  },
+  {
+    "id": 150,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: afirmaciones",
+    "prioridad": "tomada",
+    "tipo": "completar",
+    "pregunta": "\"I'm practising for the concert,\" said Mia. → Mia said that she ___ for the concert.",
+    "opciones": [
+      "is practising",
+      "practised",
+      "was practising"
+    ],
+    "correcta": 2,
+    "respuesta": "was practising",
+    "aceptadas": [
+      "was practicing"
+    ],
+    "explicacion": "Present continuous → past continuous. Ej.: 'I'm walking.' → She said she was walking.",
+    "confianza": "alta"
+  },
+  {
+    "id": 151,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: afirmaciones",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. \"I am studying for my exam,\" she said. (WAS) → She said that ___",
+    "opciones": [
+      "she was studying for her exam",
+      "she was studying for my exam",
+      "she is studying for her exam"
+    ],
+    "correcta": 0,
+    "respuesta": "she was studying for her exam",
+    "aceptadas": [],
+    "explicacion": "Retrocede el tiempo (am studying → was studying) y cambian los posesivos (my → her).",
+    "confianza": "alta"
+  },
+  {
+    "id": 152,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Say vs tell",
+    "prioridad": "puede_salir",
+    "tipo": "opcion",
+    "pregunta": "He ___ me that he was busy.",
+    "opciones": [
+      "asked",
+      "said",
+      "told"
+    ],
+    "correcta": 2,
+    "respuesta": "told",
+    "aceptadas": [],
+    "explicacion": "tell siempre lleva la persona (told me). Ej.: She told Jamie she needed help.",
+    "confianza": "alta"
+  },
+  {
+    "id": 153,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Say vs tell",
+    "prioridad": "puede_salir",
+    "tipo": "opcion",
+    "pregunta": "She ___ that she needed help.",
+    "opciones": [
+      "told",
+      "asked",
+      "said"
+    ],
+    "correcta": 2,
+    "respuesta": "said",
+    "aceptadas": [],
+    "explicacion": "say no lleva la persona directa. Ej.: She said (that) she needed help.",
+    "confianza": "alta"
+  },
+  {
+    "id": 154,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Say vs tell",
+    "prioridad": "puede_salir",
+    "tipo": "error",
+    "pregunta": "Encontrá y corregí el error. Escribí la oración correcta: She said me that she was tired.",
+    "opciones": [
+      "She told me that she was tired.",
+      "She told that she was tired.",
+      "She said to me that she is tired."
+    ],
+    "correcta": 0,
+    "respuesta": "She told me that she was tired.",
+    "aceptadas": [],
+    "explicacion": "Con la persona (me) va tell: told me. say nunca lleva la persona directa.",
+    "confianza": "alta"
+  },
+  {
+    "id": 155,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: preguntas",
+    "prioridad": "puede_salir",
+    "tipo": "opcion",
+    "pregunta": "\"Where do you live?\" → She asked me where ___.",
+    "opciones": [
+      "do I live",
+      "did I live",
+      "I lived"
+    ],
+    "correcta": 2,
+    "respuesta": "I lived",
+    "aceptadas": [],
+    "explicacion": "En preguntas reportadas no se usa do/did ni se invierte: sujeto + verbo. Ej.: He asked me where the exhibition was.",
+    "confianza": "alta"
+  },
+  {
+    "id": 156,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: preguntas",
+    "prioridad": "puede_salir",
+    "tipo": "opcion",
+    "pregunta": "\"Do you like art?\" → He asked me ___ I liked art.",
+    "opciones": [
+      "if",
+      "that",
+      "do"
+    ],
+    "correcta": 0,
+    "respuesta": "if",
+    "aceptadas": [],
+    "explicacion": "Pregunta de sí/no → if o whether. Ej.: 'Are you listening?' → She asked me if I was listening.",
+    "confianza": "alta"
+  },
+  {
+    "id": 157,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: preguntas",
+    "prioridad": "puede_salir",
+    "tipo": "completar",
+    "pregunta": "\"Where is the art gallery?\" he asked. → He asked where the art gallery ___.",
+    "opciones": [
+      "is",
+      "was",
+      "did be"
+    ],
+    "correcta": 1,
+    "respuesta": "was",
+    "aceptadas": [],
+    "explicacion": "Sin invertir y retrocediendo el tiempo: where + sujeto + verbo. Ej.: He asked me where the exhibition was.",
+    "confianza": "alta"
+  },
+  {
+    "id": 158,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: preguntas",
+    "prioridad": "puede_salir",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. \"Do you like football?\" he asked me. (IF) → He asked me ___",
+    "opciones": [
+      "if I liked football",
+      "if do I like football",
+      "if I like football"
+    ],
+    "correcta": 0,
+    "respuesta": "if I liked football",
+    "aceptadas": [
+      "whether I liked football"
+    ],
+    "explicacion": "Sí/no → if + sujeto + verbo retrocedido, sin do. Ej.: She asked me if I liked art.",
+    "confianza": "alta"
+  },
+  {
+    "id": 159,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: preguntas",
+    "prioridad": "puede_salir",
+    "tipo": "error",
+    "pregunta": "Encontrá y corregí el error. Escribí la oración correcta: He asked me where was the station.",
+    "opciones": [
+      "He asked me where did the station be.",
+      "He asked me where the station was.",
+      "He asked me where is the station."
+    ],
+    "correcta": 1,
+    "respuesta": "He asked me where the station was.",
+    "aceptadas": [],
+    "explicacion": "En la pregunta reportada no se invierte: where + sujeto + verbo.",
+    "confianza": "alta"
+  },
+  {
+    "id": 160,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: preguntas",
+    "prioridad": "puede_salir",
+    "tipo": "ordenar",
+    "pregunta": "Ordená las palabras para formar una oración correcta.",
+    "palabras": [
+      "doing",
+      "what",
+      "was",
+      "I",
+      "She",
+      "me",
+      "asked"
+    ],
+    "opciones": [
+      "She asked me what I was doing",
+      "She asked what me I was doing",
+      "She asked me what was I doing"
+    ],
+    "correcta": 0,
+    "respuesta": "She asked me what I was doing",
+    "aceptadas": [],
+    "explicacion": "Pregunta reportada: wh- + sujeto + verbo, sin invertir y sin signo de pregunta.",
+    "confianza": "alta"
+  },
+  {
+    "id": 161,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: órdenes y pedidos",
+    "prioridad": "puede_salir",
+    "tipo": "opcion",
+    "pregunta": "\"Don't be late!\" → The teacher told us ___ late.",
+    "opciones": [
+      "don't be",
+      "not to be",
+      "to not being"
+    ],
+    "correcta": 1,
+    "respuesta": "not to be",
+    "aceptadas": [],
+    "explicacion": "Orden negativa → told + persona + not to + verbo. Ej.: They told him not to write on the table.",
+    "confianza": "alta"
+  },
+  {
+    "id": 162,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: órdenes y pedidos",
+    "prioridad": "puede_salir",
+    "tipo": "opcion",
+    "pregunta": "\"Please sit down.\" → She ___ me to sit down.",
+    "opciones": [
+      "asked",
+      "said",
+      "suggested"
+    ],
+    "correcta": 0,
+    "respuesta": "asked",
+    "aceptadas": [],
+    "explicacion": "Pedido amable (please) → asked + persona + to. Ej.: He asked me to write my name there.",
+    "confianza": "alta"
+  },
+  {
+    "id": 163,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: órdenes y pedidos",
+    "prioridad": "puede_salir",
+    "tipo": "completar",
+    "pregunta": "\"Don't touch the sculptures!\" → The guide told us ___ the sculptures.",
+    "opciones": [
+      "to not touching",
+      "don't touch",
+      "not to touch"
+    ],
+    "correcta": 2,
+    "respuesta": "not to touch",
+    "aceptadas": [],
+    "explicacion": "Orden negativa reportada: not to + verbo. Ej.: She told them to stand up / not to stand up.",
+    "confianza": "alta"
+  },
+  {
+    "id": 164,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: sugerencias",
+    "prioridad": "puede_salir",
+    "tipo": "opcion",
+    "pregunta": "\"Let's paint something.\" → She suggested ___ something.",
+    "opciones": [
+      "painting",
+      "to paint",
+      "paint"
+    ],
+    "correcta": 0,
+    "respuesta": "painting",
+    "aceptadas": [],
+    "explicacion": "Sugerencias → suggested + -ing, sin decir a quién. Ej.: 'Why don't we paint something?' → She suggested painting something.",
+    "confianza": "alta"
+  },
+  {
+    "id": 165,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: sugerencias",
+    "prioridad": "puede_salir",
+    "tipo": "opcion",
+    "pregunta": "\"Why don't we go to the cinema?\" → He suggested ___ to the cinema.",
+    "opciones": [
+      "to go",
+      "going",
+      "us to go"
+    ],
+    "correcta": 1,
+    "respuesta": "going",
+    "aceptadas": [],
+    "explicacion": "suggest + -ing, sin persona y sin to. Ej.: 'How about painting something?' → She suggested painting something.",
+    "confianza": "alta"
+  },
+  {
+    "id": 166,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: sugerencias",
+    "prioridad": "puede_salir",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. \"Let's go to the beach,\" she said. (SUGGESTED) → She ___",
+    "opciones": [
+      "suggested us going to the beach",
+      "suggested to go to the beach",
+      "suggested going to the beach"
+    ],
+    "correcta": 2,
+    "respuesta": "suggested going to the beach",
+    "aceptadas": [],
+    "explicacion": "suggested + -ing, sin persona. Ej.: She suggested painting something.",
+    "confianza": "alta"
+  },
+  {
+    "id": 167,
+    "unidad": 9,
+    "unidad_nombre": "Deducción y third conditional",
+    "tema": "Deducción",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "She always gets a 10. She ___ be good at maths.",
+    "opciones": [
+      "mustn't",
+      "must",
+      "can't"
+    ],
+    "correcta": 1,
+    "respuesta": "must",
+    "aceptadas": [],
+    "explicacion": "90 % seguro de que sí → must + verbo. Ej.: She must be good at maths because she always gets a 10.",
+    "confianza": "alta"
+  },
+  {
+    "id": 168,
+    "unidad": 9,
+    "unidad_nombre": "Deducción y third conditional",
+    "tema": "Deducción",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "She ___ be at home. I've just seen her at the gym.",
+    "opciones": [
+      "might",
+      "must",
+      "can't"
+    ],
+    "correcta": 2,
+    "respuesta": "can't",
+    "aceptadas": [],
+    "explicacion": "90 % seguro de que no → can't. Ej.: She can't be good at maths. Her marks are always bad.",
+    "confianza": "alta"
+  },
+  {
+    "id": 169,
+    "unidad": 9,
+    "unidad_nombre": "Deducción y third conditional",
+    "tema": "Deducción",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "I don't know where Leo is. He ___ be at work.",
+    "opciones": [
+      "can't",
+      "must",
+      "might"
+    ],
+    "correcta": 2,
+    "respuesta": "might",
+    "aceptadas": [],
+    "explicacion": "50 % (no sé) → may / might / could. Ej.: She might be good at maths, but I don't really know.",
+    "confianza": "alta"
+  },
+  {
+    "id": 170,
+    "unidad": 9,
+    "unidad_nombre": "Deducción y third conditional",
+    "tema": "Deducción",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "She was really happy after the exam. She ___ well.",
+    "opciones": [
+      "can't have done",
+      "must do",
+      "must have done"
+    ],
+    "correcta": 2,
+    "respuesta": "must have done",
+    "aceptadas": [],
+    "explicacion": "Deducción sobre el pasado, 90 % sí → must have + participio. Ej.: She must have done well in her last exam.",
+    "confianza": "alta"
+  },
+  {
+    "id": 171,
+    "unidad": 9,
+    "unidad_nombre": "Deducción y third conditional",
+    "tema": "Deducción",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "He's late. He ___ the bus.",
+    "opciones": [
+      "might have missed",
+      "might missed",
+      "must miss"
+    ],
+    "correcta": 0,
+    "respuesta": "might have missed",
+    "aceptadas": [],
+    "explicacion": "50 % sobre el pasado → might have + participio. Ej.: She may have passed her exam.",
+    "confianza": "alta"
+  },
+  {
+    "id": 172,
+    "unidad": 9,
+    "unidad_nombre": "Deducción y third conditional",
+    "tema": "Deducción",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "She ___ her exam. She was really sad afterwards.",
+    "opciones": [
+      "must have passed",
+      "can't have passed",
+      "might pass"
+    ],
+    "correcta": 1,
+    "respuesta": "can't have passed",
+    "aceptadas": [],
+    "explicacion": "90 % seguro de que no pasó → can't / couldn't have + participio.",
+    "confianza": "alta"
+  },
+  {
+    "id": 173,
+    "unidad": 9,
+    "unidad_nombre": "Deducción y third conditional",
+    "tema": "Deducción",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "The floor is wet. It ___ rained.",
+    "opciones": [
+      "must",
+      "can't have",
+      "must have"
+    ],
+    "correcta": 2,
+    "respuesta": "must have",
+    "aceptadas": [],
+    "explicacion": "Evidencia sobre el pasado → must have + participio. Ej.: It must have rained last night.",
+    "confianza": "alta"
+  },
+  {
+    "id": 174,
+    "unidad": 9,
+    "unidad_nombre": "Deducción y third conditional",
+    "tema": "Deducción",
+    "prioridad": "clase",
+    "tipo": "completar",
+    "pregunta": "I'm sure he forgot. → He must have ___ (forget).",
+    "opciones": [
+      "forgot",
+      "forgotten",
+      "forget"
+    ],
+    "correcta": 1,
+    "respuesta": "forgotten",
+    "aceptadas": [],
+    "explicacion": "must have + participio. forget-forgot-forgotten.",
+    "confianza": "alta"
+  },
+  {
+    "id": 175,
+    "unidad": 9,
+    "unidad_nombre": "Deducción y third conditional",
+    "tema": "Deducción",
+    "prioridad": "clase",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. Maybe she missed the bus. (MIGHT) → She ___",
+    "opciones": [
+      "might missed the bus",
+      "might have missed the bus",
+      "might have miss the bus"
+    ],
+    "correcta": 1,
+    "respuesta": "might have missed the bus",
+    "aceptadas": [],
+    "explicacion": "50 % sobre el pasado → might have + participio.",
+    "confianza": "alta"
+  },
+  {
+    "id": 176,
+    "unidad": 9,
+    "unidad_nombre": "Deducción y third conditional",
+    "tema": "Deducción",
+    "prioridad": "clase",
+    "tipo": "error",
+    "pregunta": "Encontrá y corregí el error. Escribí la oración correcta: She mustn't be at home. I saw her at the gym.",
+    "opciones": [
+      "She can't being at home. I saw her at the gym.",
+      "She can't be at home. I saw her at the gym.",
+      "She must not to be at home. I saw her at the gym."
+    ],
+    "correcta": 1,
+    "respuesta": "She can't be at home. I saw her at the gym.",
+    "aceptadas": [],
+    "explicacion": "Para deducir que algo NO es así se usa can't, no mustn't (mustn't = prohibido).",
+    "confianza": "alta"
+  },
+  {
+    "id": 177,
+    "unidad": 9,
+    "unidad_nombre": "Deducción y third conditional",
+    "tema": "Third conditional",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "If I had studied harder, I ___ the exam.",
+    "opciones": [
+      "will pass",
+      "would have passed",
+      "would pass"
+    ],
+    "correcta": 1,
+    "respuesta": "would have passed",
+    "aceptadas": [],
+    "explicacion": "Third conditional: If + past perfect, would have + participio. Ej.: If I had seen him, I'd have spoken to him.",
+    "confianza": "alta"
+  },
+  {
+    "id": 178,
+    "unidad": 9,
+    "unidad_nombre": "Deducción y third conditional",
+    "tema": "Third conditional",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "If I ___ him, I would have spoken to him.",
+    "opciones": [
+      "would have seen",
+      "saw",
+      "had seen"
+    ],
+    "correcta": 2,
+    "respuesta": "had seen",
+    "aceptadas": [],
+    "explicacion": "En la parte del if: had + participio. Ej.: If I had known, I would have called.",
+    "confianza": "alta"
+  },
+  {
+    "id": 179,
+    "unidad": 9,
+    "unidad_nombre": "Deducción y third conditional",
+    "tema": "Third conditional",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "We ___ our exams if we hadn't studied.",
+    "opciones": [
+      "won't pass",
+      "wouldn't have passed",
+      "didn't pass"
+    ],
+    "correcta": 1,
+    "respuesta": "wouldn't have passed",
+    "aceptadas": [],
+    "explicacion": "El if puede ir al final: … would/wouldn't have + participio if + past perfect.",
+    "confianza": "alta"
+  },
+  {
+    "id": 180,
+    "unidad": 9,
+    "unidad_nombre": "Deducción y third conditional",
+    "tema": "Third conditional",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "If she had left earlier, she ___ the train.",
+    "opciones": [
+      "wouldn't miss",
+      "wouldn't have missed",
+      "didn't miss"
+    ],
+    "correcta": 1,
+    "respuesta": "wouldn't have missed",
+    "aceptadas": [],
+    "explicacion": "Pasado imaginario → wouldn't have + participio. Ej.: You would have passed if you had worked harder.",
+    "confianza": "alta"
+  },
+  {
+    "id": 181,
+    "unidad": 9,
+    "unidad_nombre": "Deducción y third conditional",
+    "tema": "Third conditional",
+    "prioridad": "tomada",
+    "tipo": "completar",
+    "pregunta": "If you ___ (work) harder, you would have passed.",
+    "opciones": [
+      "worked",
+      "had worked",
+      "would have worked"
+    ],
+    "correcta": 1,
+    "respuesta": "had worked",
+    "aceptadas": [],
+    "explicacion": "Third conditional: If + had + participio. Ej.: If I had done my homework, the teacher wouldn't have been angry.",
+    "confianza": "alta"
+  },
+  {
+    "id": 182,
+    "unidad": 9,
+    "unidad_nombre": "Deducción y third conditional",
+    "tema": "Third conditional",
+    "prioridad": "tomada",
+    "tipo": "completar",
+    "pregunta": "If I had known you were visiting, I ___ (clean) the house.",
+    "opciones": [
+      "would clean",
+      "would have cleaned",
+      "had cleaned"
+    ],
+    "correcta": 1,
+    "respuesta": "would have cleaned",
+    "aceptadas": [
+      "'d have cleaned"
+    ],
+    "explicacion": "Resultado en el pasado imaginario → would have + participio.",
+    "confianza": "alta"
+  },
+  {
+    "id": 183,
+    "unidad": 9,
+    "unidad_nombre": "Deducción y third conditional",
+    "tema": "Third conditional",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. I didn't study, so I failed the exam. (IF) → If I ___",
+    "opciones": [
+      "had studied, I wouldn't have failed the exam",
+      "would have studied, I wouldn't have failed the exam",
+      "studied, I wouldn't fail the exam"
+    ],
+    "correcta": 0,
+    "respuesta": "had studied, I wouldn't have failed the exam",
+    "aceptadas": [
+      "had studied, I would not have failed the exam"
+    ],
+    "explicacion": "Third conditional y se da vuelta: didn't study → had studied; failed → wouldn't have failed.",
+    "confianza": "alta"
+  },
+  {
+    "id": 184,
+    "unidad": 9,
+    "unidad_nombre": "Deducción y third conditional",
+    "tema": "Third conditional",
+    "prioridad": "tomada",
+    "tipo": "error",
+    "pregunta": "Encontrá y corregí el error. Escribí la oración correcta: If I would have studied, I would have passed.",
+    "opciones": [
+      "If I studied, I would have passed.",
+      "If I had studied, I would have passed.",
+      "If I had studied, I would passed."
+    ],
+    "correcta": 1,
+    "respuesta": "If I had studied, I would have passed.",
+    "aceptadas": [
+      "If I had studied, I'd have passed."
+    ],
+    "explicacion": "En la parte del if va had + participio, nunca would.",
+    "confianza": "alta"
+  },
+  {
+    "id": 185,
+    "unidad": 10,
+    "unidad_nombre": "Pronombres, so/such y I wish",
+    "tema": "some-, any-, no-, every-",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "There isn't ___ in the fridge.",
+    "opciones": [
+      "nothing",
+      "something",
+      "anything"
+    ],
+    "correcta": 2,
+    "respuesta": "anything",
+    "aceptadas": [],
+    "explicacion": "En negativas → any-. Ej.: I haven't got anything to do tomorrow.",
+    "confianza": "alta"
+  },
+  {
+    "id": 186,
+    "unidad": 10,
+    "unidad_nombre": "Pronombres, so/such y I wish",
+    "tema": "some-, any-, no-, every-",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "___ called you an hour ago, but I don't know who it was.",
+    "opciones": [
+      "Nobody",
+      "Anybody",
+      "Somebody"
+    ],
+    "correcta": 2,
+    "respuesta": "Somebody",
+    "aceptadas": [],
+    "explicacion": "Afirmativa, una persona que no sabemos quién es → some-. Ej.: Somebody called you an hour ago.",
+    "confianza": "alta"
+  },
+  {
+    "id": 187,
+    "unidad": 10,
+    "unidad_nombre": "Pronombres, so/such y I wish",
+    "tema": "some-, any-, no-, every-",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "All the shops are closed. There's ___ to go.",
+    "opciones": [
+      "anywhere",
+      "somewhere",
+      "nowhere"
+    ],
+    "correcta": 2,
+    "respuesta": "nowhere",
+    "aceptadas": [],
+    "explicacion": "no- con verbo afirmativo (There's) = ningún lugar. Ej.: There's nowhere to go.",
+    "confianza": "alta"
+  },
+  {
+    "id": 188,
+    "unidad": 10,
+    "unidad_nombre": "Pronombres, so/such y I wish",
+    "tema": "some-, any-, no-, every-",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "I've got ___ I need.",
+    "opciones": [
+      "everything",
+      "anything",
+      "nothing"
+    ],
+    "correcta": 0,
+    "respuesta": "everything",
+    "aceptadas": [],
+    "explicacion": "every- = todo. Ej.: He's travelled everywhere!",
+    "confianza": "alta"
+  },
+  {
+    "id": 189,
+    "unidad": 10,
+    "unidad_nombre": "Pronombres, so/such y I wish",
+    "tema": "some-, any-, no-, every-",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "___ can come tonight. You're all invited.",
+    "opciones": [
+      "Somebody",
+      "Anybody",
+      "Nobody"
+    ],
+    "correcta": 1,
+    "respuesta": "Anybody",
+    "aceptadas": [],
+    "explicacion": "any- en afirmativas = no importa quién. Ej.: Anybody can come tonight.",
+    "confianza": "alta"
+  },
+  {
+    "id": 190,
+    "unidad": 10,
+    "unidad_nombre": "Pronombres, so/such y I wish",
+    "tema": "some-, any-, no-, every-",
+    "prioridad": "clase",
+    "tipo": "opcion",
+    "pregunta": "Which sentence is correct?",
+    "opciones": [
+      "Nobody not called you yesterday.",
+      "Nobody called you yesterday.",
+      "Nobody didn't call you yesterday."
+    ],
+    "correcta": 1,
+    "respuesta": "Nobody called you yesterday.",
+    "aceptadas": [],
+    "explicacion": "no- ya es negativo: va con verbo afirmativo. Ej.: Nobody called you yesterday.",
+    "confianza": "alta"
+  },
+  {
+    "id": 191,
+    "unidad": 10,
+    "unidad_nombre": "Pronombres, so/such y I wish",
+    "tema": "so / such",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "That painting is ___ beautiful.",
+    "opciones": [
+      "such",
+      "so",
+      "such a"
+    ],
+    "correcta": 1,
+    "respuesta": "so",
+    "aceptadas": [],
+    "explicacion": "so + adjetivo. Ej.: They ran so fast.",
+    "confianza": "alta"
+  },
+  {
+    "id": 192,
+    "unidad": 10,
+    "unidad_nombre": "Pronombres, so/such y I wish",
+    "tema": "so / such",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "It's ___ lovely morning.",
+    "opciones": [
+      "such",
+      "such a",
+      "so"
+    ],
+    "correcta": 1,
+    "respuesta": "such a",
+    "aceptadas": [],
+    "explicacion": "such a + (adjetivo +) sustantivo singular contable. Ej.: It's such a pity.",
+    "confianza": "alta"
+  },
+  {
+    "id": 193,
+    "unidad": 10,
+    "unidad_nombre": "Pronombres, so/such y I wish",
+    "tema": "so / such",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "She paints ___ beautiful pictures.",
+    "opciones": [
+      "so",
+      "such",
+      "such a"
+    ],
+    "correcta": 1,
+    "respuesta": "such",
+    "aceptadas": [],
+    "explicacion": "such (sin a) + adjetivo + plural o incontable. Ej.: This is such fresh air.",
+    "confianza": "alta"
+  },
+  {
+    "id": 194,
+    "unidad": 10,
+    "unidad_nombre": "Pronombres, so/such y I wish",
+    "tema": "so / such",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "There were ___ people in the shop.",
+    "opciones": [
+      "such",
+      "so much",
+      "so many"
+    ],
+    "correcta": 2,
+    "respuesta": "so many",
+    "aceptadas": [],
+    "explicacion": "so many + contable plural. Ej.: There were so many people.",
+    "confianza": "alta"
+  },
+  {
+    "id": 195,
+    "unidad": 10,
+    "unidad_nombre": "Pronombres, so/such y I wish",
+    "tema": "so / such",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "They spend ___ money on clothes.",
+    "opciones": [
+      "so much",
+      "such a",
+      "so many"
+    ],
+    "correcta": 0,
+    "respuesta": "so much",
+    "aceptadas": [],
+    "explicacion": "so much + incontable. Ej.: They spend so much money on clothes.",
+    "confianza": "alta"
+  },
+  {
+    "id": 196,
+    "unidad": 10,
+    "unidad_nombre": "Pronombres, so/such y I wish",
+    "tema": "so / such",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "The music is so loud ___ I can't concentrate.",
+    "opciones": [
+      "which",
+      "as",
+      "that"
+    ],
+    "correcta": 2,
+    "respuesta": "that",
+    "aceptadas": [],
+    "explicacion": "so/such … that para decir la consecuencia. Ej.: It was so cold that we stayed inside.",
+    "confianza": "alta"
+  },
+  {
+    "id": 197,
+    "unidad": 10,
+    "unidad_nombre": "Pronombres, so/such y I wish",
+    "tema": "so / such",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. The day was very cold. (SUCH) → It was ___",
+    "opciones": [
+      "so a cold day",
+      "such cold day",
+      "such a cold day"
+    ],
+    "correcta": 2,
+    "respuesta": "such a cold day",
+    "aceptadas": [],
+    "explicacion": "such a + adjetivo + sustantivo singular. Ej.: It's such a lovely morning.",
+    "confianza": "alta"
+  },
+  {
+    "id": 198,
+    "unidad": 10,
+    "unidad_nombre": "Pronombres, so/such y I wish",
+    "tema": "so / such",
+    "prioridad": "tomada",
+    "tipo": "error",
+    "pregunta": "Encontrá y corregí el error. Escribí la oración correcta: It was such a fresh air.",
+    "opciones": [
+      "It was such fresh air.",
+      "It was such an fresh air.",
+      "It was so a fresh air."
+    ],
+    "correcta": 0,
+    "respuesta": "It was such fresh air.",
+    "aceptadas": [],
+    "explicacion": "air es incontable → such sin a. Ej.: This is such fresh air.",
+    "confianza": "alta"
+  },
+  {
+    "id": 199,
+    "unidad": 10,
+    "unidad_nombre": "Pronombres, so/such y I wish",
+    "tema": "I wish / If only",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "I wish I ___ on holiday right now.",
+    "opciones": [
+      "will be",
+      "was",
+      "am"
+    ],
+    "correcta": 1,
+    "respuesta": "was",
+    "aceptadas": [
+      "were"
+    ],
+    "explicacion": "I wish + past = deseo sobre el presente. Ej.: I wish I was on holiday right now.",
+    "confianza": "alta"
+  },
+  {
+    "id": 200,
+    "unidad": 10,
+    "unidad_nombre": "Pronombres, so/such y I wish",
+    "tema": "I wish / If only",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "I wish I ___ to the teacher last year.",
+    "opciones": [
+      "had listened",
+      "would listen",
+      "listened"
+    ],
+    "correcta": 0,
+    "respuesta": "had listened",
+    "aceptadas": [],
+    "explicacion": "I wish + past perfect = lamento del pasado. Ej.: I wish I had listened to the teacher last year.",
+    "confianza": "alta"
+  },
+  {
+    "id": 201,
+    "unidad": 10,
+    "unidad_nombre": "Pronombres, so/such y I wish",
+    "tema": "I wish / If only",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "My sister takes my clothes. I wish she ___ do it.",
+    "opciones": [
+      "wouldn't",
+      "doesn't",
+      "won't"
+    ],
+    "correcta": 0,
+    "respuesta": "wouldn't",
+    "aceptadas": [],
+    "explicacion": "I wish + would/wouldn't = criticar lo que otro hace. Ej.: I wish you would arrive on time.",
+    "confianza": "alta"
+  },
+  {
+    "id": 202,
+    "unidad": 10,
+    "unidad_nombre": "Pronombres, so/such y I wish",
+    "tema": "I wish / If only",
+    "prioridad": "tomada",
+    "tipo": "opcion",
+    "pregunta": "If only I ___ a brother or sister.",
+    "opciones": [
+      "had",
+      "have",
+      "would have"
+    ],
+    "correcta": 0,
+    "respuesta": "had",
+    "aceptadas": [],
+    "explicacion": "If only + past = deseo sobre el presente (como I wish). Ej.: If only I had a brother or sister.",
+    "confianza": "alta"
+  },
+  {
+    "id": 203,
+    "unidad": 10,
+    "unidad_nombre": "Pronombres, so/such y I wish",
+    "tema": "I wish / If only",
+    "prioridad": "tomada",
+    "tipo": "completar",
+    "pregunta": "It's a pity I don't have more free time. → I wish I ___ more free time.",
+    "opciones": [
+      "have",
+      "would have",
+      "had"
+    ],
+    "correcta": 2,
+    "respuesta": "had",
+    "aceptadas": [],
+    "explicacion": "Deseo sobre el presente → wish + past simple. Ej.: I wish I had a car.",
+    "confianza": "alta"
+  },
+  {
+    "id": 204,
+    "unidad": 10,
+    "unidad_nombre": "Pronombres, so/such y I wish",
+    "tema": "I wish / If only",
+    "prioridad": "tomada",
+    "tipo": "completar",
+    "pregunta": "I wish I ___ (can) speak French.",
+    "opciones": [
+      "would can",
+      "could",
+      "can"
+    ],
+    "correcta": 1,
+    "respuesta": "could",
+    "aceptadas": [],
+    "explicacion": "can en pasado → could. Ej.: I wish I could drive.",
+    "confianza": "alta"
+  },
+  {
+    "id": 205,
+    "unidad": 10,
+    "unidad_nombre": "Pronombres, so/such y I wish",
+    "tema": "I wish / If only",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. It's a pity I didn't tell her the truth. (WISH) → I ___",
+    "opciones": [
+      "wish I had told her the truth",
+      "wish I told her the truth",
+      "wish I would tell her the truth"
+    ],
+    "correcta": 0,
+    "respuesta": "wish I had told her the truth",
+    "aceptadas": [
+      "wish I'd told her the truth"
+    ],
+    "explicacion": "Lamento del pasado → wish + past perfect. Ej.: If only I hadn't told her my secret.",
+    "confianza": "alta"
+  },
+  {
+    "id": 206,
+    "unidad": 10,
+    "unidad_nombre": "Pronombres, so/such y I wish",
+    "tema": "I wish / If only",
+    "prioridad": "tomada",
+    "tipo": "error",
+    "pregunta": "Encontrá y corregí el error. Escribí la oración correcta: I wish I have a car.",
+    "opciones": [
+      "I wish I having a car.",
+      "I wish I will have a car.",
+      "I wish I had a car."
+    ],
+    "correcta": 2,
+    "respuesta": "I wish I had a car.",
+    "aceptadas": [],
+    "explicacion": "Deseo sobre el presente → wish + past simple, nunca presente.",
+    "confianza": "alta"
+  }
+]

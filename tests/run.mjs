@@ -35,15 +35,21 @@ const V1 = {
   const page = await newPage(`try{ if(!sessionStorage.getItem('seeded')){ localStorage.setItem('contaRunner.v1', ${JSON.stringify(JSON.stringify(V1))}); sessionStorage.setItem('seeded','1'); } }catch(e){}`);
   await page.goto(APP);
   await page.waitForTimeout(1200);
-  const d = await page.evaluate(() => window.__store.data);
-  ok(d.v === 2, 'migración: los datos pasan a la versión 2');
+  const all = await page.evaluate(() => window.__store.data);
+  const d = all.subjects.conta;
+  ok(all.v === 3, 'migración: los datos pasan a la versión 3');
   ok(d.runner.bestHits === 14 && d.runner.bestStreak === 9, `migración: récord de aciertos ${d.runner.bestHits} (14) y mejor racha ${d.runner.bestStreak} (9)`);
   ok(d.runner.legacyBest === 2350, 'migración: el récord viejo de puntos (2350) se conserva');
   ok(d.totalGames === 4 && d.history.length === 4 && d.history[1].h === 14, 'migración: historial de 4 partidas intacto');
   ok(d.q[12] && d.q[12].w === 2 && d.q[40].r === 2, 'migración: estadísticas por pregunta intactas');
   ok(d.runner.byMode.tomadas && d.runner.byMode.tomadas.hits === 7, 'migración: récord por modo (tomadas = 7)');
   const saved = await page.evaluate(() => JSON.parse(localStorage.getItem('contaRunner.v1')));
-  ok(saved.v === 2 && saved.history.length === 4, 'migración: queda guardado en el formato nuevo, sin borrar nada');
+  ok(saved.v === 3 && saved.subjects.conta.history.length === 4, 'migración: queda guardado en el formato nuevo, sin borrar nada');
+  const bk = await page.evaluate(() => JSON.parse(localStorage.getItem('contaRunner.backup') || 'null'));
+  ok(bk && bk.v === 1 && bk.history.length === 4, 'migración: queda una copia de respaldo de los datos viejos');
+  ok(all.subjects.ingles.totalGames === 0 && !Object.keys(all.subjects.ingles.q).length, 'migración: Inglés arranca vacío');
+  await page.screenshot({ path: out('00-materias') });
+  await page.click('[data-subj="conta"]');
   const home = await page.textContent('#homeRunnerStat');
   ok(home.includes('14') && home.includes('9'), `inicio muestra los récords migrados: "${home}"`);
   await page.screenshot({ path: out('01-inicio-migrado') });
@@ -59,6 +65,7 @@ const V1 = {
 const page = await newPage();
 await page.goto(APP);
 await page.waitForTimeout(1200);
+await page.click('[data-subj="conta"]');
 await page.screenshot({ path: out('03-inicio') });
 
 // tiempo de lectura según el largo
@@ -129,7 +136,7 @@ await page.waitForTimeout(200);
 await page.click('#btnQuit');
 await page.waitForTimeout(500);
 await page.screenshot({ path: out('08-runner-fin') });
-const rec = await page.evaluate(() => window.__store.data.runner);
+const rec = await page.evaluate(() => window.__store.data.subjects.conta.runner);
 ok(rec.bestHits >= 1, `récord de aciertos guardado: ${rec.bestHits}`);
 
 // =====================================================================
@@ -337,10 +344,10 @@ await page.waitForTimeout(200);
 await page.screenshot({ path: out('23-ruleta-dominio') });
 
 // persistencia tras recargar
-const before = await page.evaluate(() => JSON.stringify(window.__store.data.pg.cats));
+const before = await page.evaluate(() => JSON.stringify(window.__store.data.subjects.conta.pg.cats));
 await page.reload();
 await page.waitForTimeout(1000);
-const after = await page.evaluate(() => JSON.stringify(window.__store.data.pg.cats));
+const after = await page.evaluate(() => JSON.stringify(window.__store.data.subjects.conta.pg.cats));
 ok(before === after && after.length > 5, 'el progreso del Preguntados queda guardado al recargar');
 
 ok(errors.length === 0, 'sin errores en la consola' + (errors.length ? ': ' + errors.slice(0, 3).join(' / ') : ''));

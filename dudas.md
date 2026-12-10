@@ -46,3 +46,18 @@ El resumen v6 suma 24 preguntas que dictó la profe ("Las primeras 12" y "Otras 
 ## 4. Fuera de Contabilidad
 
 La pregunta 5 de teoría de los modelos (PBI, inflación, factores de la producción) es del texto de Economía. El resumen v6 dice que no entra, así que no la agregué.
+
+## 5. Inglés (10/12/2026)
+
+1. **Archivos que no estaban en la carpeta**: `preguntas_ingles.json` no estaba como archivo; lo copié tal cual del texto de tu mensaje (206 preguntas). Tampoco encontré las dudas de Inglés que mencionabas.
+2. **Paraphrasing**: la categoría "Rewrite" ahora se llama **Paraphrasing** y tiene las 17 preguntas `transformar`. No inventé ejercicios nuevos. Si el examen tiene otro formato de paraphrasing, mandame ejemplos.
+3. **Respuestas escritas que van a dar error aunque son buen inglés**, porque esa variante no está en `aceptadas` (pediste que solo valgan las listadas). Confirmá si las agrego:
+   - 37: `did not` (está `didn't`)
+   - 74: `I'll` (está `I will`)
+   - 79: `she'll` / `she'll have` (está `she will have`)
+   - 98, 184, 206: `I'd` (está `I had`)
+   - 143: `are not` (está `aren't`)
+   - 176: `cannot` (está `can't`)
+4. **Puntos**: además de la puntuación del final, tampoco se exige el punto entre dos oraciones ("She can't be at home I saw her at the gym" vale).
+5. **Service worker**: las preguntas de Inglés van adentro de `index.html`, igual que las de Contabilidad, así que quedan en caché con la app. No hay un `.json` aparte que sumar a la lista.
+6. **Contabilidad**: la fecha 9/12 ya pasó y muestra "¡Examen rendido!". Si tenés recuperatorio, cambiala en Ajustes.

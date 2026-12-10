@@ -61,5 +61,27 @@ const fmt = new Intl.NumberFormat('es-AR', { maximumFractionDigits: 2 });
 ok(fmt.format(Math.round(1760 * 26 / 60 * 100) / 100) === '762,67' && fmt.format(1234.56) === '1.234,56' && fmt.format(200000) === '200.000', 'formato argentino: 762,67 · 1.234,56 · 200.000');
 for (const [s, v] of [['1.848', 1848], ['762,67', 762.67], ['$ 5.040', 5040], ['80000', 80000], ['3306.67', 3306.67]]) ok(parseAmount(s) === v, `respuesta "${s}" = ${v}`);
 
+// ---------- Inglés: corrección de lo escrito ----------
+const { checkWritten } = await import('../src/pg/texto.js');
+const EN = JSON.parse(fs.readFileSync(new URL('../src/data/preguntas_ingles.json', import.meta.url)));
+let n = 0, badEn = [];
+for (const q of EN) for (const a of [q.respuesta, ...q.aceptadas]) { n++; if (!checkWritten(a, q.respuesta, q.aceptadas)) badEn.push(q.id); }
+ok(!badEn.length, `inglés: las ${n} respuestas y variantes del archivo se aceptan`);
+// ninguna opción incorrecta pasa como escrita
+const colada = [];
+for (const q of EN) q.opciones.forEach((o, i) => { if (i !== q.correcta && checkWritten(o, q.respuesta, q.aceptadas)) colada.push(`${q.id}:${o}`); });
+ok(!colada.length, 'inglés: ninguna opción incorrecta se acepta ' + colada.join(' '));
+const w = (id, txt) => { const q = EN.find((x) => x.id === id); return checkWritten(txt, q.respuesta, q.aceptadas); };
+ok(w(16, '  i WANT a   new phone  '), 'mayúsculas y espacios de más');
+ok(w(16, 'I want a new phone!'), 'puntuación final distinta');
+ok(w(10, 'doesn’t work') && w(10, 'does not work'), 'apóstrofe tipográfico y variante aceptada');
+ok(w(70, "When I get home I'll call you"), 'sin la coma');
+ok(w(176, "She can't be at home I saw her at the gym"), 'sin los puntos');
+ok(!w(30, 'leaved'), '"leaved" es error');
+ok(!w(12, 'geting'), 'error de ortografía gramatical es error');
+ok(!w(14, 'do not like') && !w(37, 'I did not use to like vegetables'), 'contracción no listada no vale');
+ok(!w(30, 'had left') && !w(110, 'built in 1990'), 'ni una palabra de más ni de menos');
+ok(!w(30, ''), 'vacío es error');
+
 console.log(fails ? `\n${fails} FALLAS` : '\nTODO OK');
 process.exitCode = fails ? 1 : 0;
