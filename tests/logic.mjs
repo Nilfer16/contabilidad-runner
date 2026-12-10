@@ -82,6 +82,9 @@ ok(!w(12, 'geting'), 'error de ortografía gramatical es error');
 ok(!w(14, 'do not like') && !w(37, 'I did not use to like vegetables'), 'contracción no listada no vale');
 ok(!w(30, 'had left') && !w(110, 'built in 1990'), 'ni una palabra de más ni de menos');
 ok(!w(30, ''), 'vacío es error');
+ok(w(60, 'time I have seen the sea\u200B') && w(60, '\u200Etime I have seen the sea\uFFFC'), 'caracteres invisibles no cuentan');
+ok(w(60, 'time l have seen the sea') && w(60, "time l've seen the sea"), 'una "l" suelta vale como "I"');
+ok(!w(60, 'time I have seen the seal'), 'una letra de más sigue siendo error');
 
 console.log(fails ? `\n${fails} FALLAS` : '\nTODO OK');
 process.exitCode = fails ? 1 : 0;

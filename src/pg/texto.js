@@ -4,12 +4,15 @@
 
 export function normalizeEn(s) {
   return String(s || '')
+    .normalize('NFKC')
+    .replace(/[\p{Cf}\uFFFC]/gu, '')    // caracteres invisibles que meten algunos teclados o al pegar
     .replace(/[\u2018\u2019\u02BC\u00B4`\u2032]/g, "'")
     .toLowerCase()
     .replace(/,/g, ' ')
     .replace(/[.!?]+(?=\s|$)/g, ' ')   // punto, ! o ? al final de la respuesta o de una oración
     .replace(/\s+/g, ' ')
-    .trim();
+    .trim()
+    .replace(/(^| )l(?= |'|$)/g, '$1i');   // una "l" suelta es una "I": se ven iguales en pantalla
 }
 
 export function checkWritten(user, respuesta, aceptadas = []) {
