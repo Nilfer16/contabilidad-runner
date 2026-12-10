@@ -29,6 +29,8 @@ export function blankSubject() {
       answered: 0,
     },
     streak: { count: 0, lastDay: '' },
+    decks: {},              // mazos sin repetición: { nombre: { seen: [ids], last } }
+    tests: { name: '', history: [], drafts: {} },   // exámenes modelo
   };
 }
 
@@ -57,6 +59,12 @@ function fixSubject(p) {
     streak: { ...b.streak, ...obj(x.streak) },
     history: Array.isArray(x.history) ? x.history.slice(-20) : [],
     q: { ...obj(x.q) },
+    decks: { ...obj(x.decks) },
+    tests: {
+      name: String(obj(x.tests).name || ''),
+      history: Array.isArray(obj(x.tests).history) ? obj(x.tests).history.slice(-60) : [],
+      drafts: { ...obj(obj(x.tests).drafts) },
+    },
   };
 }
 
@@ -227,6 +235,15 @@ function bump(map, id, ok) {
   e.s++;
   if (ok) { e.r++; e.k++; } else { e.w++; e.k = 0; }
   return e;
+}
+
+export function deckOf(name, subject) {
+  const d = sub(subject).decks;
+  return d[name] || (d[name] = { seen: [], last: null });
+}
+export function resetDecks(subject) {
+  sub(subject).decks = {};
+  store.save({ flush: true });
 }
 
 // Preguntas (ids numéricos del archivo de preguntas): compartidas por los dos juegos.

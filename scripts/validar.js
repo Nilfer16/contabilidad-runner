@@ -22,7 +22,9 @@ export function validarAsientos(data) {
 
 export function validarIngles(data) {
   const errores = [];
-  if (data.length !== 206) errores.push(`inglés: se esperaban 206 preguntas y hay ${data.length}`);
+  if (data.length !== 315) errores.push(`inglés: se esperaban 315 preguntas y hay ${data.length}`);
+  const par = data.filter((q) => q.tipo === 'transformar').length;
+  if (par !== 126) errores.push(`inglés: se esperaban 126 de paraphrasing y hay ${par}`);
   if (new Set(data.map((q) => q.id)).size !== data.length) errores.push('inglés: hay ids repetidos');
   for (const q of data) {
     if (!Array.isArray(q.opciones) || q.opciones.length !== 3) errores.push(`inglés ${q.id}: no tiene 3 opciones`);
@@ -35,7 +37,7 @@ const leer = (nombre) => JSON.parse(readFileSync(new URL('../src/data/' + nombre
 
 export function validarDatos() {
   const data = leer('asientos_contabilidad.json');
-  const en = leer('preguntas_ingles.json');
+  const en = [...leer('preguntas_ingles.json'), ...leer('preguntas_ingles_extra.json')];
   return { total: data.asientos.length, ingles: en.length, errores: [...validarAsientos(data), ...validarIngles(en)] };
 }
 

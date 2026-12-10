@@ -1,0 +1,2177 @@
+[
+  {
+    "id": 1001,
+    "unidad": 1,
+    "unidad_nombre": "Present simple y continuous",
+    "tema": "Adverbios de frecuencia",
+    "prioridad": "clase",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. It isn't usual for them to eat out. (RARELY) → They ___",
+    "opciones": [
+      "are rarely eating out",
+      "rarely eat out",
+      "eat rarely out"
+    ],
+    "correcta": 1,
+    "respuesta": "rarely eat out",
+    "aceptadas": [],
+    "explicacion": "Adverbio de frecuencia antes del verbo principal. Ej.: They rarely eat out.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1002,
+    "unidad": 1,
+    "unidad_nombre": "Present simple y continuous",
+    "tema": "Adverbios de frecuencia",
+    "prioridad": "clase",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. Every year I visit my grandparents one time. (ONCE) → I visit my grandparents ___",
+    "opciones": [
+      "once in year",
+      "once a year",
+      "one time year"
+    ],
+    "correcta": 1,
+    "respuesta": "once a year",
+    "aceptadas": [],
+    "explicacion": "Expresiones de frecuencia al final: once / twice / three times a day, week, year.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1003,
+    "unidad": 1,
+    "unidad_nombre": "Present simple y continuous",
+    "tema": "Present simple vs continuous",
+    "prioridad": "clase",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. At the moment, Ana lives with her aunt, but it's temporary. (STAYING) → Ana ___ with her aunt at the moment.",
+    "opciones": [
+      "stays",
+      "staying",
+      "is staying"
+    ],
+    "correcta": 2,
+    "respuesta": "is staying",
+    "aceptadas": [
+      "'s staying"
+    ],
+    "explicacion": "Situación temporal → present continuous. Ej.: I'm staying with my uncle this week.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1004,
+    "unidad": 1,
+    "unidad_nombre": "Present simple y continuous",
+    "tema": "State verbs",
+    "prioridad": "clase",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. In my opinion, you're right. (THINK) → I ___",
+    "opciones": [
+      "thinking you're right",
+      "think you're right",
+      "am thinking you're right"
+    ],
+    "correcta": 1,
+    "respuesta": "think you're right",
+    "aceptadas": [
+      "think you are right",
+      "think that you're right",
+      "think that you are right"
+    ],
+    "explicacion": "think = opinión es state verb → present simple. Ej.: I think you're right.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1005,
+    "unidad": 2,
+    "unidad_nombre": "Past simple, continuous, perfect y used to",
+    "tema": "used to / would",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. I don't have long hair now, but I did when I was a child. (USED) → I ___ long hair when I was a child.",
+    "opciones": [
+      "would have",
+      "used to have",
+      "was used to having"
+    ],
+    "correcta": 1,
+    "respuesta": "used to have",
+    "aceptadas": [],
+    "explicacion": "Estado del pasado → used to (would no sirve con estados como have).",
+    "confianza": "alta"
+  },
+  {
+    "id": 1006,
+    "unidad": 2,
+    "unidad_nombre": "Past simple, continuous, perfect y used to",
+    "tema": "used to / would",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. Every Sunday, my dad cooked pasta for us. (WOULD) → Every Sunday, my dad ___ pasta for us.",
+    "opciones": [
+      "would cooked",
+      "used cook",
+      "would cook"
+    ],
+    "correcta": 2,
+    "respuesta": "would cook",
+    "aceptadas": [],
+    "explicacion": "Acción repetida del pasado → would + verbo base.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1007,
+    "unidad": 2,
+    "unidad_nombre": "Past simple, continuous, perfect y used to",
+    "tema": "be used to",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. Working at night is normal for her now. (USED) → She ___ at night.",
+    "opciones": [
+      "is used to working",
+      "is used to work",
+      "used to work"
+    ],
+    "correcta": 0,
+    "respuesta": "is used to working",
+    "aceptadas": [
+      "'s used to working"
+    ],
+    "explicacion": "be used to + -ing = estar acostumbrado. Ej.: I'm used to walking to school.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1008,
+    "unidad": 2,
+    "unidad_nombre": "Past simple, continuous, perfect y used to",
+    "tema": "be used to",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. Driving on the left was strange for me at first. (WASN'T) → I ___ on the left at first.",
+    "opciones": [
+      "wasn't used to drive",
+      "didn't use to drive",
+      "wasn't used to driving"
+    ],
+    "correcta": 2,
+    "respuesta": "wasn't used to driving",
+    "aceptadas": [
+      "was not used to driving"
+    ],
+    "explicacion": "be used to en pasado: wasn't used to + -ing. Ej.: I wasn't used to driving my car.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1009,
+    "unidad": 2,
+    "unidad_nombre": "Past simple, continuous, perfect y used to",
+    "tema": "Past perfect",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. The film started, and then we arrived. (ALREADY) → When we arrived, the film ___",
+    "opciones": [
+      "already started",
+      "has already started",
+      "had already started"
+    ],
+    "correcta": 2,
+    "respuesta": "had already started",
+    "aceptadas": [],
+    "explicacion": "Pasó antes de otra acción pasada → past perfect: had + participio.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1010,
+    "unidad": 2,
+    "unidad_nombre": "Past simple, continuous, perfect y used to",
+    "tema": "Past perfect",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. First she finished her homework, and then she went out. (AFTER) → She went out ___",
+    "opciones": [
+      "after she has finished her homework",
+      "after she finishes her homework",
+      "after she had finished her homework"
+    ],
+    "correcta": 2,
+    "respuesta": "after she had finished her homework",
+    "aceptadas": [
+      "after she'd finished her homework"
+    ],
+    "explicacion": "after + past perfect para lo que pasó primero. Ej.: When I had done my homework, I watched TV.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1011,
+    "unidad": 2,
+    "unidad_nombre": "Past simple, continuous, perfect y used to",
+    "tema": "Past simple vs continuous",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. The phone rang in the middle of my shower. (HAVING) → I ___ a shower when the phone rang.",
+    "opciones": [
+      "had",
+      "have been having",
+      "was having"
+    ],
+    "correcta": 2,
+    "respuesta": "was having",
+    "aceptadas": [],
+    "explicacion": "Acción larga interrumpida por otra corta → past continuous.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1012,
+    "unidad": 2,
+    "unidad_nombre": "Past simple, continuous, perfect y used to",
+    "tema": "used to / would",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. Did you have a dog when you were little? (USE) → Did you ___ a dog when you were little?",
+    "opciones": [
+      "use to have",
+      "used to have",
+      "use to having"
+    ],
+    "correcta": 0,
+    "respuesta": "use to have",
+    "aceptadas": [],
+    "explicacion": "Pregunta con used to: Did + use to (sin d) + verbo base.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1013,
+    "unidad": 3,
+    "unidad_nombre": "Present perfect simple y continuous",
+    "tema": "Present perfect",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. Leo and I became friends in 2015. (KNOWN) → I ___ Leo since 2015.",
+    "opciones": [
+      "know",
+      "have been knowing",
+      "have known"
+    ],
+    "correcta": 2,
+    "respuesta": "have known",
+    "aceptadas": [
+      "'ve known"
+    ],
+    "explicacion": "Empezó en el pasado y sigue → present perfect. know es state verb: nunca continuous.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1014,
+    "unidad": 3,
+    "unidad_nombre": "Present perfect simple y continuous",
+    "tema": "Present perfect",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. We moved to this house three years ago. (FOR) → We ___ in this house for three years.",
+    "opciones": [
+      "lived",
+      "live",
+      "have lived"
+    ],
+    "correcta": 2,
+    "respuesta": "have lived",
+    "aceptadas": [
+      "'ve lived",
+      "have been living",
+      "'ve been living"
+    ],
+    "explicacion": "ago → present perfect con for + período.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1015,
+    "unidad": 3,
+    "unidad_nombre": "Present perfect simple y continuous",
+    "tema": "Present perfect continuous",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. It started raining two hours ago and it's still raining. (BEEN) → It ___ for two hours.",
+    "opciones": [
+      "has been raining",
+      "has rained",
+      "is raining"
+    ],
+    "correcta": 0,
+    "respuesta": "has been raining",
+    "aceptadas": [
+      "'s been raining"
+    ],
+    "explicacion": "Duración de algo que sigue → have/has been + -ing.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1016,
+    "unidad": 3,
+    "unidad_nombre": "Present perfect simple y continuous",
+    "tema": "Present perfect",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. This is my first time on a plane. (NEVER) → I ___ on a plane before.",
+    "opciones": [
+      "never was",
+      "have ever been",
+      "have never been"
+    ],
+    "correcta": 2,
+    "respuesta": "have never been",
+    "aceptadas": [
+      "'ve never been",
+      "have never flown",
+      "'ve never flown"
+    ],
+    "explicacion": "Experiencia que nunca tuviste → have never + participio.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1017,
+    "unidad": 3,
+    "unidad_nombre": "Present perfect simple y continuous",
+    "tema": "Present perfect",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. The last time I saw Juan was in March. (SINCE) → I ___ Juan since March.",
+    "opciones": [
+      "haven't seen",
+      "didn't see",
+      "haven't saw"
+    ],
+    "correcta": 0,
+    "respuesta": "haven't seen",
+    "aceptadas": [
+      "have not seen"
+    ],
+    "explicacion": "since + punto de inicio → present perfect. see-saw-seen.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1018,
+    "unidad": 3,
+    "unidad_nombre": "Present perfect simple y continuous",
+    "tema": "Present perfect continuous",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. When did you start studying English? (HOW LONG) → How long ___ English?",
+    "opciones": [
+      "are you studying",
+      "have you been studying",
+      "did you study"
+    ],
+    "correcta": 1,
+    "respuesta": "have you been studying",
+    "aceptadas": [
+      "have you studied"
+    ],
+    "explicacion": "How long + present perfect continuous para la duración hasta hoy.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1019,
+    "unidad": 3,
+    "unidad_nombre": "Present perfect simple y continuous",
+    "tema": "Present perfect",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. The match finished a minute ago. (JUST) → The match ___",
+    "opciones": [
+      "has finished just",
+      "is just finished",
+      "has just finished"
+    ],
+    "correcta": 2,
+    "respuesta": "has just finished",
+    "aceptadas": [
+      "'s just finished"
+    ],
+    "explicacion": "just = hace un ratito, entre have/has y el participio.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1020,
+    "unidad": 3,
+    "unidad_nombre": "Present perfect simple y continuous",
+    "tema": "Present perfect",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. I thought the bus would come later, but it's here now. (ALREADY) → The bus ___",
+    "opciones": [
+      "has arrived yet",
+      "has already arrived",
+      "already has arrive"
+    ],
+    "correcta": 1,
+    "respuesta": "has already arrived",
+    "aceptadas": [
+      "'s already arrived",
+      "has already come",
+      "'s already come"
+    ],
+    "explicacion": "already = antes de lo esperado, con present perfect.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1021,
+    "unidad": 3,
+    "unidad_nombre": "Present perfect simple y continuous",
+    "tema": "Present perfect",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. Have you finished the report? I'm waiting for it. (YET) → Have you ___",
+    "opciones": [
+      "finished yet the report",
+      "finished the report yet",
+      "finish the report yet"
+    ],
+    "correcta": 1,
+    "respuesta": "finished the report yet",
+    "aceptadas": [],
+    "explicacion": "yet va al final de la pregunta.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1022,
+    "unidad": 3,
+    "unidad_nombre": "Present perfect simple y continuous",
+    "tema": "Present perfect",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. I've never eaten Indian food before. (FIRST) → It's the first time ___ Indian food.",
+    "opciones": [
+      "I eat",
+      "I have eaten",
+      "I ate"
+    ],
+    "correcta": 1,
+    "respuesta": "I have eaten",
+    "aceptadas": [
+      "I've eaten",
+      "I've ever eaten",
+      "I have ever eaten"
+    ],
+    "explicacion": "It's the first time + present perfect.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1023,
+    "unidad": 4,
+    "unidad_nombre": "Futuros",
+    "tema": "will / going to",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. My plan is to study medicine next year. (GOING) → I ___ medicine next year.",
+    "opciones": [
+      "will studying",
+      "am going to study",
+      "going to study"
+    ],
+    "correcta": 1,
+    "respuesta": "am going to study",
+    "aceptadas": [
+      "'m going to study"
+    ],
+    "explicacion": "Plan decidido → be going to + verbo.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1024,
+    "unidad": 4,
+    "unidad_nombre": "Futuros",
+    "tema": "Presente con valor de futuro",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. According to the timetable, my flight is at 6:00 tomorrow. (LEAVES) → My flight ___ at 6:00 tomorrow.",
+    "opciones": [
+      "leaves",
+      "is leave",
+      "will leaving"
+    ],
+    "correcta": 0,
+    "respuesta": "leaves",
+    "aceptadas": [],
+    "explicacion": "Horarios → present simple.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1025,
+    "unidad": 4,
+    "unidad_nombre": "Futuros",
+    "tema": "Presente con valor de futuro",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. I've arranged to meet Sofía at the café on Friday. (MEETING) → I ___ Sofía at the café on Friday.",
+    "opciones": [
+      "am meeting",
+      "will meeting",
+      "meet"
+    ],
+    "correcta": 0,
+    "respuesta": "am meeting",
+    "aceptadas": [
+      "'m meeting"
+    ],
+    "explicacion": "Plan confirmado → present continuous.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1026,
+    "unidad": 4,
+    "unidad_nombre": "Futuros",
+    "tema": "Future continuous",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. At 9 pm tomorrow, I'll be in the middle of my exam. (DOING) → At 9 pm tomorrow, I ___ my exam.",
+    "opciones": [
+      "will be doing",
+      "will do",
+      "am doing"
+    ],
+    "correcta": 0,
+    "respuesta": "will be doing",
+    "aceptadas": [
+      "'ll be doing"
+    ],
+    "explicacion": "En progreso en un momento futuro → will be + -ing.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1027,
+    "unidad": 4,
+    "unidad_nombre": "Futuros",
+    "tema": "Future perfect",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. I'll finish the project before Friday. (HAVE) → By Friday, I ___ the project.",
+    "opciones": [
+      "will have finished",
+      "will finish",
+      "will have finish"
+    ],
+    "correcta": 0,
+    "respuesta": "will have finished",
+    "aceptadas": [
+      "'ll have finished"
+    ],
+    "explicacion": "by + futuro → will have + participio.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1028,
+    "unidad": 4,
+    "unidad_nombre": "Futuros",
+    "tema": "Future perfect",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. The builders will complete the stadium before 2030. (BUILT) → By 2030, the builders ___ the stadium.",
+    "opciones": [
+      "will built",
+      "will be building",
+      "will have built"
+    ],
+    "correcta": 2,
+    "respuesta": "will have built",
+    "aceptadas": [
+      "'ll have built"
+    ],
+    "explicacion": "Terminado antes de 2030 → future perfect.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1029,
+    "unidad": 4,
+    "unidad_nombre": "Futuros",
+    "tema": "Presente con valor de futuro",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. Call me after you arrive. (WHEN) → Call me ___",
+    "opciones": [
+      "when you will arrive",
+      "when you arrive",
+      "when you arrived"
+    ],
+    "correcta": 1,
+    "respuesta": "when you arrive",
+    "aceptadas": [],
+    "explicacion": "Después de when va presente, nunca will.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1030,
+    "unidad": 4,
+    "unidad_nombre": "Futuros",
+    "tema": "will / going to",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. Look at that man! He's about to fall! (GOING) → Look! That man ___",
+    "opciones": [
+      "falls",
+      "will fall",
+      "is going to fall"
+    ],
+    "correcta": 2,
+    "respuesta": "is going to fall",
+    "aceptadas": [
+      "'s going to fall"
+    ],
+    "explicacion": "Predicción con evidencia → be going to.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1031,
+    "unidad": 5,
+    "unidad_nombre": "Modales y condicionales 0-1-2",
+    "tema": "Modales de obligación",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. Wearing a tie is optional in this office. (HAVE) → You ___ a tie in this office.",
+    "opciones": [
+      "don't have to wear",
+      "mustn't wear",
+      "haven't to wear"
+    ],
+    "correcta": 0,
+    "respuesta": "don't have to wear",
+    "aceptadas": [
+      "do not have to wear"
+    ],
+    "explicacion": "No es necesario → don't have to.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1032,
+    "unidad": 5,
+    "unidad_nombre": "Modales y condicionales 0-1-2",
+    "tema": "Modales de obligación",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. Smoking is not allowed in this building. (MUSTN'T) → You ___ in this building.",
+    "opciones": [
+      "mustn't smoke",
+      "mustn't to smoke",
+      "don't have to smoke"
+    ],
+    "correcta": 0,
+    "respuesta": "mustn't smoke",
+    "aceptadas": [
+      "must not smoke"
+    ],
+    "explicacion": "Prohibido → mustn't + verbo sin to.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1033,
+    "unidad": 5,
+    "unidad_nombre": "Modales y condicionales 0-1-2",
+    "tema": "Modales de obligación",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. It's compulsory to show your passport at the border. (HAVE) → You ___ your passport at the border.",
+    "opciones": [
+      "must to show",
+      "have to show",
+      "has to show"
+    ],
+    "correcta": 1,
+    "respuesta": "have to show",
+    "aceptadas": [
+      "must show"
+    ],
+    "explicacion": "Obligación de afuera → have to.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1034,
+    "unidad": 5,
+    "unidad_nombre": "Modales y condicionales 0-1-2",
+    "tema": "Consejo",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. My advice is to see a doctor. (SHOULD) → You ___ a doctor.",
+    "opciones": [
+      "must seeing",
+      "should to see",
+      "should see"
+    ],
+    "correcta": 2,
+    "respuesta": "should see",
+    "aceptadas": [
+      "ought to see"
+    ],
+    "explicacion": "Consejo → should + verbo sin to.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1035,
+    "unidad": 5,
+    "unidad_nombre": "Modales y condicionales 0-1-2",
+    "tema": "Consejo",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. It would be a good idea to take a coat. (BETTER) → You ___ a coat.",
+    "opciones": [
+      "better took",
+      "had better to take",
+      "had better take"
+    ],
+    "correcta": 2,
+    "respuesta": "had better take",
+    "aceptadas": [
+      "'d better take"
+    ],
+    "explicacion": "had better + verbo base.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1036,
+    "unidad": 5,
+    "unidad_nombre": "Modales y condicionales 0-1-2",
+    "tema": "Condicionales 0-1-2",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. I advise you to apologise to her. (WERE) → If I ___ to her.",
+    "opciones": [
+      "were you, I apologise",
+      "am you, I will apologise",
+      "were you, I would apologise"
+    ],
+    "correcta": 2,
+    "respuesta": "were you, I would apologise",
+    "aceptadas": [
+      "were you, I'd apologise",
+      "was you, I would apologise",
+      "was you, I'd apologise"
+    ],
+    "explicacion": "Consejo: If I were you, I'd + verbo.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1037,
+    "unidad": 5,
+    "unidad_nombre": "Modales y condicionales 0-1-2",
+    "tema": "Condicionales 0-1-2",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. I don't speak French, so I can't understand the song. (SPOKE) → If I ___, I could understand the song.",
+    "opciones": [
+      "would speak French",
+      "spoke French",
+      "speak French"
+    ],
+    "correcta": 1,
+    "respuesta": "spoke French",
+    "aceptadas": [],
+    "explicacion": "Second conditional: If + past, could/would + verbo.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1038,
+    "unidad": 5,
+    "unidad_nombre": "Modales y condicionales 0-1-2",
+    "tema": "Condicionales 0-1-2",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. We don't live near the beach, so we don't go swimming. (LIVED) → If we ___ near the beach, we would go swimming.",
+    "opciones": [
+      "live",
+      "lived",
+      "would live"
+    ],
+    "correcta": 1,
+    "respuesta": "lived",
+    "aceptadas": [],
+    "explicacion": "Second conditional: If + past simple.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1039,
+    "unidad": 5,
+    "unidad_nombre": "Modales y condicionales 0-1-2",
+    "tema": "Condicionales 0-1-2",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. Study or you'll fail. (IF) → If you ___, you'll fail.",
+    "opciones": [
+      "don't study",
+      "won't study",
+      "didn't study"
+    ],
+    "correcta": 0,
+    "respuesta": "don't study",
+    "aceptadas": [
+      "do not study"
+    ],
+    "explicacion": "First conditional: If + present, will.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1040,
+    "unidad": 5,
+    "unidad_nombre": "Modales y condicionales 0-1-2",
+    "tema": "unless",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. If you don't call her, she'll be angry. (UNLESS) → She'll be angry ___",
+    "opciones": [
+      "unless you call her",
+      "if you call her",
+      "unless you don't call her"
+    ],
+    "correcta": 0,
+    "respuesta": "unless you call her",
+    "aceptadas": [],
+    "explicacion": "unless = if not: va con verbo afirmativo.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1041,
+    "unidad": 5,
+    "unidad_nombre": "Modales y condicionales 0-1-2",
+    "tema": "unless",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. If the shop isn't closed, I'll buy some bread. (UNLESS) → I'll buy some bread ___",
+    "opciones": [
+      "unless the shop is closed",
+      "unless the shop isn't closed",
+      "if the shop is closed"
+    ],
+    "correcta": 0,
+    "respuesta": "unless the shop is closed",
+    "aceptadas": [],
+    "explicacion": "unless ya es negativo.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1042,
+    "unidad": 5,
+    "unidad_nombre": "Modales y condicionales 0-1-2",
+    "tema": "Condicionales 0-1-2",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. Ice always melts when you heat it. (IF) → If you ___, it melts.",
+    "opciones": [
+      "heat ice",
+      "will heat ice",
+      "heated ice"
+    ],
+    "correcta": 0,
+    "respuesta": "heat ice",
+    "aceptadas": [],
+    "explicacion": "Zero conditional: If + present, present.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1043,
+    "unidad": 6,
+    "unidad_nombre": "Pasiva, have something done, gerundio e infinitivo",
+    "tema": "Voz pasiva",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. Thieves robbed the bank on Monday. (WAS) → The bank ___ on Monday.",
+    "opciones": [
+      "robbed",
+      "is robbed",
+      "was robbed"
+    ],
+    "correcta": 2,
+    "respuesta": "was robbed",
+    "aceptadas": [],
+    "explicacion": "Pasiva en pasado: was + participio.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1044,
+    "unidad": 6,
+    "unidad_nombre": "Pasiva, have something done, gerundio e infinitivo",
+    "tema": "Voz pasiva",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. They make these cars in Japan. (ARE) → These cars ___ in Japan.",
+    "opciones": [
+      "are made",
+      "are making",
+      "make"
+    ],
+    "correcta": 0,
+    "respuesta": "are made",
+    "aceptadas": [],
+    "explicacion": "Pasiva en presente: are + participio.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1045,
+    "unidad": 6,
+    "unidad_nombre": "Pasiva, have something done, gerundio e infinitivo",
+    "tema": "Voz pasiva",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. Someone is repairing the road. (BEING) → The road ___",
+    "opciones": [
+      "is repairing",
+      "is being repaired",
+      "is repaired"
+    ],
+    "correcta": 1,
+    "respuesta": "is being repaired",
+    "aceptadas": [],
+    "explicacion": "Pasiva en present continuous: is being + participio.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1046,
+    "unidad": 6,
+    "unidad_nombre": "Pasiva, have something done, gerundio e infinitivo",
+    "tema": "Voz pasiva",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. They have cancelled the concert. (BEEN) → The concert ___",
+    "opciones": [
+      "have been cancelled",
+      "has cancelled",
+      "has been cancelled"
+    ],
+    "correcta": 2,
+    "respuesta": "has been cancelled",
+    "aceptadas": [
+      "has been canceled"
+    ],
+    "explicacion": "Pasiva en present perfect: has been + participio.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1047,
+    "unidad": 6,
+    "unidad_nombre": "Pasiva, have something done, gerundio e infinitivo",
+    "tema": "Voz pasiva",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. They will announce the results tomorrow. (BE) → The results ___ tomorrow.",
+    "opciones": [
+      "will be announced",
+      "will announce",
+      "will be announce"
+    ],
+    "correcta": 0,
+    "respuesta": "will be announced",
+    "aceptadas": [],
+    "explicacion": "Pasiva con will: will be + participio.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1048,
+    "unidad": 6,
+    "unidad_nombre": "Pasiva, have something done, gerundio e infinitivo",
+    "tema": "Voz pasiva",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. Shakespeare wrote Romeo and Juliet. (BY) → Romeo and Juliet ___",
+    "opciones": [
+      "was written by Shakespeare",
+      "was wrote by Shakespeare",
+      "wrote by Shakespeare"
+    ],
+    "correcta": 0,
+    "respuesta": "was written by Shakespeare",
+    "aceptadas": [],
+    "explicacion": "Pasiva + by para quien hizo la acción. write-wrote-written.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1049,
+    "unidad": 6,
+    "unidad_nombre": "Pasiva, have something done, gerundio e infinitivo",
+    "tema": "Voz pasiva",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. Do they sell tickets online? (ARE) → ___ online?",
+    "opciones": [
+      "Are tickets sold",
+      "Are tickets sell",
+      "Do tickets sold"
+    ],
+    "correcta": 0,
+    "respuesta": "Are tickets sold",
+    "aceptadas": [],
+    "explicacion": "Pregunta en pasiva: el auxiliar be va primero.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1050,
+    "unidad": 6,
+    "unidad_nombre": "Pasiva, have something done, gerundio e infinitivo",
+    "tema": "Have something done",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. A mechanic is repairing my car this week. (HAVING) → I ___ this week.",
+    "opciones": [
+      "am repairing my car",
+      "am having repaired my car",
+      "am having my car repaired"
+    ],
+    "correcta": 2,
+    "respuesta": "am having my car repaired",
+    "aceptadas": [
+      "'m having my car repaired"
+    ],
+    "explicacion": "have + objeto + participio, en present continuous.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1051,
+    "unidad": 6,
+    "unidad_nombre": "Pasiva, have something done, gerundio e infinitivo",
+    "tema": "Have something done",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. A photographer took our wedding photos. (HAD) → We ___",
+    "opciones": [
+      "had our wedding photos took",
+      "had our wedding photos taken",
+      "had taken our wedding photos"
+    ],
+    "correcta": 1,
+    "respuesta": "had our wedding photos taken",
+    "aceptadas": [],
+    "explicacion": "had + objeto + participio (take-took-taken).",
+    "confianza": "alta"
+  },
+  {
+    "id": 1052,
+    "unidad": 6,
+    "unidad_nombre": "Pasiva, have something done, gerundio e infinitivo",
+    "tema": "Have something done",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. The optician tests my eyes every year. (GET) → I ___ every year.",
+    "opciones": [
+      "get tested my eyes",
+      "get my eyes tested",
+      "am getting my eyes test"
+    ],
+    "correcta": 1,
+    "respuesta": "get my eyes tested",
+    "aceptadas": [],
+    "explicacion": "get + objeto + participio (más informal que have).",
+    "confianza": "alta"
+  },
+  {
+    "id": 1053,
+    "unidad": 6,
+    "unidad_nombre": "Pasiva, have something done, gerundio e infinitivo",
+    "tema": "Have something done",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. Someone will deliver our new sofa tomorrow. (HAVE) → We ___ tomorrow.",
+    "opciones": [
+      "will deliver our new sofa",
+      "will have our new sofa delivered",
+      "will have delivered our new sofa"
+    ],
+    "correcta": 1,
+    "respuesta": "will have our new sofa delivered",
+    "aceptadas": [
+      "'ll have our new sofa delivered"
+    ],
+    "explicacion": "have something done con will: will have + objeto + participio.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1054,
+    "unidad": 6,
+    "unidad_nombre": "Pasiva, have something done, gerundio e infinitivo",
+    "tema": "Gerundio e infinitivo",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. I like swimming a lot. (ENJOY) → I really ___",
+    "opciones": [
+      "enjoy swim",
+      "enjoy to swim",
+      "enjoy swimming"
+    ],
+    "correcta": 2,
+    "respuesta": "enjoy swimming",
+    "aceptadas": [],
+    "explicacion": "Después de enjoy → -ing.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1055,
+    "unidad": 6,
+    "unidad_nombre": "Pasiva, have something done, gerundio e infinitivo",
+    "tema": "Gerundio e infinitivo",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. He is too young to drive. (ENOUGH) → He isn't ___",
+    "opciones": [
+      "enough old to drive",
+      "old enough for drive",
+      "old enough to drive"
+    ],
+    "correcta": 2,
+    "respuesta": "old enough to drive",
+    "aceptadas": [],
+    "explicacion": "adjetivo + enough + to + verbo.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1056,
+    "unidad": 6,
+    "unidad_nombre": "Pasiva, have something done, gerundio e infinitivo",
+    "tema": "Gerundio e infinitivo",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. She went to the library because she wanted to study. (TO) → She went to the library ___",
+    "opciones": [
+      "to study",
+      "for studying",
+      "for study"
+    ],
+    "correcta": 0,
+    "respuesta": "to study",
+    "aceptadas": [],
+    "explicacion": "Motivo → to + verbo.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1057,
+    "unidad": 6,
+    "unidad_nombre": "Pasiva, have something done, gerundio e infinitivo",
+    "tema": "Gerundio e infinitivo",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. It is difficult to understand this text. (UNDERSTANDING) → ___ this text is difficult.",
+    "opciones": [
+      "To understanding",
+      "Understanding",
+      "Understand"
+    ],
+    "correcta": 1,
+    "respuesta": "Understanding",
+    "aceptadas": [],
+    "explicacion": "Verbo como sujeto → -ing.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1058,
+    "unidad": 7,
+    "unidad_nombre": "Relative clauses y quantifiers",
+    "tema": "Relative clauses",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. I met a girl. Her mother is a famous singer. (WHOSE) → I met a girl ___",
+    "opciones": [
+      "whose her mother is a famous singer",
+      "who her mother is a famous singer",
+      "whose mother is a famous singer"
+    ],
+    "correcta": 2,
+    "respuesta": "whose mother is a famous singer",
+    "aceptadas": [],
+    "explicacion": "whose reemplaza al posesivo (her).",
+    "confianza": "alta"
+  },
+  {
+    "id": 1059,
+    "unidad": 7,
+    "unidad_nombre": "Relative clauses y quantifiers",
+    "tema": "Relative clauses",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. That's the café. We had our first date there. (WHERE) → That's the café ___",
+    "opciones": [
+      "where we had our first date",
+      "which we had our first date",
+      "where we had our first date there"
+    ],
+    "correcta": 0,
+    "respuesta": "where we had our first date",
+    "aceptadas": [],
+    "explicacion": "where reemplaza a there: no se repite.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1060,
+    "unidad": 7,
+    "unidad_nombre": "Relative clauses y quantifiers",
+    "tema": "Relative clauses",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. The man lives next door. He's a teacher. (WHO) → The man ___ is a teacher.",
+    "opciones": [
+      "which lives next door",
+      "who he lives next door",
+      "who lives next door"
+    ],
+    "correcta": 2,
+    "respuesta": "who lives next door",
+    "aceptadas": [
+      "that lives next door"
+    ],
+    "explicacion": "who reemplaza al sujeto: no se repite he.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1061,
+    "unidad": 7,
+    "unidad_nombre": "Relative clauses y quantifiers",
+    "tema": "Relative clauses",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. I bought a laptop. It was very expensive. (WHICH) → The laptop ___ was very expensive.",
+    "opciones": [
+      "which I bought",
+      "which I bought it",
+      "who I bought"
+    ],
+    "correcta": 0,
+    "respuesta": "which I bought",
+    "aceptadas": [
+      "that I bought"
+    ],
+    "explicacion": "which reemplaza al objeto (it): no se repite.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1062,
+    "unidad": 7,
+    "unidad_nombre": "Relative clauses y quantifiers",
+    "tema": "Relative clauses",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. My sister lives in Spain. She is a nurse. (WHO) → My sister, ___, is a nurse.",
+    "opciones": [
+      "who lives in Spain",
+      "that lives in Spain",
+      "which lives in Spain"
+    ],
+    "correcta": 0,
+    "respuesta": "who lives in Spain",
+    "aceptadas": [],
+    "explicacion": "Non-defining (con comas): who para personas, nunca that.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1063,
+    "unidad": 7,
+    "unidad_nombre": "Relative clauses y quantifiers",
+    "tema": "Relative clauses",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. 2001 was the year. My brother was born then. (WHEN) → 2001 was the year ___",
+    "opciones": [
+      "when my brother was born",
+      "where my brother was born",
+      "which my brother was born"
+    ],
+    "correcta": 0,
+    "respuesta": "when my brother was born",
+    "aceptadas": [],
+    "explicacion": "Momentos → when.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1064,
+    "unidad": 7,
+    "unidad_nombre": "Relative clauses y quantifiers",
+    "tema": "Quantifiers",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. There's very little milk in the fridge. (MUCH) → There isn't ___ in the fridge.",
+    "opciones": [
+      "many milk",
+      "a few milk",
+      "much milk"
+    ],
+    "correcta": 2,
+    "respuesta": "much milk",
+    "aceptadas": [],
+    "explicacion": "Incontable en negativa → much.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1065,
+    "unidad": 7,
+    "unidad_nombre": "Relative clauses y quantifiers",
+    "tema": "Quantifiers",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. Only a very small number of students passed. (FEW) → Very ___ students passed.",
+    "opciones": [
+      "little",
+      "much",
+      "few"
+    ],
+    "correcta": 2,
+    "respuesta": "few",
+    "aceptadas": [],
+    "explicacion": "few + contables = casi nadie.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1066,
+    "unidad": 7,
+    "unidad_nombre": "Relative clauses y quantifiers",
+    "tema": "Quantifiers",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. I didn't buy many books, but I bought some. (FEW) → I bought ___ books.",
+    "opciones": [
+      "few",
+      "a little",
+      "a few"
+    ],
+    "correcta": 2,
+    "respuesta": "a few",
+    "aceptadas": [],
+    "explicacion": "a few = algunos (idea positiva).",
+    "confianza": "alta"
+  },
+  {
+    "id": 1067,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: afirmaciones",
+    "prioridad": "puede_salir",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. \"I'm cooking dinner,\" said Tom. (WAS) → Tom said that he ___",
+    "opciones": [
+      "is cooking dinner",
+      "was cooking dinner",
+      "cooked dinner"
+    ],
+    "correcta": 1,
+    "respuesta": "was cooking dinner",
+    "aceptadas": [],
+    "explicacion": "Present continuous → past continuous.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1068,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: afirmaciones",
+    "prioridad": "puede_salir",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. \"I don't like horror films,\" Ana said. (DIDN'T) → Ana said that she ___",
+    "opciones": [
+      "don't like horror films",
+      "doesn't like horror films",
+      "didn't like horror films"
+    ],
+    "correcta": 2,
+    "respuesta": "didn't like horror films",
+    "aceptadas": [
+      "did not like horror films"
+    ],
+    "explicacion": "Present simple → past simple.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1069,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: afirmaciones",
+    "prioridad": "puede_salir",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. \"We have bought a new car,\" they told me. (HAD) → They told me that they ___",
+    "opciones": [
+      "have bought a new car",
+      "had bought a new car",
+      "bought a new car"
+    ],
+    "correcta": 1,
+    "respuesta": "had bought a new car",
+    "aceptadas": [],
+    "explicacion": "Present perfect → past perfect.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1070,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: afirmaciones",
+    "prioridad": "puede_salir",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. \"I lost my wallet yesterday,\" he said. (BEFORE) → He said that he had lost his wallet ___",
+    "opciones": [
+      "the day before",
+      "the day after",
+      "yesterday"
+    ],
+    "correcta": 0,
+    "respuesta": "the day before",
+    "aceptadas": [],
+    "explicacion": "yesterday → the day before.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1071,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: afirmaciones",
+    "prioridad": "puede_salir",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. \"I'll phone you tomorrow,\" Sara told me. (WOULD) → Sara told me that she ___",
+    "opciones": [
+      "will phone me tomorrow",
+      "would phone you tomorrow",
+      "would phone me the next day"
+    ],
+    "correcta": 2,
+    "respuesta": "would phone me the next day",
+    "aceptadas": [
+      "would phone me the following day"
+    ],
+    "explicacion": "will → would; you → me; tomorrow → the next day.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1072,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: afirmaciones",
+    "prioridad": "puede_salir",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. \"I can play the guitar,\" Juan said. (COULD) → Juan said that he ___",
+    "opciones": [
+      "could play the guitar",
+      "could played the guitar",
+      "can play the guitar"
+    ],
+    "correcta": 0,
+    "respuesta": "could play the guitar",
+    "aceptadas": [],
+    "explicacion": "can → could + verbo base.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1073,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: afirmaciones",
+    "prioridad": "puede_salir",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. \"You must wear a helmet,\" the instructor told us. (HAD) → The instructor told us that we ___",
+    "opciones": [
+      "had to wear a helmet",
+      "must wear a helmet",
+      "had wear a helmet"
+    ],
+    "correcta": 0,
+    "respuesta": "had to wear a helmet",
+    "aceptadas": [],
+    "explicacion": "must → had to.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1074,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: afirmaciones",
+    "prioridad": "puede_salir",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. \"I'm going to travel to Peru,\" she said. (GOING) → She said that she ___",
+    "opciones": [
+      "is going to travel to Peru",
+      "was going travel to Peru",
+      "was going to travel to Peru"
+    ],
+    "correcta": 2,
+    "respuesta": "was going to travel to Peru",
+    "aceptadas": [],
+    "explicacion": "am going to → was going to.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1075,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: afirmaciones",
+    "prioridad": "puede_salir",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. \"I like your shoes,\" Mia told me. (MY) → Mia told me that she ___",
+    "opciones": [
+      "liked my shoes",
+      "likes my shoes",
+      "liked your shoes"
+    ],
+    "correcta": 0,
+    "respuesta": "liked my shoes",
+    "aceptadas": [],
+    "explicacion": "Retrocede el tiempo y cambia el posesivo: your → my.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1076,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: preguntas",
+    "prioridad": "puede_salir",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. \"Where are you going?\" Dad asked me. (WHERE) → Dad asked me ___",
+    "opciones": [
+      "where I was going",
+      "where I am going",
+      "where was I going"
+    ],
+    "correcta": 0,
+    "respuesta": "where I was going",
+    "aceptadas": [],
+    "explicacion": "Pregunta reportada: sin invertir y retrocediendo el tiempo.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1077,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: preguntas",
+    "prioridad": "puede_salir",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. \"What time does the film start?\" she asked. (WHAT) → She asked ___",
+    "opciones": [
+      "what time the film starts",
+      "what time the film started",
+      "what time did the film start"
+    ],
+    "correcta": 1,
+    "respuesta": "what time the film started",
+    "aceptadas": [],
+    "explicacion": "Sin does y retrocediendo: started.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1078,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: preguntas",
+    "prioridad": "puede_salir",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. \"Why did you leave early?\" he asked me. (WHY) → He asked me ___",
+    "opciones": [
+      "why I had left early",
+      "why did I leave early",
+      "why had I left early"
+    ],
+    "correcta": 0,
+    "respuesta": "why I had left early",
+    "aceptadas": [
+      "why I left early"
+    ],
+    "explicacion": "Sin did, sin invertir; past simple → past perfect.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1079,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: preguntas",
+    "prioridad": "puede_salir",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. \"Are you tired?\" the teacher asked me. (IF) → The teacher asked me ___",
+    "opciones": [
+      "if was I tired",
+      "if I am tired",
+      "if I was tired"
+    ],
+    "correcta": 2,
+    "respuesta": "if I was tired",
+    "aceptadas": [
+      "whether I was tired"
+    ],
+    "explicacion": "Sí/no → if + sujeto + verbo retrocedido.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1080,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: preguntas",
+    "prioridad": "puede_salir",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. \"Have you finished the test?\" she asked us. (WHETHER) → She asked us ___",
+    "opciones": [
+      "whether had we finished the test",
+      "whether we have finished the test",
+      "whether we had finished the test"
+    ],
+    "correcta": 2,
+    "respuesta": "whether we had finished the test",
+    "aceptadas": [
+      "if we had finished the test"
+    ],
+    "explicacion": "Sí/no → whether; present perfect → past perfect.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1081,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: preguntas",
+    "prioridad": "puede_salir",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. \"Can you lend me your pen?\" Lucas asked me. (IF) → Lucas asked me ___",
+    "opciones": [
+      "if I could lend me your pen",
+      "if I could lend him my pen",
+      "if I can lend him my pen"
+    ],
+    "correcta": 1,
+    "respuesta": "if I could lend him my pen",
+    "aceptadas": [
+      "whether I could lend him my pen"
+    ],
+    "explicacion": "can → could; me → him; your → my.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1082,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: órdenes y pedidos",
+    "prioridad": "puede_salir",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. \"Turn off your phones,\" the teacher told us. (TO) → The teacher told us ___",
+    "opciones": [
+      "to turn off your phones",
+      "turn off our phones",
+      "to turn off our phones"
+    ],
+    "correcta": 2,
+    "respuesta": "to turn off our phones",
+    "aceptadas": [],
+    "explicacion": "Orden → told + persona + to; your → our.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1083,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: órdenes y pedidos",
+    "prioridad": "puede_salir",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. \"Don't run in the corridor,\" the teacher told the children. (NOT) → The teacher told the children ___",
+    "opciones": [
+      "don't run in the corridor",
+      "not to run in the corridor",
+      "to not running in the corridor"
+    ],
+    "correcta": 1,
+    "respuesta": "not to run in the corridor",
+    "aceptadas": [],
+    "explicacion": "Orden negativa → not to + verbo.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1084,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: órdenes y pedidos",
+    "prioridad": "puede_salir",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. \"Please help me with my bags,\" my grandmother said to me. (ASKED) → My grandmother ___",
+    "opciones": [
+      "asked me help her with her bags",
+      "told me to help me with my bags",
+      "asked me to help her with her bags"
+    ],
+    "correcta": 2,
+    "respuesta": "asked me to help her with her bags",
+    "aceptadas": [],
+    "explicacion": "Pedido amable → asked + persona + to; me → her, my → her.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1085,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: sugerencias",
+    "prioridad": "puede_salir",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. \"Let's have a barbecue on Sunday,\" Pablo said. (SUGGESTED) → Pablo ___",
+    "opciones": [
+      "suggested to have a barbecue on Sunday",
+      "suggested having a barbecue on Sunday",
+      "suggested us having a barbecue on Sunday"
+    ],
+    "correcta": 1,
+    "respuesta": "suggested having a barbecue on Sunday",
+    "aceptadas": [],
+    "explicacion": "suggested + -ing, sin persona y sin to.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1086,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: sugerencias",
+    "prioridad": "puede_salir",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. \"Why don't we take a taxi?\" Ana said. (SUGGESTED) → Ana ___",
+    "opciones": [
+      "suggested to take a taxi",
+      "suggested taking a taxi",
+      "suggested take a taxi"
+    ],
+    "correcta": 1,
+    "respuesta": "suggested taking a taxi",
+    "aceptadas": [],
+    "explicacion": "Why don't we…? es sugerencia → suggested + -ing.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1087,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: sugerencias",
+    "prioridad": "puede_salir",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. \"How about watching a series tonight?\" he said. (SUGGESTED) → He ___",
+    "opciones": [
+      "suggested to watch a series that night",
+      "suggested watching a series that night",
+      "suggested watching a series tonight"
+    ],
+    "correcta": 1,
+    "respuesta": "suggested watching a series that night",
+    "aceptadas": [],
+    "explicacion": "suggested + -ing y tonight → that night.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1088,
+    "unidad": 8,
+    "unidad_nombre": "Reported speech",
+    "tema": "Reported speech: sugerencias",
+    "prioridad": "puede_salir",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. \"Let's not eat fast food today,\" Mum said. (NOT) → Mum suggested ___",
+    "opciones": [
+      "not to eat fast food that day",
+      "don't eat fast food that day",
+      "not eating fast food that day"
+    ],
+    "correcta": 2,
+    "respuesta": "not eating fast food that day",
+    "aceptadas": [],
+    "explicacion": "Sugerencia negativa → suggested not + -ing; today → that day.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1089,
+    "unidad": 9,
+    "unidad_nombre": "Deducción y third conditional",
+    "tema": "Deducción",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. I'm sure she's at home. Her car is outside. (MUST) → She ___",
+    "opciones": [
+      "must be at home",
+      "must to be at home",
+      "can't be at home"
+    ],
+    "correcta": 0,
+    "respuesta": "must be at home",
+    "aceptadas": [],
+    "explicacion": "90 % seguro de que sí → must + verbo sin to.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1090,
+    "unidad": 9,
+    "unidad_nombre": "Deducción y third conditional",
+    "tema": "Deducción",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. I'm sure he isn't the teacher. He's too young. (CAN'T) → He ___ the teacher.",
+    "opciones": [
+      "can't to be",
+      "mustn't be",
+      "can't be"
+    ],
+    "correcta": 2,
+    "respuesta": "can't be",
+    "aceptadas": [
+      "cannot be"
+    ],
+    "explicacion": "90 % seguro de que no → can't (no mustn't).",
+    "confianza": "alta"
+  },
+  {
+    "id": 1091,
+    "unidad": 9,
+    "unidad_nombre": "Deducción y third conditional",
+    "tema": "Deducción",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. Perhaps they're on holiday. (MIGHT) → They ___ on holiday.",
+    "opciones": [
+      "might be",
+      "must be",
+      "might are"
+    ],
+    "correcta": 0,
+    "respuesta": "might be",
+    "aceptadas": [],
+    "explicacion": "50 % → might + be.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1092,
+    "unidad": 9,
+    "unidad_nombre": "Deducción y third conditional",
+    "tema": "Deducción",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. I'm sure she took the wrong bus. (MUST) → She ___ the wrong bus.",
+    "opciones": [
+      "must have took",
+      "must have taken",
+      "must took"
+    ],
+    "correcta": 1,
+    "respuesta": "must have taken",
+    "aceptadas": [],
+    "explicacion": "Pasado, 90 % sí → must have + participio (take-took-taken).",
+    "confianza": "alta"
+  },
+  {
+    "id": 1093,
+    "unidad": 9,
+    "unidad_nombre": "Deducción y third conditional",
+    "tema": "Deducción",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. I'm sure they didn't see us. (CAN'T) → They ___ us.",
+    "opciones": [
+      "mustn't have seen",
+      "can't saw",
+      "can't have seen"
+    ],
+    "correcta": 2,
+    "respuesta": "can't have seen",
+    "aceptadas": [
+      "couldn't have seen",
+      "cannot have seen"
+    ],
+    "explicacion": "Pasado, 90 % no → can't have + participio.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1094,
+    "unidad": 9,
+    "unidad_nombre": "Deducción y third conditional",
+    "tema": "Deducción",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. Maybe he left his keys at work. (MAY) → He ___ his keys at work.",
+    "opciones": [
+      "may have left",
+      "may have leave",
+      "may left"
+    ],
+    "correcta": 0,
+    "respuesta": "may have left",
+    "aceptadas": [],
+    "explicacion": "Pasado, 50 % → may have + participio.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1095,
+    "unidad": 9,
+    "unidad_nombre": "Deducción y third conditional",
+    "tema": "Third conditional",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. I didn't know it was your birthday, so I didn't buy you a present. (KNOWN) → If I ___ it was your birthday, I would have bought you a present.",
+    "opciones": [
+      "had known",
+      "would have known",
+      "knew"
+    ],
+    "correcta": 0,
+    "respuesta": "had known",
+    "aceptadas": [],
+    "explicacion": "Third conditional: If + had + participio.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1096,
+    "unidad": 9,
+    "unidad_nombre": "Deducción y third conditional",
+    "tema": "Third conditional",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. She didn't study, so she didn't pass. (HAD) → If she ___, she would have passed.",
+    "opciones": [
+      "studied",
+      "has studied",
+      "had studied"
+    ],
+    "correcta": 2,
+    "respuesta": "had studied",
+    "aceptadas": [],
+    "explicacion": "Third conditional: had + participio en la parte del if.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1097,
+    "unidad": 9,
+    "unidad_nombre": "Deducción y third conditional",
+    "tema": "Third conditional",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. We missed the train because we left late. (WOULDN'T) → If we had left earlier, we ___ the train.",
+    "opciones": [
+      "didn't miss",
+      "wouldn't miss",
+      "wouldn't have missed"
+    ],
+    "correcta": 2,
+    "respuesta": "wouldn't have missed",
+    "aceptadas": [
+      "would not have missed"
+    ],
+    "explicacion": "Resultado del pasado imaginario → wouldn't have + participio.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1098,
+    "unidad": 9,
+    "unidad_nombre": "Deducción y third conditional",
+    "tema": "Third conditional",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. It rained, so they cancelled the match. (HADN'T) → If it ___, they wouldn't have cancelled the match.",
+    "opciones": [
+      "hadn't rained",
+      "didn't rain",
+      "wouldn't have rained"
+    ],
+    "correcta": 0,
+    "respuesta": "hadn't rained",
+    "aceptadas": [
+      "had not rained"
+    ],
+    "explicacion": "If + hadn't + participio.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1099,
+    "unidad": 10,
+    "unidad_nombre": "Pronombres, so/such y I wish",
+    "tema": "I wish / If only",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. I'm sorry I don't have a bigger house. (WISH) → I ___ a bigger house.",
+    "opciones": [
+      "wish I would have",
+      "wish I had",
+      "wish I have"
+    ],
+    "correcta": 1,
+    "respuesta": "wish I had",
+    "aceptadas": [],
+    "explicacion": "Deseo sobre el presente → wish + past simple.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1100,
+    "unidad": 10,
+    "unidad_nombre": "Pronombres, so/such y I wish",
+    "tema": "I wish / If only",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. I'm sorry I can't play the piano. (COULD) → I wish I ___ the piano.",
+    "opciones": [
+      "can play",
+      "could play",
+      "could played"
+    ],
+    "correcta": 1,
+    "respuesta": "could play",
+    "aceptadas": [],
+    "explicacion": "wish + could + verbo base.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1101,
+    "unidad": 10,
+    "unidad_nombre": "Pronombres, so/such y I wish",
+    "tema": "I wish / If only",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. I regret eating so much cake. (HADN'T) → I wish I ___ so much cake.",
+    "opciones": [
+      "haven't eaten",
+      "didn't eat",
+      "hadn't eaten"
+    ],
+    "correcta": 2,
+    "respuesta": "hadn't eaten",
+    "aceptadas": [
+      "had not eaten"
+    ],
+    "explicacion": "Lamento del pasado → wish + past perfect.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1102,
+    "unidad": 10,
+    "unidad_nombre": "Pronombres, so/such y I wish",
+    "tema": "I wish / If only",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. I regret not going to the party. (ONLY) → If ___ to the party!",
+    "opciones": [
+      "only I went",
+      "only I have gone",
+      "only I had gone"
+    ],
+    "correcta": 2,
+    "respuesta": "only I had gone",
+    "aceptadas": [],
+    "explicacion": "If only + past perfect = lamento del pasado.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1103,
+    "unidad": 10,
+    "unidad_nombre": "Pronombres, so/such y I wish",
+    "tema": "I wish / If only",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. My brother never cleans his room. It annoys me. (WOULD) → I wish my brother ___ his room.",
+    "opciones": [
+      "would clean",
+      "cleans",
+      "will clean"
+    ],
+    "correcta": 0,
+    "respuesta": "would clean",
+    "aceptadas": [],
+    "explicacion": "Criticar lo que hace otro → wish + would.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1104,
+    "unidad": 10,
+    "unidad_nombre": "Pronombres, so/such y I wish",
+    "tema": "so / such",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. They are very kind people. (SUCH) → They are ___",
+    "opciones": [
+      "such a kind people",
+      "such kind people",
+      "so kind people"
+    ],
+    "correcta": 1,
+    "respuesta": "such kind people",
+    "aceptadas": [],
+    "explicacion": "such (sin a) + adjetivo + plural.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1105,
+    "unidad": 10,
+    "unidad_nombre": "Pronombres, so/such y I wish",
+    "tema": "so / such",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. It was such a hot day that we stayed inside. (SO) → The day was ___ that we stayed inside.",
+    "opciones": [
+      "so hot",
+      "such hot",
+      "so a hot"
+    ],
+    "correcta": 0,
+    "respuesta": "so hot",
+    "aceptadas": [],
+    "explicacion": "so + adjetivo solo.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1106,
+    "unidad": 10,
+    "unidad_nombre": "Pronombres, so/such y I wish",
+    "tema": "so / such",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. There were a lot of people, so we couldn't move. (MANY) → There were ___ people that we couldn't move.",
+    "opciones": [
+      "so many",
+      "such many",
+      "so much"
+    ],
+    "correcta": 0,
+    "respuesta": "so many",
+    "aceptadas": [],
+    "explicacion": "so many + contables plurales.",
+    "confianza": "alta"
+  },
+  {
+    "id": 1107,
+    "unidad": 10,
+    "unidad_nombre": "Pronombres, so/such y I wish",
+    "tema": "some-, any-, no-, every-",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. I didn't see anybody at the station. (NOBODY) → I saw ___ at the station.",
+    "opciones": [
+      "somebody",
+      "anybody",
+      "nobody"
+    ],
+    "correcta": 2,
+    "respuesta": "nobody",
+    "aceptadas": [
+      "no one",
+      "no-one"
+    ],
+    "explicacion": "no- con verbo afirmativo (saw).",
+    "confianza": "alta"
+  },
+  {
+    "id": 1108,
+    "unidad": 10,
+    "unidad_nombre": "Pronombres, so/such y I wish",
+    "tema": "some-, any-, no-, every-",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. There isn't anything to eat. (NOTHING) → There's ___ to eat.",
+    "opciones": [
+      "something",
+      "anything",
+      "nothing"
+    ],
+    "correcta": 2,
+    "respuesta": "nothing",
+    "aceptadas": [],
+    "explicacion": "no- con verbo afirmativo (There's).",
+    "confianza": "alta"
+  },
+  {
+    "id": 1109,
+    "unidad": 10,
+    "unidad_nombre": "Pronombres, so/such y I wish",
+    "tema": "some-, any-, no-, every-",
+    "prioridad": "tomada",
+    "tipo": "transformar",
+    "pregunta": "Reescribí sin cambiar el significado, usando la palabra entre paréntesis. It doesn't matter where you sit. (ANYWHERE) → You can sit ___",
+    "opciones": [
+      "somewhere",
+      "anywhere",
+      "nowhere"
+    ],
+    "correcta": 1,
+    "respuesta": "anywhere",
+    "aceptadas": [
+      "anywhere you want"
+    ],
+    "explicacion": "any- = no importa dónde.",
+    "confianza": "alta"
+  }
+]

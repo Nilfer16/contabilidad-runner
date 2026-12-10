@@ -1,0 +1,1949 @@
+{
+  "examenes": [
+    {
+      "id": "examen_1",
+      "titulo": "Modelo 1 – The Future of Work (modelo de clase + reported speech)",
+      "origen": "Modelo de examen integrador hecho en clase. Se agregó la parte 5 de reported speech.",
+      "secciones": [
+        {
+          "tipo": "reading",
+          "titulo": "1. READING – Read the text and complete the activities.",
+          "puntos": 20,
+          "texto_titulo": "The Future of Work",
+          "texto": "Over the last few years, the way people work has changed considerably. Technology has transformed many professions, and remote work has become increasingly popular. Before the pandemic, most employees used to travel to their offices every day. Nowadays, however, many companies allow their workers to work from home at least a few days a week.\n\nSarah, a 28-year-old graphic designer, has been working remotely for three years. She says that this working arrangement has given her more flexibility and has helped her achieve a better work-life balance. \"When I worked in an office, I spent almost two hours a day travelling. Now I can use that time to exercise or spend time with my family,\" she explains.\n\nHowever, working from home also has some disadvantages. Sarah admits that she sometimes finds it difficult to separate her professional and personal life. She has to organise her schedule carefully because she often works longer hours than she used to.\n\nTechnology is also changing the skills that employers are looking for. In the future, workers will need to develop new abilities and adapt to different situations. Experts predict that many routine tasks will be performed by artificial intelligence, while human creativity and problem-solving skills will become even more important.\n\nBy 2035, many people will have changed careers at least once. Some professionals will be working in jobs that don't even exist today!\n\nSarah believes that the best way to prepare for the future is to keep learning. \"If people are willing to adapt, they will have more opportunities. We shouldn't be afraid of change. We should see it as a chance to grow.\"",
+          "tf": [
+            {
+              "enunciado": "Before the pandemic, most employees worked remotely.",
+              "respuesta": false
+            },
+            {
+              "enunciado": "Sarah has been working from home for three years.",
+              "respuesta": true
+            },
+            {
+              "enunciado": "Sarah spends more time travelling to work now.",
+              "respuesta": false
+            },
+            {
+              "enunciado": "Technology is changing the skills employers need.",
+              "respuesta": true
+            },
+            {
+              "enunciado": "Sarah thinks people should be afraid of professional changes.",
+              "respuesta": false
+            }
+          ],
+          "preguntas": [
+            {
+              "pregunta": "What are two advantages of working remotely for Sarah?",
+              "modelo": "She has more flexibility and a better work-life balance. She doesn't spend two hours a day travelling, so she can exercise or spend time with her family.",
+              "claves": [
+                "flexibility",
+                "balance",
+                "travelling",
+                "family",
+                "exercise"
+              ]
+            },
+            {
+              "pregunta": "What problem does she sometimes experience?",
+              "modelo": "She sometimes finds it difficult to separate her professional and personal life.",
+              "claves": [
+                "separate",
+                "professional",
+                "personal"
+              ]
+            },
+            {
+              "pregunta": "What does the text say about artificial intelligence?",
+              "modelo": "It says that many routine tasks will be performed by artificial intelligence.",
+              "claves": [
+                "routine tasks",
+                "performed"
+              ]
+            },
+            {
+              "pregunta": "What will have happened to many people by 2035?",
+              "modelo": "Many people will have changed careers at least once.",
+              "claves": [
+                "changed careers"
+              ]
+            },
+            {
+              "pregunta": "According to Sarah, what is the best way to prepare for the future?",
+              "modelo": "The best way is to keep learning, and we shouldn't be afraid of change.",
+              "claves": [
+                "keep learning"
+              ]
+            }
+          ]
+        },
+        {
+          "tipo": "verbos",
+          "titulo": "2. Complete the sentences with the correct form of the verbs in brackets.",
+          "puntos": 10,
+          "items": [
+            {
+              "enunciado": "She usually ___ (work) in an office, but this week she ___ (work) from home.",
+              "blancos": [
+                {
+                  "respuesta": "works",
+                  "aceptadas": []
+                },
+                {
+                  "respuesta": "is working",
+                  "aceptadas": [
+                    "'s working"
+                  ]
+                }
+              ],
+              "explicacion": "Rutina → present simple; this week → present continuous."
+            },
+            {
+              "enunciado": "While I ___ (drive) to work, my car suddenly ___ (stop).",
+              "blancos": [
+                {
+                  "respuesta": "was driving",
+                  "aceptadas": []
+                },
+                {
+                  "respuesta": "stopped",
+                  "aceptadas": []
+                }
+              ],
+              "explicacion": "Acción larga (while) en past continuous, interrumpida por una corta en past simple."
+            },
+            {
+              "enunciado": "By the time we arrived at the station, the train ___ already ___ (leave).",
+              "blancos": [
+                {
+                  "respuesta": "had",
+                  "aceptadas": []
+                },
+                {
+                  "respuesta": "left",
+                  "aceptadas": []
+                }
+              ],
+              "explicacion": "By the time + pasado → past perfect. leave-left-left."
+            },
+            {
+              "enunciado": "They ___ (live) in this city since 2018.",
+              "blancos": [
+                {
+                  "respuesta": "have lived",
+                  "aceptadas": [
+                    "'ve lived",
+                    "have been living",
+                    "'ve been living"
+                  ]
+                }
+              ],
+              "explicacion": "since → present perfect."
+            },
+            {
+              "enunciado": "I ___ (study) English for three years, and I still enjoy it.",
+              "blancos": [
+                {
+                  "respuesta": "have been studying",
+                  "aceptadas": [
+                    "'ve been studying"
+                  ]
+                }
+              ],
+              "explicacion": "for + sigue (still) → present perfect continuous."
+            },
+            {
+              "enunciado": "This time tomorrow, we ___ (fly) to Madrid.",
+              "blancos": [
+                {
+                  "respuesta": "will be flying",
+                  "aceptadas": [
+                    "'ll be flying"
+                  ]
+                }
+              ],
+              "explicacion": "this time tomorrow → future continuous."
+            },
+            {
+              "enunciado": "By the end of this year, she ___ (complete) her university degree.",
+              "blancos": [
+                {
+                  "respuesta": "will have completed",
+                  "aceptadas": [
+                    "'ll have completed"
+                  ]
+                }
+              ],
+              "explicacion": "by + futuro → future perfect."
+            },
+            {
+              "enunciado": "When I was a child, I ___ (use) to play outside every afternoon.",
+              "blancos": [
+                {
+                  "respuesta": "used",
+                  "aceptadas": []
+                }
+              ],
+              "explicacion": "Hábito del pasado → used to."
+            },
+            {
+              "enunciado": "If you ___ (not / hurry), you ___ (miss) the bus.",
+              "blancos": [
+                {
+                  "respuesta": "don't hurry",
+                  "aceptadas": [
+                    "do not hurry"
+                  ]
+                },
+                {
+                  "respuesta": "will miss",
+                  "aceptadas": [
+                    "'ll miss"
+                  ]
+                }
+              ],
+              "explicacion": "First conditional: If + present, will + verbo."
+            },
+            {
+              "enunciado": "If I ___ (have) more money, I ___ (travel) around the world.",
+              "blancos": [
+                {
+                  "respuesta": "had",
+                  "aceptadas": []
+                },
+                {
+                  "respuesta": "would travel",
+                  "aceptadas": [
+                    "'d travel"
+                  ]
+                }
+              ],
+              "explicacion": "Second conditional: If + past, would + verbo."
+            }
+          ]
+        },
+        {
+          "tipo": "opcion",
+          "titulo": "3. GRAMMAR IN USE – Choose the correct option.",
+          "puntos": 10,
+          "items": [
+            {
+              "enunciado": "The new shopping centre ___ next year.",
+              "opciones": [
+                "will open",
+                "will be opened",
+                "will have open"
+              ],
+              "correcta": 1,
+              "explicacion": "El centro no se abre solo: pasiva con will (will be + participio)."
+            },
+            {
+              "enunciado": "I wish I ___ more free time.",
+              "opciones": [
+                "have",
+                "had",
+                "will have"
+              ],
+              "correcta": 1,
+              "explicacion": "wish + past simple para el presente."
+            },
+            {
+              "enunciado": "The woman ___ lives next door is a doctor.",
+              "opciones": [
+                "which",
+                "who",
+                "where"
+              ],
+              "correcta": 1,
+              "explicacion": "Personas → who."
+            },
+            {
+              "enunciado": "You ___ wear a uniform at this school. It's compulsory.",
+              "opciones": [
+                "must",
+                "might",
+                "could"
+              ],
+              "correcta": 0,
+              "explicacion": "Obligación → must."
+            },
+            {
+              "enunciado": "If you heat water to 100 °C, it ___.",
+              "opciones": [
+                "boiled",
+                "will boil",
+                "boils"
+              ],
+              "correcta": 2,
+              "explicacion": "Zero conditional: If + present, present."
+            },
+            {
+              "enunciado": "I had my hair ___ yesterday.",
+              "opciones": [
+                "cut",
+                "cutting",
+                "to cut"
+              ],
+              "correcta": 0,
+              "explicacion": "have + objeto + participio."
+            },
+            {
+              "enunciado": "She said that she ___ tired.",
+              "opciones": [
+                "is",
+                "was",
+                "has been"
+              ],
+              "correcta": 1,
+              "explicacion": "Reported speech: present → past."
+            },
+            {
+              "enunciado": "This is ___ difficult exercise that I can't finish it.",
+              "opciones": [
+                "so",
+                "such",
+                "such a"
+              ],
+              "correcta": 2,
+              "explicacion": "such a + adjetivo + sustantivo singular."
+            },
+            {
+              "enunciado": "You won't pass the exam ___ you study harder.",
+              "opciones": [
+                "unless",
+                "if",
+                "because"
+              ],
+              "correcta": 0,
+              "explicacion": "unless = if not."
+            },
+            {
+              "enunciado": "If I had studied harder, I ___ the exam.",
+              "opciones": [
+                "would pass",
+                "will pass",
+                "would have passed"
+              ],
+              "correcta": 2,
+              "explicacion": "Third conditional: would have + participio."
+            }
+          ]
+        },
+        {
+          "tipo": "reescribir",
+          "titulo": "4. Rewrite the sentences using the word in brackets. Do not change the meaning.",
+          "puntos": 10,
+          "items": [
+            {
+              "original": "They built this bridge in 1990.",
+              "palabra": "WAS",
+              "inicio": "This bridge",
+              "respuesta": "was built in 1990",
+              "aceptadas": [],
+              "explicacion": "Pasiva en pasado."
+            },
+            {
+              "original": "\"I am studying for my exam,\" she said.",
+              "palabra": "WAS",
+              "inicio": "She said that",
+              "respuesta": "she was studying for her exam",
+              "aceptadas": [],
+              "explicacion": "Reported speech: am studying → was studying; my → her."
+            },
+            {
+              "original": "It's a pity I don't have more free time.",
+              "palabra": "WISH",
+              "inicio": "I",
+              "respuesta": "wish I had more free time",
+              "aceptadas": [],
+              "explicacion": "wish + past simple."
+            },
+            {
+              "original": "Someone cleans our office every day.",
+              "palabra": "CLEANED",
+              "inicio": "We",
+              "respuesta": "have our office cleaned every day",
+              "aceptadas": [
+                "get our office cleaned every day"
+              ],
+              "explicacion": "have + objeto + participio, en presente."
+            },
+            {
+              "original": "You should study more or you won't pass the exam.",
+              "palabra": "UNLESS",
+              "inicio": "You",
+              "respuesta": "won't pass the exam unless you study more",
+              "aceptadas": [
+                "will not pass the exam unless you study more"
+              ],
+              "explicacion": "unless = if not."
+            }
+          ]
+        },
+        {
+          "tipo": "reported",
+          "titulo": "5. REPORTED SPEECH – Rewrite the sentences in reported speech.",
+          "puntos": 10,
+          "items": [
+            {
+              "original": "\"I work in a bank,\" my uncle said.",
+              "inicio": "My uncle said that",
+              "respuesta": "he worked in a bank",
+              "aceptadas": [],
+              "explicacion": "Present simple → past simple; I → he."
+            },
+            {
+              "original": "\"We are waiting for the bus,\" they told me.",
+              "inicio": "They told me that",
+              "respuesta": "they were waiting for the bus",
+              "aceptadas": [],
+              "explicacion": "Present continuous → past continuous."
+            },
+            {
+              "original": "\"Where do you live?\" the man asked me.",
+              "inicio": "The man asked me",
+              "respuesta": "where I lived",
+              "aceptadas": [],
+              "explicacion": "Sin do y sin invertir."
+            },
+            {
+              "original": "\"Don't open the window,\" the teacher told us.",
+              "inicio": "The teacher told us",
+              "respuesta": "not to open the window",
+              "aceptadas": [],
+              "explicacion": "Orden negativa → not to + verbo."
+            },
+            {
+              "original": "\"Let's study together,\" Carla said.",
+              "inicio": "Carla suggested",
+              "respuesta": "studying together",
+              "aceptadas": [],
+              "explicacion": "suggested + -ing."
+            }
+          ]
+        },
+        {
+          "tipo": "writing",
+          "titulo": "6. Choose ONE of the following topics and write a text of 150–180 words.",
+          "puntos": 10,
+          "palabras_min": 150,
+          "palabras_max": 180,
+          "recordar": [
+            "Organise your ideas into paragraphs.",
+            "Use different verb tenses.",
+            "Include appropriate connectors (although, however, because, therefore, etc.).",
+            "Check your grammar, spelling and punctuation."
+          ],
+          "opciones": [
+            {
+              "titulo": "Option A – Technology and the future",
+              "consigna": "Write an article about how technology will change our lives in the future. Include:",
+              "incluir": [
+                "How technology has changed our lives in recent years.",
+                "Advantages and disadvantages of modern technology.",
+                "How people will work and study in the future.",
+                "Your personal opinion."
+              ]
+            },
+            {
+              "titulo": "Option B – A life-changing experience",
+              "consigna": "Write a personal narrative about an experience that changed your life or the way you think. Include:",
+              "incluir": [
+                "When and where it happened.",
+                "What you were doing at that moment.",
+                "What happened.",
+                "How you felt.",
+                "What you learned from the experience."
+              ]
+            }
+          ],
+          "modelo": "Technology has changed our lives a lot in recent years. Twenty years ago, people used to send letters, but now we can talk to anyone in the world in a second. Artificial intelligence has also become very popular, and many people use it every day to study or work.\n\nModern technology has many advantages. For example, it saves time and helps us to learn new things. However, there are also some disadvantages. Many people spend too much time on their phones, and some jobs will be done by machines in the future.\n\nIn my opinion, by 2035 most people will be working from home at least a few days a week, and students will be learning with the help of AI. Although this can be scary, I think we should see it as an opportunity. If we keep learning, we will find new jobs that don't exist today.\n\nTo sum up, technology is not good or bad: it depends on how we use it."
+        },
+        {
+          "tipo": "speaking",
+          "titulo": "SPEAKING – Compare the two pictures (oral, después del práctico).",
+          "imagenes": [
+            "playa.svg",
+            "montana.svg"
+          ],
+          "preguntas": [
+            "Describe both pictures: what can you see, and where?",
+            "Imagine the atmosphere: what can you hear? What is the weather like? How would you feel there?",
+            "Speculate: who might these people be? What could they be doing?",
+            "Compare the pictures: what do they have in common? What is the main difference?",
+            "Give your opinion: which one would you prefer? Why?"
+          ],
+          "modelo": "Both pictures show people on holiday, but in very different places. In the first picture, I can see a beach. In the foreground, there is a family under a red umbrella, and in the background there is the sea. It looks like a relaxing place, and it must be really hot. I imagine I could hear the waves. Maybe they are on their summer holidays. The second picture shows a snowy mountain. In the middle, a man is skiing, and on the right there is a small wooden house. It must be very cold, but it seems quiet and peaceful. He might be an expert, because he's skiing very fast. The main difference is the weather: while the first picture shows a hot place, the second one shows a cold one. Personally, I would prefer the beach because I love the sun. However, skiing must be really exciting. What do you think?"
+        }
+      ]
+    },
+    {
+      "id": "examen_2",
+      "titulo": "Modelo 2 – Living Abroad",
+      "origen": "Modelo de práctica armado a partir del resumen.",
+      "secciones": [
+        {
+          "tipo": "reading",
+          "titulo": "1. READING – Read the text and complete the activities.",
+          "puntos": 20,
+          "texto_titulo": "Living Abroad",
+          "texto": "Tomás, a 24-year-old engineer from Rosario, moved to Dublin two years ago. When he arrived, he didn't speak English very well, so he had to study hard every evening. \"At the beginning, everything was difficult. I used to feel lonely, and I couldn't understand people when they spoke fast,\" he says.\n\nNow his life is very different. He has been working for a technology company since last year, and he has made a lot of friends from different countries. He shares a flat with two Irish students, who have helped him improve his English. \"They always correct my mistakes, and I don't mind it because I'm learning a lot,\" he explains.\n\nHowever, living abroad also has some disadvantages. Tomás misses his family, and the weather in Ireland is often cold and rainy. \"If I could change one thing, I would bring the sun from Argentina!\" he jokes. Food is another problem: he says that Irish food is good, but it is not as tasty as his mum's cooking.\n\nTomás believes that the experience has changed the way he thinks. \"I've learned to be patient and to solve problems on my own. If I had stayed in Rosario, I wouldn't have discovered how independent I can be.\" Next year, he is going to start a master's degree, and by 2028 he hopes he will have bought his own flat. His advice for people who want to live abroad is simple: \"Don't be afraid of making mistakes. That's the only way to learn.\"",
+          "tf": [
+            {
+              "enunciado": "Tomás spoke English very well when he arrived in Dublin.",
+              "respuesta": false
+            },
+            {
+              "enunciado": "He felt lonely at the beginning.",
+              "respuesta": true
+            },
+            {
+              "enunciado": "He lives with two students from Argentina.",
+              "respuesta": false
+            },
+            {
+              "enunciado": "Tomás likes the weather in Ireland.",
+              "respuesta": false
+            },
+            {
+              "enunciado": "He thinks that making mistakes is part of learning.",
+              "respuesta": true
+            }
+          ],
+          "preguntas": [
+            {
+              "pregunta": "Why did Tomás have to study hard every evening?",
+              "modelo": "Because he didn't speak English very well.",
+              "claves": [
+                "didn't speak",
+                "english"
+              ]
+            },
+            {
+              "pregunta": "How long has he been working for the technology company?",
+              "modelo": "He has been working there since last year.",
+              "claves": [
+                "since last year"
+              ]
+            },
+            {
+              "pregunta": "How do his flatmates help him?",
+              "modelo": "They correct his mistakes and help him improve his English.",
+              "claves": [
+                "correct",
+                "mistakes",
+                "improve"
+              ]
+            },
+            {
+              "pregunta": "What are two disadvantages of living abroad for Tomás?",
+              "modelo": "He misses his family and the weather is often cold and rainy. Also, the food is not as tasty as his mum's.",
+              "claves": [
+                "family",
+                "weather",
+                "cold",
+                "rainy",
+                "food"
+              ]
+            },
+            {
+              "pregunta": "What does Tomás hope to have done by 2028?",
+              "modelo": "He hopes he will have bought his own flat.",
+              "claves": [
+                "bought",
+                "flat"
+              ]
+            }
+          ]
+        },
+        {
+          "tipo": "verbos",
+          "titulo": "2. Complete the sentences with the correct form of the verbs in brackets.",
+          "puntos": 10,
+          "items": [
+            {
+              "enunciado": "My sister usually ___ (study) at the library, but this week she ___ (study) at home.",
+              "blancos": [
+                {
+                  "respuesta": "studies",
+                  "aceptadas": []
+                },
+                {
+                  "respuesta": "is studying",
+                  "aceptadas": [
+                    "'s studying"
+                  ]
+                }
+              ],
+              "explicacion": "Rutina + temporal."
+            },
+            {
+              "enunciado": "I ___ (watch) TV when the lights suddenly ___ (go) out.",
+              "blancos": [
+                {
+                  "respuesta": "was watching",
+                  "aceptadas": []
+                },
+                {
+                  "respuesta": "went",
+                  "aceptadas": []
+                }
+              ],
+              "explicacion": "Larga + corta. go-went-gone."
+            },
+            {
+              "enunciado": "When we got to the party, everybody ___ already ___ (go) home.",
+              "blancos": [
+                {
+                  "respuesta": "had",
+                  "aceptadas": []
+                },
+                {
+                  "respuesta": "gone",
+                  "aceptadas": []
+                }
+              ],
+              "explicacion": "Past perfect: had + participio (gone)."
+            },
+            {
+              "enunciado": "We ___ (know) each other since we were children.",
+              "blancos": [
+                {
+                  "respuesta": "have known",
+                  "aceptadas": [
+                    "'ve known"
+                  ]
+                }
+              ],
+              "explicacion": "since → present perfect; know nunca va en continuous."
+            },
+            {
+              "enunciado": "She looks tired. She ___ (run) for an hour and she still hasn't stopped.",
+              "blancos": [
+                {
+                  "respuesta": "has been running",
+                  "aceptadas": [
+                    "'s been running"
+                  ]
+                }
+              ],
+              "explicacion": "Duración + sigue."
+            },
+            {
+              "enunciado": "Don't call me at 9 pm tonight. I ___ (have) dinner with my parents.",
+              "blancos": [
+                {
+                  "respuesta": "will be having",
+                  "aceptadas": [
+                    "'ll be having"
+                  ]
+                }
+              ],
+              "explicacion": "En progreso a esa hora."
+            },
+            {
+              "enunciado": "By the time you arrive, I ___ (finish) the report.",
+              "blancos": [
+                {
+                  "respuesta": "will have finished",
+                  "aceptadas": [
+                    "'ll have finished"
+                  ]
+                }
+              ],
+              "explicacion": "by the time + futuro → future perfect."
+            },
+            {
+              "enunciado": "My dad ___ (use) to smoke, but he stopped ten years ago.",
+              "blancos": [
+                {
+                  "respuesta": "used",
+                  "aceptadas": []
+                }
+              ],
+              "explicacion": "used to."
+            },
+            {
+              "enunciado": "If it ___ (rain) tomorrow, we ___ (stay) at home.",
+              "blancos": [
+                {
+                  "respuesta": "rains",
+                  "aceptadas": []
+                },
+                {
+                  "respuesta": "will stay",
+                  "aceptadas": [
+                    "'ll stay"
+                  ]
+                }
+              ],
+              "explicacion": "First conditional."
+            },
+            {
+              "enunciado": "If I ___ (be) you, I ___ (tell) her the truth.",
+              "blancos": [
+                {
+                  "respuesta": "were",
+                  "aceptadas": [
+                    "was"
+                  ]
+                },
+                {
+                  "respuesta": "would tell",
+                  "aceptadas": [
+                    "'d tell"
+                  ]
+                }
+              ],
+              "explicacion": "If I were you, I'd…"
+            }
+          ]
+        },
+        {
+          "tipo": "opcion",
+          "titulo": "3. GRAMMAR IN USE – Choose the correct option.",
+          "puntos": 10,
+          "items": [
+            {
+              "enunciado": "The Mona Lisa ___ by Leonardo da Vinci.",
+              "opciones": [
+                "painted",
+                "was painted",
+                "has painted"
+              ],
+              "correcta": 1,
+              "explicacion": "Pasiva + by."
+            },
+            {
+              "enunciado": "I wish I ___ speak French.",
+              "opciones": [
+                "can",
+                "could",
+                "will"
+              ],
+              "correcta": 1,
+              "explicacion": "wish + could."
+            },
+            {
+              "enunciado": "That's the man ___ dog bit me.",
+              "opciones": [
+                "who",
+                "which",
+                "whose"
+              ],
+              "correcta": 2,
+              "explicacion": "Posesión → whose."
+            },
+            {
+              "enunciado": "You ___ bring food. There's a lot here already.",
+              "opciones": [
+                "mustn't",
+                "don't have to",
+                "can't"
+              ],
+              "correcta": 1,
+              "explicacion": "No es necesario."
+            },
+            {
+              "enunciado": "If you mix red and white, you ___ pink.",
+              "opciones": [
+                "get",
+                "will got",
+                "got"
+              ],
+              "correcta": 0,
+              "explicacion": "Zero conditional."
+            },
+            {
+              "enunciado": "We're going to have our kitchen ___ next week.",
+              "opciones": [
+                "paint",
+                "painted",
+                "painting"
+              ],
+              "correcta": 1,
+              "explicacion": "have + objeto + participio."
+            },
+            {
+              "enunciado": "He told me that he ___ the film before.",
+              "opciones": [
+                "has seen",
+                "had seen",
+                "sees"
+              ],
+              "correcta": 1,
+              "explicacion": "Present perfect → past perfect."
+            },
+            {
+              "enunciado": "It was ___ cold day that we stayed inside.",
+              "opciones": [
+                "so",
+                "such",
+                "such a"
+              ],
+              "correcta": 2,
+              "explicacion": "such a + adjetivo + singular."
+            },
+            {
+              "enunciado": "I won't lend you the money ___ you promise to pay me back.",
+              "opciones": [
+                "unless",
+                "if",
+                "because"
+              ],
+              "correcta": 0,
+              "explicacion": "unless = si no."
+            },
+            {
+              "enunciado": "If she had taken a taxi, she ___ late.",
+              "opciones": [
+                "wouldn't be",
+                "won't be",
+                "wouldn't have been"
+              ],
+              "correcta": 2,
+              "explicacion": "Third conditional."
+            }
+          ]
+        },
+        {
+          "tipo": "reescribir",
+          "titulo": "4. Rewrite the sentences using the word in brackets. Do not change the meaning.",
+          "puntos": 10,
+          "items": [
+            {
+              "original": "Someone stole my bike last night.",
+              "palabra": "WAS",
+              "inicio": "My bike",
+              "respuesta": "was stolen last night",
+              "aceptadas": [],
+              "explicacion": "Pasiva en pasado. steal-stole-stolen."
+            },
+            {
+              "original": "\"I'm very tired,\" Ana said.",
+              "palabra": "WAS",
+              "inicio": "Ana said that",
+              "respuesta": "she was very tired",
+              "aceptadas": [],
+              "explicacion": "Reported speech."
+            },
+            {
+              "original": "It's a pity I can't drive.",
+              "palabra": "WISH",
+              "inicio": "I",
+              "respuesta": "wish I could drive",
+              "aceptadas": [],
+              "explicacion": "wish + could."
+            },
+            {
+              "original": "A hairdresser cuts my hair every month.",
+              "palabra": "HAVE",
+              "inicio": "I",
+              "respuesta": "have my hair cut every month",
+              "aceptadas": [
+                "get my hair cut every month"
+              ],
+              "explicacion": "have something done."
+            },
+            {
+              "original": "If you don't leave now, you'll miss the train.",
+              "palabra": "UNLESS",
+              "inicio": "You'll",
+              "respuesta": "miss the train unless you leave now",
+              "aceptadas": [],
+              "explicacion": "unless."
+            }
+          ]
+        },
+        {
+          "tipo": "reported",
+          "titulo": "5. REPORTED SPEECH – Rewrite the sentences in reported speech.",
+          "puntos": 10,
+          "items": [
+            {
+              "original": "\"I live in Córdoba,\" Lucas said.",
+              "inicio": "Lucas said that",
+              "respuesta": "he lived in Córdoba",
+              "aceptadas": [
+                "he lived in Cordoba"
+              ],
+              "explicacion": ""
+            },
+            {
+              "original": "\"We are watching a film,\" they said.",
+              "inicio": "They said that",
+              "respuesta": "they were watching a film",
+              "aceptadas": [],
+              "explicacion": ""
+            },
+            {
+              "original": "\"I have lost my keys,\" Sofía told me.",
+              "inicio": "Sofía told me that",
+              "respuesta": "she had lost her keys",
+              "aceptadas": [],
+              "explicacion": ""
+            },
+            {
+              "original": "\"I bought a new phone yesterday,\" he said.",
+              "inicio": "He said that",
+              "respuesta": "he had bought a new phone the day before",
+              "aceptadas": [
+                "he had bought a new phone the previous day"
+              ],
+              "explicacion": ""
+            },
+            {
+              "original": "\"I will help you tomorrow,\" my friend said.",
+              "inicio": "My friend said that",
+              "respuesta": "he would help me the next day",
+              "aceptadas": [
+                "she would help me the next day",
+                "he would help me the following day",
+                "she would help me the following day"
+              ],
+              "explicacion": ""
+            },
+            {
+              "original": "\"Where do you work?\" she asked me.",
+              "inicio": "She asked me",
+              "respuesta": "where I worked",
+              "aceptadas": [],
+              "explicacion": ""
+            },
+            {
+              "original": "\"Are you hungry?\" mum asked me.",
+              "inicio": "Mum asked me",
+              "respuesta": "if I was hungry",
+              "aceptadas": [
+                "whether I was hungry"
+              ],
+              "explicacion": ""
+            },
+            {
+              "original": "\"Can you open the window?\" the teacher asked me.",
+              "inicio": "The teacher asked me",
+              "respuesta": "if I could open the window",
+              "aceptadas": [
+                "whether I could open the window",
+                "to open the window"
+              ],
+              "explicacion": ""
+            },
+            {
+              "original": "\"Don't use your phones in class!\" the teacher told us.",
+              "inicio": "The teacher told us",
+              "respuesta": "not to use our phones in class",
+              "aceptadas": [],
+              "explicacion": ""
+            },
+            {
+              "original": "\"Let's go to the beach,\" Martín said.",
+              "inicio": "Martín suggested",
+              "respuesta": "going to the beach",
+              "aceptadas": [],
+              "explicacion": ""
+            }
+          ]
+        },
+        {
+          "tipo": "writing",
+          "titulo": "6. Choose ONE of the following topics and write a text of 150–180 words.",
+          "puntos": 10,
+          "palabras_min": 150,
+          "palabras_max": 180,
+          "recordar": [
+            "Organise your ideas into paragraphs.",
+            "Use different verb tenses.",
+            "Include appropriate connectors (although, however, because, therefore, etc.).",
+            "Check your grammar, spelling and punctuation."
+          ],
+          "opciones": [
+            {
+              "titulo": "Option A – Learning English",
+              "consigna": "Write an article about why learning English is important today. Include:",
+              "incluir": [
+                "How you have learned English (school, courses, films, music…).",
+                "Advantages of speaking English for work and travel.",
+                "Difficulties people have when they learn a language.",
+                "Your plans for the future and your personal opinion."
+              ]
+            },
+            {
+              "titulo": "Option B – A trip I will never forget",
+              "consigna": "Write a personal narrative about a trip or an experience you will never forget. Include:",
+              "incluir": [
+                "When and where it happened.",
+                "What you were doing when something important happened.",
+                "What happened and how you felt.",
+                "What you learned from the experience."
+              ]
+            }
+          ],
+          "modelo": "I have studied English since I was at school, but I have learned a lot more from films, music and the internet. Today, English is the language of work, travel and technology.\n\nThere are many advantages. For example, if you speak English, you can work for companies from other countries and earn more money. It is also very useful when you travel, because you can talk to people everywhere. I also watch series in English every night, which helps me a lot.\n\nHowever, learning a language is not easy. Many people are afraid of making mistakes, and they don't practise speaking. Although grammar can be difficult, the most important thing is to keep practising.\n\nIn the future, I am going to keep studying because I want to work for an international company. In my opinion, English is not just a subject: it is a door to new opportunities. If I had started earlier, I would speak much better now!"
+        },
+        {
+          "tipo": "speaking",
+          "titulo": "SPEAKING – Compare the two pictures (oral, después del práctico).",
+          "imagenes": [
+            "ciudad.svg",
+            "lago.svg"
+          ],
+          "preguntas": [
+            "Describe both pictures: what can you see, and where?",
+            "Imagine the atmosphere: what can you hear? What is the weather like? How would you feel there?",
+            "Speculate: who might these people be? What could they be doing?",
+            "Compare the pictures: what do they have in common? What is the main difference?",
+            "Give your opinion: which one would you prefer? Why?"
+          ],
+          "modelo": "Both pictures show places where people spend their free time, but they are very different. The first picture shows a big city at night. In the background, there are tall buildings, and on the left there is a pizza restaurant. It must be very noisy, and I imagine I could hear cars and people talking. Maybe the people are going out for dinner. In the second picture, I can see a lake at sunset. On the left, there is a small wooden house, and on the right a man is fishing. It looks like a very peaceful place. He seems to be enjoying the sunset. The biggest difference is the atmosphere: while the first picture shows a busy place, the second one shows a calm one. If I had to choose, I would go to the lake because I need to relax. What about you?"
+        }
+      ]
+    },
+    {
+      "id": "examen_3",
+      "titulo": "Modelo 3 – A Year Without Social Media",
+      "origen": "Modelo nuevo, sin preguntas repetidas.",
+      "secciones": [
+        {
+          "tipo": "reading",
+          "titulo": "1. READING – Read the text and complete the activities.",
+          "puntos": 20,
+          "texto_titulo": "A Year Without Social Media",
+          "texto": "Last January, Lucas Moreno, a 19-year-old student from Córdoba, decided to delete all his social media accounts for a year. \"I used to spend about five hours a day on my phone. I was always checking how many likes my photos had got,\" he says.\n\nThe first weeks were very hard. Lucas admits that he felt bored and a bit lonely, because his friends organised most of their plans online. \"Sometimes I didn't know about a party until it had already finished!\" he remembers.\n\nHowever, after a month, things started to change. He has been sleeping much better since he stopped using his phone at night, and he has read more than twenty books this year. He has also taken up the guitar, and next month he is going to play at a small café in his neighbourhood.\n\nHis parents have noticed the difference too. \"He is calmer and he talks to us much more,\" says his mother. \"I wish I had his willpower!\"\n\nNot everything has been positive. Lucas says that the biggest problem has been his studies, because a lot of information from his teachers is shared in WhatsApp groups. \"If my classmates hadn't sent me the important messages by email, I would have missed two exams,\" he explains.\n\nWill he go back to social media in January? \"Probably, but I'm going to use it differently. By the end of next year, I will have learned to control it, and not the other way around.\"",
+          "tf": [
+            {
+              "enunciado": "Lucas used to spend about five hours a day on his phone.",
+              "respuesta": true
+            },
+            {
+              "enunciado": "He felt happy and relaxed during the first weeks.",
+              "respuesta": false
+            },
+            {
+              "enunciado": "He has read more than twenty books this year.",
+              "respuesta": true
+            },
+            {
+              "enunciado": "His mother doesn't see any change in him.",
+              "respuesta": false
+            },
+            {
+              "enunciado": "Lucas will never use social media again.",
+              "respuesta": false
+            }
+          ],
+          "preguntas": [
+            {
+              "pregunta": "Why did Lucas feel lonely at the beginning?",
+              "modelo": "Because his friends organised most of their plans online.",
+              "claves": [
+                "friends",
+                "plans",
+                "online"
+              ]
+            },
+            {
+              "pregunta": "Since when has he been sleeping better?",
+              "modelo": "He has been sleeping better since he stopped using his phone at night.",
+              "claves": [
+                "stopped",
+                "phone",
+                "night"
+              ]
+            },
+            {
+              "pregunta": "What is he going to do next month?",
+              "modelo": "He is going to play the guitar at a small café in his neighbourhood.",
+              "claves": [
+                "play",
+                "café",
+                "guitar"
+              ]
+            },
+            {
+              "pregunta": "Why have his studies been a problem?",
+              "modelo": "Because a lot of information from his teachers is shared in WhatsApp groups.",
+              "claves": [
+                "information",
+                "whatsapp",
+                "teachers"
+              ]
+            },
+            {
+              "pregunta": "How is Lucas going to use social media in the future?",
+              "modelo": "He is going to use it differently. He wants to control it, and not the other way around.",
+              "claves": [
+                "differently",
+                "control"
+              ]
+            }
+          ]
+        },
+        {
+          "tipo": "verbos",
+          "titulo": "2. Complete the sentences with the correct form of the verbs in brackets.",
+          "puntos": 10,
+          "items": [
+            {
+              "enunciado": "My cousin ___ (play) tennis every weekend, but today he ___ (watch) a match on TV.",
+              "blancos": [
+                {
+                  "respuesta": "plays",
+                  "aceptadas": []
+                },
+                {
+                  "respuesta": "is watching",
+                  "aceptadas": [
+                    "'s watching"
+                  ]
+                }
+              ],
+              "explicacion": "Rutina + ahora."
+            },
+            {
+              "enunciado": "We ___ (have) dinner when someone ___ (knock) at the door.",
+              "blancos": [
+                {
+                  "respuesta": "were having",
+                  "aceptadas": []
+                },
+                {
+                  "respuesta": "knocked",
+                  "aceptadas": []
+                }
+              ],
+              "explicacion": "Larga + corta."
+            },
+            {
+              "enunciado": "When I got to the cinema, my friends ___ already ___ (buy) the tickets.",
+              "blancos": [
+                {
+                  "respuesta": "had",
+                  "aceptadas": []
+                },
+                {
+                  "respuesta": "bought",
+                  "aceptadas": []
+                }
+              ],
+              "explicacion": "Past perfect. buy-bought-bought."
+            },
+            {
+              "enunciado": "I ___ (not / see) my grandparents since Christmas.",
+              "blancos": [
+                {
+                  "respuesta": "haven't seen",
+                  "aceptadas": [
+                    "have not seen"
+                  ]
+                }
+              ],
+              "explicacion": "since → present perfect."
+            },
+            {
+              "enunciado": "You look exhausted! ___ you ___ (work) all day?",
+              "blancos": [
+                {
+                  "respuesta": "Have",
+                  "aceptadas": []
+                },
+                {
+                  "respuesta": "been working",
+                  "aceptadas": []
+                }
+              ],
+              "explicacion": "Pregunta en present perfect continuous: Have + sujeto + been + -ing."
+            },
+            {
+              "enunciado": "Don't phone me at 8 tomorrow morning. I ___ (drive) to work.",
+              "blancos": [
+                {
+                  "respuesta": "will be driving",
+                  "aceptadas": [
+                    "'ll be driving"
+                  ]
+                }
+              ],
+              "explicacion": "En progreso a esa hora."
+            },
+            {
+              "enunciado": "By the time you get home, I ___ (cook) dinner.",
+              "blancos": [
+                {
+                  "respuesta": "will have cooked",
+                  "aceptadas": [
+                    "'ll have cooked"
+                  ]
+                }
+              ],
+              "explicacion": "by the time + futuro."
+            },
+            {
+              "enunciado": "My grandmother ___ (use) to make her own bread.",
+              "blancos": [
+                {
+                  "respuesta": "used",
+                  "aceptadas": []
+                }
+              ],
+              "explicacion": "used to."
+            },
+            {
+              "enunciado": "If you ___ (heat) ice, it ___ (melt).",
+              "blancos": [
+                {
+                  "respuesta": "heat",
+                  "aceptadas": []
+                },
+                {
+                  "respuesta": "melts",
+                  "aceptadas": []
+                }
+              ],
+              "explicacion": "Zero conditional."
+            },
+            {
+              "enunciado": "If she ___ (not / miss) the bus, she wouldn't have been late.",
+              "blancos": [
+                {
+                  "respuesta": "hadn't missed",
+                  "aceptadas": [
+                    "had not missed"
+                  ]
+                }
+              ],
+              "explicacion": "Third conditional."
+            }
+          ]
+        },
+        {
+          "tipo": "opcion",
+          "titulo": "3. GRAMMAR IN USE – Choose the correct option.",
+          "puntos": 10,
+          "items": [
+            {
+              "enunciado": "The new library ___ by the mayor last week.",
+              "opciones": [
+                "opened",
+                "was opened",
+                "has opened"
+              ],
+              "correcta": 1,
+              "explicacion": "by + quien lo hizo → pasiva."
+            },
+            {
+              "enunciado": "I wish my brother ___ shouting all the time.",
+              "opciones": [
+                "would stop",
+                "stops",
+                "will stop"
+              ],
+              "correcta": 0,
+              "explicacion": "Criticar a otro → wish + would."
+            },
+            {
+              "enunciado": "That's the restaurant ___ we celebrated my birthday.",
+              "opciones": [
+                "which",
+                "where",
+                "who"
+              ],
+              "correcta": 1,
+              "explicacion": "Lugar donde pasa algo → where."
+            },
+            {
+              "enunciado": "You ___ bring your passport. An ID card is enough.",
+              "opciones": [
+                "mustn't",
+                "don't have to",
+                "can't"
+              ],
+              "correcta": 1,
+              "explicacion": "No es necesario."
+            },
+            {
+              "enunciado": "If I ___ you, I would talk to her.",
+              "opciones": [
+                "am",
+                "were",
+                "will be"
+              ],
+              "correcta": 1,
+              "explicacion": "If I were you."
+            },
+            {
+              "enunciado": "We're having our house ___ next month.",
+              "opciones": [
+                "paint",
+                "painting",
+                "painted"
+              ],
+              "correcta": 2,
+              "explicacion": "have + objeto + participio."
+            },
+            {
+              "enunciado": "He asked me where ___.",
+              "opciones": [
+                "I worked",
+                "did I work",
+                "do I work"
+              ],
+              "correcta": 0,
+              "explicacion": "Pregunta reportada sin invertir."
+            },
+            {
+              "enunciado": "There were ___ many people that we couldn't get in.",
+              "opciones": [
+                "so",
+                "such",
+                "such a"
+              ],
+              "correcta": 0,
+              "explicacion": "so many + plural."
+            },
+            {
+              "enunciado": "She ___ the email. She hasn't answered yet.",
+              "opciones": [
+                "can't have read",
+                "can't read",
+                "mustn't have read"
+              ],
+              "correcta": 0,
+              "explicacion": "Deducción pasada negativa → can't have + participio."
+            },
+            {
+              "enunciado": "Mum told me ___ late.",
+              "opciones": [
+                "not to be",
+                "don't be",
+                "to not being"
+              ],
+              "correcta": 0,
+              "explicacion": "Orden negativa reportada."
+            }
+          ]
+        },
+        {
+          "tipo": "reescribir",
+          "titulo": "4. Rewrite the sentences using the word in brackets. Do not change the meaning.",
+          "puntos": 10,
+          "items": [
+            {
+              "original": "Someone has broken the window.",
+              "palabra": "BEEN",
+              "inicio": "The window",
+              "respuesta": "has been broken",
+              "aceptadas": [],
+              "explicacion": "Pasiva en present perfect."
+            },
+            {
+              "original": "\"I will help you tomorrow,\" Tom told me.",
+              "palabra": "WOULD",
+              "inicio": "Tom told me that",
+              "respuesta": "he would help me the next day",
+              "aceptadas": [
+                "he would help me the following day"
+              ],
+              "explicacion": "will → would; tomorrow → the next day."
+            },
+            {
+              "original": "I'm sorry I didn't study more.",
+              "palabra": "WISH",
+              "inicio": "I",
+              "respuesta": "wish I had studied more",
+              "aceptadas": [
+                "wish I'd studied more"
+              ],
+              "explicacion": "Lamento del pasado → wish + past perfect."
+            },
+            {
+              "original": "A mechanic is fixing my car.",
+              "palabra": "HAVING",
+              "inicio": "I",
+              "respuesta": "am having my car fixed",
+              "aceptadas": [
+                "'m having my car fixed"
+              ],
+              "explicacion": "have something done en present continuous."
+            },
+            {
+              "original": "If you don't take a coat, you'll be cold.",
+              "palabra": "UNLESS",
+              "inicio": "You'll be cold",
+              "respuesta": "unless you take a coat",
+              "aceptadas": [],
+              "explicacion": "unless."
+            }
+          ]
+        },
+        {
+          "tipo": "reported",
+          "titulo": "5. REPORTED SPEECH – Rewrite the sentences in reported speech.",
+          "puntos": 10,
+          "items": [
+            {
+              "original": "\"I live near the station,\" Marta said.",
+              "inicio": "Marta said that",
+              "respuesta": "she lived near the station",
+              "aceptadas": [],
+              "explicacion": ""
+            },
+            {
+              "original": "\"Did you enjoy the film?\" my friend asked me.",
+              "inicio": "My friend asked me",
+              "respuesta": "if I had enjoyed the film",
+              "aceptadas": [
+                "whether I had enjoyed the film",
+                "if I enjoyed the film"
+              ],
+              "explicacion": ""
+            },
+            {
+              "original": "\"What are you reading?\" she asked me.",
+              "inicio": "She asked me",
+              "respuesta": "what I was reading",
+              "aceptadas": [],
+              "explicacion": ""
+            },
+            {
+              "original": "\"Close the door, please,\" the teacher said to me.",
+              "inicio": "The teacher asked me",
+              "respuesta": "to close the door",
+              "aceptadas": [],
+              "explicacion": ""
+            },
+            {
+              "original": "\"Let's go for a walk,\" Juan said.",
+              "inicio": "Juan suggested",
+              "respuesta": "going for a walk",
+              "aceptadas": [],
+              "explicacion": ""
+            }
+          ]
+        },
+        {
+          "tipo": "writing",
+          "titulo": "6. Choose ONE of the following topics and write a text of 150–180 words.",
+          "puntos": 10,
+          "palabras_min": 150,
+          "palabras_max": 180,
+          "recordar": [
+            "Organise your ideas into paragraphs.",
+            "Use different verb tenses.",
+            "Include appropriate connectors (although, however, because, therefore, etc.).",
+            "Check your grammar, spelling and punctuation."
+          ],
+          "opciones": [
+            {
+              "titulo": "Option A – Social media: good or bad?",
+              "consigna": "Write an article about the role of social media in young people's lives. Include:",
+              "incluir": [
+                "How social media has changed the way we communicate.",
+                "Advantages and disadvantages of social media.",
+                "How you think people will use it in the future.",
+                "Your personal opinion."
+              ]
+            },
+            {
+              "titulo": "Option B – A day that didn't go as planned",
+              "consigna": "Write a personal narrative about a day when things didn't go as you had planned. Include:",
+              "incluir": [
+                "When and where it happened.",
+                "What you were doing when things started to go wrong.",
+                "What happened and how you felt.",
+                "What you would do differently now."
+              ]
+            }
+          ],
+          "modelo": "Social media has completely changed the way we communicate. Ten years ago, people used to call each other, but now we send messages, photos and videos every minute.\n\nThere are some clear advantages. For example, we can stay in touch with friends who live in other countries, and small businesses can sell their products online. However, there are also serious disadvantages. Many young people spend too many hours on their phones, and they compare their lives with the perfect photos they see.\n\nIn the future, I think social media will be even more important, because more people will be working and studying online. By 2030, we will probably have new apps that don't exist today.\n\nIn my opinion, social media is not bad, but we have to use it carefully. If I could give one piece of advice, I would say: put your phone away at night. I wish I had done it earlier!"
+        },
+        {
+          "tipo": "speaking",
+          "titulo": "SPEAKING – Compare the two pictures (oral, después del práctico).",
+          "imagenes": [
+            "biblioteca.svg",
+            "recital.svg"
+          ],
+          "preguntas": [
+            "Describe both pictures: what can you see, and where?",
+            "Imagine the atmosphere: what can you hear? What is the weather like? How would you feel there?",
+            "Speculate: who might these people be? What could they be doing?",
+            "Compare the pictures: what do they have in common? What is the main difference?",
+            "Give your opinion: which one would you prefer? Why?"
+          ],
+          "modelo": "In both pictures, we can see young people, but they are doing very different things. In the first picture, there are two students in a library. On the left, there are shelves full of books, and in the middle the students are sitting at a table. It must be very quiet, and they seem to be very concentrated. They might be preparing for an exam. The second picture shows a concert at night. At the top, there are coloured lights, and in the foreground there is a big crowd. It must be extremely noisy, and the atmosphere looks exciting. The people could be fans of the band. The main difference is that one picture is about studying and the other one is about free time. Personally, I would prefer the concert because I love live music. However, studying is important too. What do you think?"
+        }
+      ]
+    },
+    {
+      "id": "examen_4",
+      "titulo": "Modelo 4 – Volunteering with Turtles",
+      "origen": "Modelo nuevo, sin preguntas repetidas.",
+      "secciones": [
+        {
+          "tipo": "reading",
+          "titulo": "1. READING – Read the text and complete the activities.",
+          "puntos": 20,
+          "texto_titulo": "Volunteering with Turtles",
+          "texto": "Two years ago, Paula Giménez, a 23-year-old biology student from Mendoza, spent three months as a volunteer on a turtle conservation project in Costa Rica. \"I had always wanted to work with animals, but I had never travelled alone,\" she says.\n\nEvery night, the volunteers walked along the beach looking for turtles. When a turtle laid its eggs, the eggs were carefully collected and taken to a safe place, where they were protected until the baby turtles were born. \"It was hard work. We would walk for six hours every night, and we couldn't use torches because the light frightens the turtles,\" Paula explains.\n\nThe volunteers lived in a small house near the beach, which had no internet and no hot water. \"At first I wasn't used to living without my phone, but after a week I didn't miss it at all,\" she says. She also learned to cook for twenty people and made friends from eight different countries.\n\nPaula says that the experience changed her plans. \"If I hadn't gone to Costa Rica, I wouldn't have decided to study marine biology.\" Since she came back, she has been working part-time at an aquarium, and next year she is going to apply for a master's degree in Australia.\n\nHer advice is clear: \"Don't wait for the perfect moment. If you want to do something, do it now. By the time you are thirty, you will have forgotten your fears, but not your experiences.\"",
+          "tf": [
+            {
+              "enunciado": "Paula had travelled alone many times before.",
+              "respuesta": false
+            },
+            {
+              "enunciado": "The volunteers used torches to find the turtles.",
+              "respuesta": false
+            },
+            {
+              "enunciado": "The house where they lived had no internet.",
+              "respuesta": true
+            },
+            {
+              "enunciado": "She made friends from different countries.",
+              "respuesta": true
+            },
+            {
+              "enunciado": "Paula works full-time at an aquarium now.",
+              "respuesta": false
+            }
+          ],
+          "preguntas": [
+            {
+              "pregunta": "What happened to the turtles' eggs?",
+              "modelo": "They were carefully collected and taken to a safe place, where they were protected until the baby turtles were born.",
+              "claves": [
+                "collected",
+                "safe place",
+                "protected"
+              ]
+            },
+            {
+              "pregunta": "Why couldn't the volunteers use torches?",
+              "modelo": "Because the light frightens the turtles.",
+              "claves": [
+                "light",
+                "frightens"
+              ]
+            },
+            {
+              "pregunta": "How did Paula feel about living without her phone?",
+              "modelo": "At first she wasn't used to it, but after a week she didn't miss it at all.",
+              "claves": [
+                "used to",
+                "miss"
+              ]
+            },
+            {
+              "pregunta": "How did the experience change her plans?",
+              "modelo": "She decided to study marine biology.",
+              "claves": [
+                "marine biology"
+              ]
+            },
+            {
+              "pregunta": "What is she going to do next year?",
+              "modelo": "She is going to apply for a master's degree in Australia.",
+              "claves": [
+                "master",
+                "australia"
+              ]
+            }
+          ]
+        },
+        {
+          "tipo": "verbos",
+          "titulo": "2. Complete the sentences with the correct form of the verbs in brackets.",
+          "puntos": 10,
+          "items": [
+            {
+              "enunciado": "Look! The children ___ (build) a sandcastle.",
+              "blancos": [
+                {
+                  "respuesta": "are building",
+                  "aceptadas": [
+                    "'re building"
+                  ]
+                }
+              ],
+              "explicacion": "Look! → pasa ahora."
+            },
+            {
+              "enunciado": "I ___ (walk) home when I ___ (see) the accident.",
+              "blancos": [
+                {
+                  "respuesta": "was walking",
+                  "aceptadas": []
+                },
+                {
+                  "respuesta": "saw",
+                  "aceptadas": []
+                }
+              ],
+              "explicacion": "Larga + corta. see-saw-seen."
+            },
+            {
+              "enunciado": "She was nervous because she ___ never ___ (fly) before.",
+              "blancos": [
+                {
+                  "respuesta": "had",
+                  "aceptadas": []
+                },
+                {
+                  "respuesta": "flown",
+                  "aceptadas": []
+                }
+              ],
+              "explicacion": "Past perfect: had + participio. fly-flew-flown."
+            },
+            {
+              "enunciado": "We ___ (be) friends for more than ten years.",
+              "blancos": [
+                {
+                  "respuesta": "have been",
+                  "aceptadas": [
+                    "'ve been"
+                  ]
+                }
+              ],
+              "explicacion": "for + sigue → present perfect (be es state verb)."
+            },
+            {
+              "enunciado": "It ___ (snow) since this morning and the roads are closed.",
+              "blancos": [
+                {
+                  "respuesta": "has been snowing",
+                  "aceptadas": [
+                    "'s been snowing"
+                  ]
+                }
+              ],
+              "explicacion": "since + duración → present perfect continuous."
+            },
+            {
+              "enunciado": "At midnight tonight, I ___ (sleep). Don't call me!",
+              "blancos": [
+                {
+                  "respuesta": "will be sleeping",
+                  "aceptadas": [
+                    "'ll be sleeping"
+                  ]
+                }
+              ],
+              "explicacion": "En progreso a esa hora."
+            },
+            {
+              "enunciado": "By next June, they ___ (finish) the new bridge.",
+              "blancos": [
+                {
+                  "respuesta": "will have finished",
+                  "aceptadas": [
+                    "'ll have finished"
+                  ]
+                }
+              ],
+              "explicacion": "by + futuro."
+            },
+            {
+              "enunciado": "My parents ___ (not / use) to let me go out at night.",
+              "blancos": [
+                {
+                  "respuesta": "didn't use",
+                  "aceptadas": [
+                    "did not use"
+                  ]
+                }
+              ],
+              "explicacion": "Negativo de used to: didn't use to."
+            },
+            {
+              "enunciado": "If it ___ (be) sunny tomorrow, we ___ (go) to the beach.",
+              "blancos": [
+                {
+                  "respuesta": "is",
+                  "aceptadas": [
+                    "'s"
+                  ]
+                },
+                {
+                  "respuesta": "will go",
+                  "aceptadas": [
+                    "'ll go"
+                  ]
+                }
+              ],
+              "explicacion": "First conditional."
+            },
+            {
+              "enunciado": "If I ___ (know) the answer, I would tell you.",
+              "blancos": [
+                {
+                  "respuesta": "knew",
+                  "aceptadas": []
+                }
+              ],
+              "explicacion": "Second conditional. know-knew-known."
+            }
+          ]
+        },
+        {
+          "tipo": "opcion",
+          "titulo": "3. GRAMMAR IN USE – Choose the correct option.",
+          "puntos": 10,
+          "items": [
+            {
+              "enunciado": "Paper ___ from trees.",
+              "opciones": [
+                "makes",
+                "is made",
+                "is making"
+              ],
+              "correcta": 1,
+              "explicacion": "Pasiva en presente."
+            },
+            {
+              "enunciado": "If only I ___ more time to study!",
+              "opciones": [
+                "have",
+                "had",
+                "will have"
+              ],
+              "correcta": 1,
+              "explicacion": "If only + past."
+            },
+            {
+              "enunciado": "My uncle, ___ lives in Spain, is a chef.",
+              "opciones": [
+                "that",
+                "who",
+                "which"
+              ],
+              "correcta": 1,
+              "explicacion": "Non-defining con persona → who."
+            },
+            {
+              "enunciado": "You ___ cheat in the exam. It's forbidden.",
+              "opciones": [
+                "mustn't",
+                "don't have to",
+                "ought to"
+              ],
+              "correcta": 0,
+              "explicacion": "Prohibido → mustn't."
+            },
+            {
+              "enunciado": "You ___ take an umbrella. It's going to rain.",
+              "opciones": [
+                "had better",
+                "had better to",
+                "better to"
+              ],
+              "correcta": 0,
+              "explicacion": "had better + verbo base."
+            },
+            {
+              "enunciado": "I had my eyes ___ last week.",
+              "opciones": [
+                "test",
+                "tested",
+                "testing"
+              ],
+              "correcta": 1,
+              "explicacion": "have + objeto + participio."
+            },
+            {
+              "enunciado": "She told me that she ___ the film the day before.",
+              "opciones": [
+                "saw",
+                "has seen",
+                "had seen"
+              ],
+              "correcta": 2,
+              "explicacion": "Past simple → past perfect."
+            },
+            {
+              "enunciado": "It was ___ a good concert that we stayed until the end.",
+              "opciones": [
+                "so",
+                "such",
+                "such an"
+              ],
+              "correcta": 1,
+              "explicacion": "such a + adjetivo + singular: ya está la a."
+            },
+            {
+              "enunciado": "She isn't answering. She ___ be asleep.",
+              "opciones": [
+                "must",
+                "mustn't",
+                "can"
+              ],
+              "correcta": 0,
+              "explicacion": "90 % seguro → must."
+            },
+            {
+              "enunciado": "If we had left earlier, we ___ the train.",
+              "opciones": [
+                "wouldn't miss",
+                "wouldn't have missed",
+                "didn't miss"
+              ],
+              "correcta": 1,
+              "explicacion": "Third conditional."
+            }
+          ]
+        },
+        {
+          "tipo": "reescribir",
+          "titulo": "4. Rewrite the sentences using the word in brackets. Do not change the meaning.",
+          "puntos": 10,
+          "items": [
+            {
+              "original": "They grow coffee in Colombia.",
+              "palabra": "IS",
+              "inicio": "Coffee",
+              "respuesta": "is grown in Colombia",
+              "aceptadas": [],
+              "explicacion": "Pasiva en presente."
+            },
+            {
+              "original": "\"Do you speak English?\" the tourist asked me.",
+              "palabra": "IF",
+              "inicio": "The tourist asked me",
+              "respuesta": "if I spoke English",
+              "aceptadas": [
+                "whether I spoke English"
+              ],
+              "explicacion": "Sí/no → if + pasado."
+            },
+            {
+              "original": "I regret not saving money.",
+              "palabra": "WISH",
+              "inicio": "I",
+              "respuesta": "wish I had saved money",
+              "aceptadas": [
+                "wish I'd saved money"
+              ],
+              "explicacion": "Lamento del pasado."
+            },
+            {
+              "original": "A painter decorated our living room.",
+              "palabra": "HAD",
+              "inicio": "We",
+              "respuesta": "had our living room decorated",
+              "aceptadas": [],
+              "explicacion": "have something done en pasado."
+            },
+            {
+              "original": "I didn't know about the party, so I didn't go.",
+              "palabra": "IF",
+              "inicio": "If I",
+              "respuesta": "had known about the party, I would have gone",
+              "aceptadas": [
+                "had known about the party, I'd have gone"
+              ],
+              "explicacion": "Third conditional."
+            }
+          ]
+        },
+        {
+          "tipo": "reported",
+          "titulo": "5. REPORTED SPEECH – Rewrite the sentences in reported speech.",
+          "puntos": 10,
+          "items": [
+            {
+              "original": "\"I am tired of studying,\" Lucía said.",
+              "inicio": "Lucía said that",
+              "respuesta": "she was tired of studying",
+              "aceptadas": [],
+              "explicacion": ""
+            },
+            {
+              "original": "\"We have finished the project,\" they told the teacher.",
+              "inicio": "They told the teacher that",
+              "respuesta": "they had finished the project",
+              "aceptadas": [],
+              "explicacion": ""
+            },
+            {
+              "original": "\"Where did you buy that jacket?\" Sam asked me.",
+              "inicio": "Sam asked me",
+              "respuesta": "where I had bought that jacket",
+              "aceptadas": [
+                "where I bought that jacket"
+              ],
+              "explicacion": ""
+            },
+            {
+              "original": "\"Don't forget your keys,\" Dad told me.",
+              "inicio": "Dad told me",
+              "respuesta": "not to forget my keys",
+              "aceptadas": [],
+              "explicacion": ""
+            },
+            {
+              "original": "\"Why don't we visit the museum?\" Clara said.",
+              "inicio": "Clara suggested",
+              "respuesta": "visiting the museum",
+              "aceptadas": [],
+              "explicacion": ""
+            }
+          ]
+        },
+        {
+          "tipo": "writing",
+          "titulo": "6. Choose ONE of the following topics and write a text of 150–180 words.",
+          "puntos": 10,
+          "palabras_min": 150,
+          "palabras_max": 180,
+          "recordar": [
+            "Organise your ideas into paragraphs.",
+            "Use different verb tenses.",
+            "Include appropriate connectors (although, however, because, therefore, etc.).",
+            "Check your grammar, spelling and punctuation."
+          ],
+          "opciones": [
+            {
+              "titulo": "Option A – Why young people should volunteer",
+              "consigna": "Write an article about volunteering. Include:",
+              "incluir": [
+                "What volunteering is and why people do it.",
+                "Advantages and disadvantages of volunteering.",
+                "A volunteering project you would like to join in the future.",
+                "Your personal opinion."
+              ]
+            },
+            {
+              "titulo": "Option B – An important decision",
+              "consigna": "Write a personal narrative about an important decision you made. Include:",
+              "incluir": [
+                "When it happened and what you were doing at that time.",
+                "What you decided and why.",
+                "How you felt.",
+                "What would have happened if you had decided differently."
+              ]
+            }
+          ],
+          "modelo": "Volunteering means working for free to help other people, animals or the environment. Many young people do it because they want to make a difference and learn new things.\n\nThere are many advantages. For example, volunteers meet people from different countries and they often improve their English. They also learn to work in a team. However, there are some disadvantages too. Some projects are expensive, because you have to pay for the flight, and the work can be very hard.\n\nIn the future, I would like to join a project to protect the environment, maybe in the south of Argentina. I have never done anything like that, but I think it would be an amazing experience.\n\nIn my opinion, every young person should try volunteering at least once. If more people volunteered, the world would be a better place. Although it isn't easy, it is worth it. Personally, I can't wait to try it."
+        },
+        {
+          "tipo": "speaking",
+          "titulo": "SPEAKING – Compare the two pictures (oral, después del práctico).",
+          "imagenes": [
+            "montana.svg",
+            "ciudad.svg"
+          ],
+          "preguntas": [
+            "Describe both pictures: what can you see, and where?",
+            "Imagine the atmosphere: what can you hear? What is the weather like? How would you feel there?",
+            "Speculate: who might these people be? What could they be doing?",
+            "Compare the pictures: what do they have in common? What is the main difference?",
+            "Give your opinion: which one would you prefer? Why?"
+          ],
+          "modelo": "Both pictures show places where people spend their free time, but they are completely different. In the first picture, I can see a snowy mountain. In the middle, a man is skiing, and on the right there is a small wooden house. In the second picture, there is a big city at night, with tall buildings in the background and some cars in the foreground. The mountain must be very cold and quiet, while the city must be noisy and full of lights. The man might be on holiday, and the people in the city could be going out for dinner. The main difference is the atmosphere: unlike the first picture, the second one looks busy and stressful. If I had to choose, I would go to the mountain, because I love nature. However, the city is better if you want to go out with friends. Which one would you prefer?"
+        }
+      ]
+    }
+  ]
+}

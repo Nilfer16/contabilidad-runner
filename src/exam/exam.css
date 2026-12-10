@@ -1,0 +1,88 @@
+.ex-card { display: block; width: 100%; text-align: left; background: #fff; color: var(--ink); border-radius: 16px; padding: 13px 14px; margin-top: 10px; box-shadow: 0 4px 0 rgba(0,0,0,.25); }
+.ex-card b { display: block; font-size: 17px; }
+.ex-card span, .ex-card em { display: block; font-size: 15px; color: var(--muted); margin-top: 3px; }
+.ex-card em { color: #b35c00; font-style: normal; font-weight: 700; }
+.ex-attempt { background: rgba(255,255,255,.09); border-radius: 12px; padding: 10px 12px; margin-top: 8px; }
+.ex-attempt b, .ex-attempt span, .ex-attempt strong { display: block; }
+.ex-attempt span { font-size: 14px; color: #b9c7d0; margin: 3px 0; }
+
+/* fondo opaco: la hoja tiene que leerse bien */
+#exam, #examlist { background: #0b1720; }
+
+.ex-timer { display: flex; align-items: center; gap: 8px; margin-left: auto; }
+.ex-timer b { font-size: 20px; font-variant-numeric: tabular-nums; min-width: 52px; text-align: right; }
+.ex-timer button { font-size: 15px; font-weight: 800; padding: 9px 12px; border-radius: 12px; background: rgba(255,255,255,.14); color: #fff; }
+.ex-timer.big { margin: 10px 0; }
+.ex-timer.big button { background: #14213d; }
+
+.ex-scores { background: rgba(255,255,255,.1); border-radius: 14px; padding: 10px 14px; margin: 10px 0; }
+.ex-row { display: flex; justify-content: space-between; gap: 10px; padding: 3px 0; font-size: 16px; }
+.ex-total { font-size: 19px; font-weight: 900; color: var(--acc); margin-top: 6px; }
+.ex-pending { font-size: 14px; color: #ffd23f; margin-top: 4px; }
+
+/* hoja blanca (también en tema oscuro) */
+.paper { background: #fff; color: #111; border-radius: 6px; padding: 18px 14px; margin: 10px -8px; box-shadow: 0 8px 26px rgba(0,0,0,.45); color-scheme: light; -webkit-user-select: text; user-select: text; }
+.ex-head { font-weight: 900; text-align: center; font-size: 17px; border-bottom: 2px solid #111; padding-bottom: 8px; }
+.ex-sub { text-align: center; font-size: 14px; color: #555; margin-top: 6px; }
+.ex-who { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; margin-top: 12px; font-weight: 700; }
+.ex-who label { flex: 1; display: flex; align-items: center; gap: 6px; min-width: 180px; }
+.paper input, .paper textarea { font-family: inherit; color: #111; background: #fff; -webkit-user-select: text; user-select: text; }
+.ex-name { flex: 1; min-width: 0; border: 0; border-bottom: 1.5px solid #666; font-size: 17px; padding: 2px 4px; }
+.paper h3 { color: #111; font-size: 17px; margin: 26px 0 4px; line-height: 1.3; }
+.paper h4 { font-size: 16px; margin: 18px 0 6px; }
+.ex-points { font-size: 14px; color: #555; }
+.ex-note { font-size: 14px; color: #8a4b00; margin: 8px 0; }
+.ex-item { margin-top: 14px; }
+.ex-item p { margin: 0 0 6px; line-height: 1.45; }
+
+.ex-text { position: sticky; top: 0; z-index: 2; background: #f4f6f8; border: 1.5px solid #c8d0d8; border-radius: 10px; margin: 8px 0; padding: 0 10px; }
+.ex-text summary { font-weight: 800; padding: 9px 0; cursor: pointer; }
+.ex-textbody { max-height: 28vh; overflow-y: auto; touch-action: pan-y; font-size: 15px; line-height: 1.5; padding-bottom: 8px; }
+.ex-textbody p { margin: 0 0 8px; }
+/* al escribir, el texto deja de quedar fijo para no tapar el cuadro con el teclado abierto */
+.ex-reading:has(textarea:focus) .ex-text { position: static; }
+
+.ex-tf, .ex-self { display: flex; gap: 6px; flex-wrap: wrap; }
+.ex-tf button, .ex-self button, .ex-options button { font-size: 16px; font-weight: 700; background: #fff; color: #111; border: 1.5px solid #98a4ae; border-radius: 10px; padding: 9px 12px; }
+.ex-tf button { min-width: 56px; }
+.ex-self button { min-width: 48px; }
+.ex-options { display: flex; flex-direction: column; gap: 6px; }
+.ex-options button { text-align: left; }
+.paper button.on { background: #14213d; color: #fff; border-color: #14213d; }
+.paper button:disabled { opacity: 1; cursor: default; }
+.paper button:disabled:not(.on) { color: #666; border-color: #d3d9de; }
+
+.ex-area { width: 100%; border: 1.5px solid #98a4ae; border-radius: 8px; padding: 8px 10px; font-size: 16px; line-height: 1.45; resize: vertical; }
+.ex-essay { margin-top: 6px; touch-action: pan-y; }
+.ex-blanks { line-height: 2.3 !important; }
+.ex-blank { width: 8.5em; max-width: 100%; border: 0; border-bottom: 1.5px solid #333; font-size: 16px; font-weight: 700; padding: 2px 4px; margin: 0 2px; border-radius: 0; text-align: center; }
+.ex-word { display: inline-block; margin-left: 6px; border: 1.5px solid #111; border-radius: 6px; padding: 0 7px; font-size: 14px; }
+.ex-rewrite { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px; }
+.ex-start { font-weight: 800; }
+.ex-line { flex: 1; min-width: 170px; border: 0; border-bottom: 1.5px solid #333; font-size: 16px; font-weight: 600; padding: 2px 4px; resize: none; field-sizing: content; border-radius: 0; }
+.paper .ex-blank.ok, .paper .ex-line.ok { background: #dcfbe8; border-bottom-color: #0a9a45; }
+.paper .ex-blank.bad, .paper .ex-line.bad { background: #ffe8ea; border-bottom-color: #d32f3f; }
+
+.ex-fix { margin-top: 8px; border-radius: 10px; padding: 8px 10px; font-size: 15px; }
+.ex-fix.ok { background: #e6faee; }
+.ex-fix.bad { background: #ffeef0; }
+.ex-mark { font-weight: 900; }
+.ex-fix.ok .ex-mark { color: #08793a; }
+.ex-fix.bad .ex-mark { color: #b3202f; }
+.ex-fix small, .ex-model small, .ex-mine small { color: #555; font-weight: 800; }
+.ex-model small, .ex-mine small { display: block; }
+.ex-exp { margin-top: 4px; color: #333; }
+.ex-mine { border: 1.5px solid #c8d0d8; border-radius: 10px; padding: 8px 10px; font-size: 15px; }
+.ex-mine mark { background: #b6f3cd; color: #05461f; font-weight: 800; }
+.ex-keys { font-size: 13px; color: #555; margin-top: 4px; white-space: pre-wrap; }
+.ex-model { background: #f1f4f7; border-radius: 10px; padding: 8px 10px; margin: 8px 0; font-size: 15px; line-height: 1.5; }
+.ex-model p { margin: 6px 0; }
+.ex-rubric { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 6px 0; font-size: 15px; }
+.ex-count { font-size: 14px; font-weight: 800; color: #8a4b00; margin-top: 4px; }
+.ex-count.ok { color: #08793a; }
+.ex-checks { margin-top: 10px; font-size: 15px; }
+.ex-checks ul { margin: 4px 0 10px; padding-left: 20px; }
+.ex-check { display: flex; gap: 8px; align-items: flex-start; padding: 5px 0; }
+.ex-check input { width: 20px; height: 20px; flex: none; margin: 0; }
+.ex-reveal summary { font-weight: 800; cursor: pointer; padding: 8px 0; color: #14407a; }
+.ex-speaking h3 { border-top: 2px dashed #999; padding-top: 14px; }

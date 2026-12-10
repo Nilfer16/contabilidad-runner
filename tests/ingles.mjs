@@ -55,7 +55,7 @@ const porUnidad = await page.evaluate(() => {
 });
 const total = Object.values(porUnidad).reduce((a, b) => a + b, 0);
 console.log('   preguntas por unidad:', JSON.stringify(porUnidad), '→ total', total);
-ok(total === 206 && Object.keys(porUnidad).length === 10, '206 preguntas, 10 unidades');
+ok(total === 315 && Object.keys(porUnidad).length === 10, '315 preguntas, 10 unidades');
 ok((await page.textContent('#subjExam-ingles')).includes('Faltan'), `cuenta regresiva de Inglés: ${await page.textContent('#subjExam-ingles')}`);
 
 await page.click('[data-subj="ingles"]');
@@ -116,8 +116,8 @@ const cats = await page.evaluate(() => window.__pg.CATS.map((c) => c.name));
 ok(cats.length === 6, 'ruleta de Inglés: ' + cats.join(' · '));
 const porCat = await page.evaluate(() => Object.fromEntries(window.__pg.CATS.map((c) => [c.id, window.__pg.BANK.filter((i) => i.cat === c.id).length])));
 console.log('   ítems por categoría:', JSON.stringify(porCat));
-ok(porCat.tenses + porCat.modals + porCat.passive + porCat.clauses === 206, 'las 206 entran en una categoría de tema');
-ok(porCat.rewrite === 17 && porCat.mistake === 25, 'Paraphrasing = 17 (transformar), Find the mistake = 25 (error + ordenar)');
+ok(porCat.tenses + porCat.modals + porCat.passive + porCat.clauses === 315, 'las 315 entran en una categoría de tema');
+ok(porCat.rewrite === 126 && porCat.mistake === 25, 'Paraphrasing = 126 (transformar), Find the mistake = 25 (error + ordenar)');
 const run = await page.evaluate(() => {
   const h = []; let max = 1, r = 1;
   for (let i = 0; i < 5000; i++) { const c = window.__pg.nextCat(h); h.push(c); if (i && c === h[i - 1]) { r++; max = Math.max(max, r); } else r = 1; }
@@ -154,7 +154,7 @@ const written = await page.evaluate(() => {
   }
   return res;
 });
-ok(written.n === 70 && !written.bad.length, `las ${written.n} de escribir se corrigen bien (mayúsculas y espacios de más) ${written.bad.join(',')}`);
+ok(written.n === 179 && !written.bad.length, `las ${written.n} de escribir se corrigen bien (mayúsculas y espacios de más) ${written.bad.join(',')}`);
 ok(await write(10, 'doesn’t work'), 'apóstrofe del celular (’) vale');
 ok(!(await write(30, 'leaved')), '"leaved" es error');
 ok((await page.locator('.en-compare .wrow').count()) === 2, 'al errar: mi respuesta y la correcta lado a lado');
@@ -181,7 +181,7 @@ const temas = await page.evaluate(() => [...document.querySelectorAll('#themeBar
 const unidades = await page.locator('#modBars .row').count();
 ok(unidades === 10 && temas.length === 33, `estadísticas: ${unidades} unidades y ${temas.length} temas`);
 const pcts = temas.filter((t) => t !== 'sin jugar').map((t) => parseInt(t, 10));
-ok(pcts.every((p, i) => !i || pcts[i - 1] <= p) && temas.indexOf('sin jugar') === pcts.length, 'temas ordenados de peor a mejor (sin jugar al final)');
+ok(pcts.every((p, i) => !i || pcts[i - 1] <= p) && temas.every((t, i) => (t === 'sin jugar') === (i >= pcts.length)), 'temas ordenados de peor a mejor (sin jugar al final)');
 await page.locator('#themeSec').scrollIntoViewIfNeeded();
 await page.screenshot({ path: out('10-estadisticas') });
 const tema = await page.getAttribute('#themeBars .practice >> nth=0', 'data-tema');
@@ -215,12 +215,12 @@ ok(overflow, 'sin scroll horizontal a 390 px');
 await page.reload();
 await page.waitForFunction(() => navigator.serviceWorker && navigator.serviceWorker.controller, null, { timeout: 15000 });
 const cacheKeys = await page.evaluate(() => caches.keys());
-ok(cacheKeys.includes('conta-runner-v3'), 'caché nueva: ' + cacheKeys.join(','));
+ok(cacheKeys.includes('conta-runner-v4'), 'caché nueva: ' + cacheKeys.join(','));
 offline = true;
 await ctx.setOffline(true);
 await page.reload();
 await page.waitForTimeout(1500);
-ok((await page.isVisible('#subjects')) && (await page.evaluate(() => window.__subjects.ingles.all.length)) === 206, 'sin conexión: la app abre con las 206 de Inglés');
+ok((await page.isVisible('#subjects')) && (await page.evaluate(() => window.__subjects.ingles.all.length)) === 315, 'sin conexión: la app abre con las 315 de Inglés');
 for (const s of ['conta', 'ingles']) {
   await page.click(`[data-subj="${s}"]`);
   await page.click('#goPg');

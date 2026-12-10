@@ -1,6 +1,10 @@
 import bank from './data/preguntas_contabilidad.json';
-import english from './data/preguntas_ingles.json';
-import { ctx, sub, needsReview } from './storage.js';
+import englishBase from './data/preguntas_ingles.json';
+import englishExtra from './data/preguntas_ingles_extra.json';
+import { ctx, store, needsReview, deckOf } from './storage.js';
+import { drawFromDeck, deckLeft, deckKey } from './deck.js';
+
+const english = [...englishBase, ...englishExtra];
 
 // ---------- Contabilidad ----------
 export const ALL = bank.preguntas;
@@ -59,7 +63,7 @@ export const SUBJECTS = {
     all: EN, runner: EN, byId: new Map(EN.map((q) => [q.id, q])),
     groups: UNIDADES, group: 'Unit', groupsPlural: 'unidades',
     modes: EN_MODES,
-    pgDesc: 'Girá la ruleta: tenses, modals, rewrite, find the mistake y más',
+    pgDesc: 'Girá la ruleta: tenses, modals, paraphrasing, find the mistake y más',
   },
 };
 export const subject = (id = ctx.subject) => SUBJECTS[id];
@@ -72,14 +76,6 @@ export function shuffle(a) {
     [a[i], a[j]] = [a[j], a[i]];
   }
   return a;
-}
-
-// Orden ponderado sin repetición (Efraimidis–Spirakis).
-function weightedOrder(list, wfn) {
-  return list
-    .map((q) => ({ q, k: Math.pow(Math.random(), 1 / Math.max(0.01, wfn(q))) }))
-    .sort((a, b) => b.k - a.k)
-    .map((x) => x.q);
 }
 
 export function reviewList(id = ctx.subject) {
@@ -97,58 +93,38 @@ export function poolFor(mode, modules) {
   }
 }
 
-// Reparte preguntas de un modo: no repite hasta pasar por todas.
+// Reparte preguntas de un modo con un mazo guardado: salen todas antes de repetir una.
 export class Deck {
   constructor(mode, modules = []) {
     this.mode = mode;
     this.modules = modules;
+    this.subject = ctx.subject;
     this.pool = poolFor(mode, modules);
-    this.queue = [];
-    this.reinsert = [];   // [{ q, at }] repaso: la errada vuelve a salir pronto
-    this.count = 0;
-    this.last = null;
+    this.key = mode === 'modulo' ? deckKey('run', mode, modules.slice().sort((a, b) => a - b).join('-')) : deckKey('run', mode);
+    this.session = new Set();   // lo que ya salió en esta partida
+    this.queue = [];            // preguntas forzadas (para las pruebas)
   }
 
   get size() { return this.pool.length; }
-
-  refill() {
-    let order;
-    if (this.mode === 'normal') {
-      order = weightedOrder(this.pool, (q) => PRIO_W[q.prioridad] * (needsReview(q.id) ? 2 : 1));
-    } else if (this.mode === 'repaso') {
-      order = weightedOrder(this.pool, (q) => {
-        const e = sub().q[q.id] || { w: 1, k: 0 };
-        return 1 + e.w * 2 + (3 - e.k);
-      });
-    } else {
-      order = shuffle(this.pool.slice());
-    }
-    if (order.length > 1 && order[0] === this.last) order.push(order.shift());
-    this.queue = order;
-  }
+  get left() { return deckLeft(deckOf(this.key, this.subject), this.pool.map((q) => q.id)); }
 
   next() {
-    this.count++;
-    const due = this.reinsert.findIndex((r) => r.at <= this.count);
-    if (due >= 0) {
-      const { q } = this.reinsert.splice(due, 1)[0];
-      if (needsReview(q.id)) return (this.last = q);
-    }
-    if (!this.queue.length) this.refill();
-    return (this.last = this.queue.shift());
+    if (this.queue.length) return this.queue.shift();
+    if (!this.pool.length) return null;
+    const byId = new Map(this.pool.map((q) => [String(q.id), q]));
+    const weighted = this.mode === 'normal';
+    const id = drawFromDeck(deckOf(this.key, this.subject), [...byId.keys()], {
+      failed: (i) => needsReview(byId.get(i).id, this.subject),
+      weight: (i) => (weighted ? PRIO_W[byId.get(i).prioridad] || 1 : 1),
+      session: this.session,
+    });
+    store.save();
+    return byId.get(id);
   }
 
-  // En repaso, una pregunta errada vuelve a aparecer en 3–5 preguntas.
-  missed(q) {
-    if (this.mode !== 'repaso') return;
-    this.reinsert.push({ q, at: this.count + 3 + Math.floor(Math.random() * 3) });
-  }
-
+  // en repaso, lo que ya se acertó 3 veces seguidas sale del pool
   answered(q) {
-    if (this.mode !== 'repaso') return;
-    // si ya se acertó 3 veces seguidas, sale del repaso
-    if (!needsReview(q.id)) this.pool = this.pool.filter((x) => x !== q);
-    if (needsReview(q.id)) this.reinsert.push({ q, at: this.count + 5 + Math.floor(Math.random() * 4) });
+    if (this.mode === 'repaso' && !needsReview(q.id, this.subject)) this.pool = this.pool.filter((x) => x !== q);
   }
 }
 

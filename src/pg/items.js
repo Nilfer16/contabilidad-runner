@@ -222,7 +222,7 @@ export function enItem(q, cat) {
     answerText: q.respuesta, aceptadas: q.aceptadas,
     explanation: q.explicacion, chip: q.prioridad, prioridad: q.prioridad,
     confirm: q.confianza === 'confirmar',
-    tema: `Unit ${q.modulo} · ${q.tema}`, temaName: q.tema,
+    tema: `Unit ${q.modulo} · ${q.tema}`, temaName: q.tema, unidad: q.modulo,
   };
 }
 

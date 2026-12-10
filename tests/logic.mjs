@@ -63,7 +63,8 @@ for (const [s, v] of [['1.848', 1848], ['762,67', 762.67], ['$ 5.040', 5040], ['
 
 // ---------- Inglés: corrección de lo escrito ----------
 const { checkWritten } = await import('../src/pg/texto.js');
-const EN = JSON.parse(fs.readFileSync(new URL('../src/data/preguntas_ingles.json', import.meta.url)));
+const leer = (n) => JSON.parse(fs.readFileSync(new URL('../src/data/' + n, import.meta.url)));
+const EN = [...leer('preguntas_ingles.json'), ...leer('preguntas_ingles_extra.json')];
 let n = 0, badEn = [];
 for (const q of EN) for (const a of [q.respuesta, ...q.aceptadas]) { n++; if (!checkWritten(a, q.respuesta, q.aceptadas)) badEn.push(q.id); }
 ok(!badEn.length, `inglés: las ${n} respuestas y variantes del archivo se aceptan`);
@@ -85,6 +86,75 @@ ok(!w(30, ''), 'vacío es error');
 ok(w(60, 'time I have seen the sea\u200B') && w(60, '\u200Etime I have seen the sea\uFFFC'), 'caracteres invisibles no cuentan');
 ok(w(60, 'time l have seen the sea') && w(60, "time l've seen the sea"), 'una "l" suelta vale como "I"');
 ok(!w(60, 'time I have seen the seal'), 'una letra de más sigue siendo error');
+
+// ---------- mazo sin repetición ----------
+const { drawFromDeck, deckLeft, deckKey } = await import('../src/deck.js');
+{
+  const ids = Array.from({ length: 34 }, (_, i) => String(i));
+  const deck = {};
+  let vueltas = true, seguidas = false, prev = null;
+  for (let v = 0; v < 50; v++) {
+    const round = new Set();
+    for (let i = 0; i < ids.length; i++) {
+      const id = drawFromDeck(deck, ids, {});
+      if (id === prev) seguidas = true;
+      prev = id; round.add(id);
+    }
+    if (round.size !== ids.length) vueltas = false;
+  }
+  ok(vueltas, 'mazo: en cada vuelta salen las 34 antes de repetir');
+  ok(!seguidas, 'mazo: nunca la misma dos veces seguidas, ni al volver a mezclar');
+  // partida que cruza el final del mazo: lo errado no se repite en la misma partida
+  let repetidas = 0;
+  for (let v = 0; v < 300; v++) {
+    const d = { seen: ids.slice(0, 30), last: '29' };
+    const session = new Set();
+    const got = [];
+    for (let i = 0; i < 12; i++) got.push(drawFromDeck(d, ids, { session, failed: (x) => x === got[0] }));
+    if (new Set(got).size !== got.length) repetidas++;
+  }
+  ok(repetidas === 0, 'mazo: en una misma partida no se repite aunque se vuelva a mezclar');
+  let antes = 0;
+  for (let v = 0; v < 2000; v++) {
+    const d = {};
+    const orden = ids.map(() => drawFromDeck(d, ids, { failed: (x) => x === '7' }));
+    antes += orden.indexOf('7');
+  }
+  ok(antes / 2000 < 10, `mazo: la errada sale antes (puesto medio ${(antes / 2000 + 1).toFixed(1)} de 34)`);
+  ok(deckLeft({ seen: ['1', '2'] }, [1, 2, 3, 4]) === 2, 'mazo: cuenta las que faltan ver');
+  ok(drawFromDeck({}, ['a']) === 'a' && drawFromDeck({ seen: ['a'], last: 'a' }, ['a']) === 'a', 'mazo de una sola carta no se traba');
+  ok(/^[a-z0-9_-]+$/.test(deckKey('pg', 'tema', 'so / such')) && /^[a-z0-9_-]+$/.test(deckKey('pg', 'tema', 'Deducción')), 'mazo: nombres seguros para guardar');
+}
+
+// ---------- examen modelo ----------
+const { scoreExam, countWords } = await import('../src/exam/score.js');
+const EXAMS = leer('examenes_ingles.json').examenes;
+function perfecto(ex) {
+  const a = {};
+  ex.secciones.forEach((sec, s) => {
+    if (sec.tipo === 'reading') {
+      sec.tf.forEach((it, i) => { a[`${s}.tf.${i}`] = it.respuesta; });
+      sec.preguntas.forEach((it, i) => { a[`${s}.q.${i}`] = it.modelo; a[`${s}.qs.${i}`] = 1; });
+    }
+    if (sec.tipo === 'verbos') sec.items.forEach((it, i) => it.blancos.forEach((b, j) => { a[`${s}.v.${i}.${j}`] = b.respuesta; }));
+    if (sec.tipo === 'opcion') sec.items.forEach((it, i) => { a[`${s}.o.${i}`] = it.correcta; });
+    if (sec.tipo === 'reescribir' || sec.tipo === 'reported') sec.items.forEach((it, i) => { a[`${s}.r.${i}`] = it.respuesta; });
+    if (sec.tipo === 'writing') { a[`${s}.w.text`] = sec.modelo; for (const c of ['contenido', 'parrafos', 'tiempos', 'conectores', 'gramatica']) a[`${s}.wc.${c}`] = 2; }
+  });
+  return a;
+}
+for (const ex of EXAMS) {
+  const full = scoreExam(ex, perfecto(ex)), empty = scoreExam(ex, {});
+  ok(full.total === 70 && full.nota === 10 && !full.pending && empty.total === 0, `${ex.id}: todo bien = 70/70 (nota 10), en blanco = 0`);
+  const w = ex.secciones.find((x) => x.tipo === 'writing');
+  const n = countWords(w.modelo);
+  console.log(`   ${ex.id}: el writing modelo tiene ${n} palabras`);
+  const flojas = [];
+  ex.secciones.forEach((sec) => (sec.items || []).forEach((it) => (it.blancos || [it]).forEach((b) => {
+    for (const x of b.aceptadas || []) if (!checkWritten(x, b.respuesta, b.aceptadas)) flojas.push(x);
+  })));
+  ok(!flojas.length, `${ex.id}: todas las variantes aceptadas pasan`);
+}
 
 console.log(fails ? `\n${fails} FALLAS` : '\nTODO OK');
 process.exitCode = fails ? 1 : 0;

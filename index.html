@@ -32,6 +32,7 @@
       <div class="qmeta"><span class="chip" id="qchip"></span><span class="qtema" id="qtema"></span></div>
       <div class="en-words hidden" id="qwords"></div>
       <div class="qtext" id="qtext"></div>
+      <div class="qleft" id="qleft"></div>
       <div class="qtimer"><div id="qtimerFill"></div></div>
     </div>
 
@@ -89,6 +90,10 @@
           <span class="gc-icon">🎡</span>
           <span class="gc-body"><span class="gc-title">Preguntados</span><span class="gc-desc" id="pgDesc"></span><span class="gc-stat" id="homePgStat"></span></span>
         </button>
+        <div class="menu-row hidden" id="enExtra">
+          <button class="btn btn-light" id="goTheory">📘 Teoría</button>
+          <button class="btn btn-light" id="goExam">📝 Examen modelo</button>
+        </div>
         <button class="review-card" id="goReview">
           <span>🔁</span><span class="rc-text"><b>Repaso de errores</b><span id="homeReview"></span></span>
         </button>
@@ -136,6 +141,10 @@
           <button data-f="1">×1</button><button data-f="1.5">×1,5</button><button data-f="2">×2</button>
         </div>
         <p class="howto" id="readExample"></p>
+        <h3>Mazo de Inglés</h3>
+        <p class="howto">Las preguntas no se repiten hasta que salieron todas. Podés empezar el mazo de nuevo.</p>
+        <button class="btn btn-ghost" id="btnResetDeck">🔄 Reiniciar el mazo de Inglés</button>
+        <p class="howto" id="deckMsg"></p>
         <h3>Sonido</h3>
         <button class="btn btn-ghost" id="btnMute">🔊 Sonido</button>
       </div>
@@ -238,6 +247,34 @@
 
     <section id="pgq" class="screen pg-screen hidden">
       <div class="screen-inner" id="pgqInner"></div>
+    </section>
+
+    <!-- ===== Inglés: examen modelo ===== -->
+    <section id="examlist" class="screen pg-screen hidden">
+      <div class="screen-inner">
+        <div class="topbar"><button class="back" data-go="home">‹ Inicio</button><h2>📝 Examen modelo</h2></div>
+        <div id="examCards"></div>
+        <h3>Historial de intentos</h3>
+        <div id="examHistory"></div>
+      </div>
+    </section>
+    <section id="exam" class="screen pg-screen hidden">
+      <div class="screen-inner" id="examInner"></div>
+    </section>
+
+    <!-- ===== Inglés: teoría ===== -->
+    <section id="theory" class="hidden">
+      <div class="th-top">
+        <button class="back" id="thBack">‹ Volver</button>
+        <div class="th-tabs" role="tablist">
+          <button role="tab" data-tab="gram">Gramática</button>
+          <button role="tab" data-tab="speak">Speaking</button>
+        </div>
+      </div>
+      <div class="th-body" id="thBody">
+        <div id="thGram"></div>
+        <div id="thSpeak" class="hidden"></div>
+      </div>
     </section>
 
     <!-- ===== Calculadora ===== -->

@@ -3,7 +3,9 @@ import { BANKS, ASIENTOS, NATS, VARIACIONES, CLASIFS } from './items.js';
 import { checkWritten } from './texto.js';
 import { buildCatalog, gradeEntry, sameSet } from './match.js';
 import { evaluate, parseAmount } from './calc.js';
-import { store, ctx, sub, setSubject, recordAnswer, recordItem, needsReview, statOf, touchStreak } from '../storage.js';
+import { store, ctx, sub, setSubject, recordAnswer, recordItem, needsReview, touchStreak, deckOf } from '../storage.js';
+import { drawFromDeck, deckLeft, deckKey } from '../deck.js';
+import { theoryLink } from '../theory/theory.js';
 import { SUBJECTS } from '../questions.js';
 import { audio, sfx, buzz, unlockAudio } from '../audio.js';
 import { $, el, fmtNum, confetti } from '../ui.js';
@@ -34,7 +36,7 @@ export function initPreguntados({ show, missedItem }) {
     tema: null,
     cat: null,
     item: null,
-    lastShown: [],       // ids recientes (para no repetir)
+    session: new Set(),  // lo que ya salió en esta partida (materia:id)
     spinning: false,
     angle: 0,
     queue: [],           // repaso, práctica de un tema y repaso mixto
@@ -79,25 +81,29 @@ export function initPreguntados({ show, missedItem }) {
     return newMedal;
   }
 
-  // elegir ítem: los pendientes de repaso pesan más; evita repetir los últimos
-  function pickItem(cat) {
-    const pool = B().itemsOf(cat);
-    const avoid = new Set(S.lastShown);
-    const list = pool.length > S.lastShown.length ? pool.filter((it) => !avoid.has(it.id)) : pool;
-    // lo errado pesa más, después lo no visto; lo que se tomó en examen, un poco más
-    const weight = (it) => {
-      const st = tracked(it) ? statOf(it.id, it.subj) : null;
-      const w = needsReview(it.id, it.subj) ? 5 : !st ? 3 : 1;
-      return it.prioridad === 'tomada' ? w * 1.4 : w;
-    };
-    let r = Math.random() * list.reduce((s, it) => s + weight(it), 0);
-    for (const it of list) { r -= weight(it); if (r <= 0) return it; }
-    return list[list.length - 1];
+  // ---------- mazos ----------
+  // un mazo por pool: categoría, tema o repaso mixto
+  const poolIds = (subject, filter) => [...BANKS[subject].ITEM_BY_ID.values()].filter(filter).map((it) => String(it.id));
+  function draw(subject, name, items) {
+    const byId = new Map(items.map((it) => [String(it.id), it]));
+    const seenNow = new Set([...S.session].filter((k) => k.startsWith(subject + ':')).map((k) => k.slice(subject.length + 1)));
+    const id = drawFromDeck(deckOf(name, subject), [...byId.keys()], {
+      failed: (i) => tracked(byId.get(i)) && needsReview(byId.get(i).id, subject),
+      weight: (i) => (byId.get(i).prioridad === 'tomada' ? 1.4 : 1),
+      session: seenNow,
+    });
+    store.save();
+    return byId.get(id);
   }
-  function remember(it) {
-    S.lastShown.push(it.id);
-    if (S.lastShown.length > 8) S.lastShown.shift();
+  const temaItems = (tema) => [...BANKS.ingles.ITEM_BY_ID.values()].filter((it) => it.temaName === tema);
+  // texto "Paraphrasing: 34 sin ver"
+  function leftText(it) {
+    if (S.mode === 'tema') return `${S.tema}: ${deckLeft(deckOf(deckKey('pg', 'tema', S.tema), 'ingles'), temaItems(S.tema).map((x) => x.id))} sin ver`;
+    if (S.mode !== 'wheel' && S.mode !== 'cat') return null;
+    const ids = BANKS[it.subj].itemsOf(it.cat).map((x) => x.id);
+    return `${catOf(it).name}: ${deckLeft(deckOf(deckKey('pg', 'cat', it.cat), it.subj), ids)} sin ver`;
   }
+  function newSession() { S.session = new Set(); }
 
   // ---------- ruleta ----------
   const wheel = $('wheel');
@@ -219,38 +225,35 @@ export function initPreguntados({ show, missedItem }) {
     S.queue = shuffle(reviewItems());
     nextQueued();
   }
-  // practicar un solo tema de Inglés (desde Estadísticas): primero lo pendiente
+  // practicar un solo tema de Inglés (desde Estadísticas): con su propio mazo
   function openTema(tema) {
     setSubject('ingles');
     S.mode = 'tema';
     S.tema = tema;
-    const list = shuffle([...BANKS.ingles.ITEM_BY_ID.values()].filter((it) => it.temaName === tema));
-    list.sort((x, y) => (needsReview(y.id, 'ingles') ? 1 : 0) - (needsReview(x.id, 'ingles') ? 1 : 0));
-    S.queue = list;
+    newSession();
+    S.queue = temaItems(tema).map(() => ({ subj: 'ingles', temaName: tema, draw: 'tema' }));
     nextQueued();
   }
   // repaso mixto: 20 preguntas de las dos materias, primero lo que está pendiente
   const MIX_N = 20;
   function openMix() {
     S.mode = 'mix';
-    const picked = [];
-    const used = new Set();
-    const take = (it) => { const k = it.subj + ':' + it.id; if (!used.has(k)) { used.add(k); picked.push(it); } };
     const pend = { conta: shuffle(reviewItems('conta')), ingles: shuffle(reviewItems('ingles')) };
-    const rest = {};
-    for (const s of ['conta', 'ingles']) rest[s] = shuffle([...BANKS[s].ITEM_BY_ID.values()].filter(tracked));
-    // alternando materias: mitad y mitad
-    for (let i = 0; picked.length < MIX_N && i < 400; i++) {
-      const s = i % 2 ? 'ingles' : 'conta';
-      const it = pend[s].shift() || rest[s].shift();
-      if (it) take(it);
-    }
-    S.queue = shuffle(picked);
+    S.queue = shuffle(Array.from({ length: MIX_N }, (_, i) => {
+      const s = i % 2 ? 'ingles' : 'conta';        // mitad y mitad
+      return pend[s].shift() || { subj: s, draw: 'mix' };
+    }));
     nextQueued();
+  }
+  // un lugar de la cola puede ser un ítem fijo o un "sacar del mazo"
+  function resolve(slot) {
+    if (!slot.draw) return slot;
+    if (slot.draw === 'tema') return draw('ingles', deckKey('pg', 'tema', slot.temaName), temaItems(slot.temaName));
+    return draw(slot.subj, deckKey('pg', 'mix'), [...BANKS[slot.subj].ITEM_BY_ID.values()].filter(tracked));
   }
   function nextQueued() {
     while (S.queue.length) {
-      const it = S.queue.shift();
+      const it = resolve(S.queue.shift());
       if (S.mode === 'review' && !needsReview(it.id, it.subj)) continue;
       S.cat = it.cat;
       return presentItem(it);
@@ -281,7 +284,7 @@ export function initPreguntados({ show, missedItem }) {
 
   function startCat(cat) {
     S.cat = cat;
-    presentItem(pickItem(cat));
+    presentItem(draw(ctx.subject, deckKey('pg', 'cat', cat), B().itemsOf(cat)));
   }
 
   // ---------- pantalla de pregunta ----------
@@ -323,12 +326,14 @@ export function initPreguntados({ show, missedItem }) {
 
   let current = null; // { it, box, done }
   function presentItem(it) {
-    remember(it);
+    S.session.add(it.subj + ':' + it.id);
     S.item = it;
     const box = $('pgqInner');
     box.innerHTML = '';
     box.appendChild(topbar(it));
     box.appendChild(metaChips(it));
+    const left = leftText(it);
+    if (left) box.appendChild(el('div', 'pg-left', left));
     current = { it, box, done: false };
     const kinds = { write: renderWrite, mc: renderMC, haber: renderHaber, monto: renderMonto, calc: renderCalc, entry: renderEntry, variacion: renderVariacion, match: renderMatch };
     kinds[it.kind](it, box);
@@ -348,6 +353,7 @@ export function initPreguntados({ show, missedItem }) {
     fb.appendChild(el('div', 'fb-title', ok ? '✅ ¡Correcto!' : '❌ No era así'));
     for (const p of parts || []) if (p) fb.appendChild(p);
     if (it.nota) fb.appendChild(expBlock('Nota', it.nota));
+    if (it.subj === 'ingles') fb.appendChild(theoryLink(it.temaName, it.unidad));
     if (newMedal) {
       const c = catOf(it);
       fb.appendChild(el('div', 'fb-medal', `🏅 ¡Medalla en ${c.name}! 3 seguidas bien.`));
@@ -919,7 +925,7 @@ export function initPreguntados({ show, missedItem }) {
 
   // al cambiar de materia
   function reset() {
-    S.lastShown = [];
+    newSession();
     S.angle = 0;
     S.queue = [];
   }
@@ -927,7 +933,7 @@ export function initPreguntados({ show, missedItem }) {
   void missedItem;
 
   return {
-    open, openReview, openMix, openTema, reset, reviewCount, reviewIds, medalCount, catState, describe,
+    open, openReview, openMix, openTema, reset, newSession, reviewCount, reviewIds, medalCount, catState, describe,
     get CATS() { return B().CATS; },
     // ganchos para las pruebas
     nextCat, spin, presentItem, startCat, CATALOG, state: S,

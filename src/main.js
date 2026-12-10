@@ -2,13 +2,15 @@ import './style.css';
 import './pg/pg.css';
 import { createGame, readSecondsFor } from './game.js';
 import { ALL, RUNNER_QS, SUBJECTS, subject, Deck, dealOptions, chipFor, reviewList } from './questions.js';
-import { store, ctx, sub, setSubject, SUBJECT_IDS, touchStreak, currentStreak, recordAnswer } from './storage.js';
+import { store, ctx, sub, setSubject, SUBJECT_IDS, touchStreak, currentStreak, recordAnswer, resetDecks } from './storage.js';
+import { initTheory, openTheory, theoryLink } from './theory/theory.js';
+import { initExam } from './exam/exam.js';
 import { audio, unlockAudio, sfx, buzz } from './audio.js';
 import { initPreguntados } from './pg/preguntados.js';
 import { $, fmtInt, confetti } from './ui.js';
 
 const MAX_LIVES = 3;
-const SCREENS = ['subjects', 'home', 'runmenu', 'modsel', 'settings', 'over', 'stats', 'review', 'pg', 'pgpick', 'pgq'];
+const SCREENS = ['subjects', 'home', 'runmenu', 'modsel', 'settings', 'over', 'stats', 'review', 'pg', 'pgpick', 'pgq', 'examlist', 'exam'];
 
 // ---------- estado de partida del Runner ----------
 const R = {
@@ -28,6 +30,8 @@ const R = {
   qTiming: null,
 };
 
+let exam = null;
+
 // ---------- navegación ----------
 export function show(id) {
   for (const s of SCREENS) $(s).classList.toggle('hidden', s !== id);
@@ -40,6 +44,7 @@ export function show(id) {
   if (id === 'settings') renderSettings();
   if (id === 'stats') renderStats();
   if (id === 'review') renderReview();
+  if (id !== 'exam' && exam) exam.pause();
 }
 document.querySelectorAll('[data-go]').forEach((b) => b.addEventListener('click', () => show(b.dataset.go)));
 
@@ -93,6 +98,7 @@ function showQuestion(q, deal) {
   $('qtema').textContent = `${subject().group} ${q.modulo} · ${q.tema}`;
   $('qtext').textContent = q.pregunta;
   showWords(q.palabras);
+  $('qleft').textContent = `${subject().modes[R.mode].name}: ${R.deck.left} sin ver`;
   const card = $('qcard');
   card.classList.remove('enter'); void card.offsetWidth; card.classList.add('enter');
   document.querySelectorAll('.ans').forEach((el, i) => {
@@ -153,7 +159,6 @@ function answer(lane) {
     R.wrong++;
     R.streak = 0;
     R.missed.push({ id: q.id, mine: R.deal.lanes[lane] });
-    R.deck.missed(q);
     sfx.wrong();
     buzz([80, 60, 80]);
     flash('bad');
@@ -172,6 +177,7 @@ function openWrong(q, mine) {
   $('wrongOk').textContent = q.opciones[0];
   $('wrongExp').innerHTML = '<b>Explicación</b>';
   $('wrongExp').appendChild(document.createTextNode(q.explicacion));
+  if (ctx.subject === 'ingles') $('wrongExp').appendChild(theoryLink(q.tema, q.modulo));
   $('wrongLives').textContent = R.lives > 0 ? '❤️'.repeat(R.lives) : '';
   $('btnWrongGo').textContent = R.lives > 0 ? 'Seguir' : 'Ver resultados';
   $('wrong').classList.remove('hidden');
@@ -202,6 +208,7 @@ function startGame(mode, modules = []) {
   $('qchip').textContent = subject().modes[mode].name.toUpperCase();
   $('qchip').className = 'chip chip-poco';
   $('qtema').textContent = '';
+  $('qleft').textContent = '';
   document.querySelectorAll('.ans-text').forEach((e) => (e.textContent = ''));
   updateHud();
   requestAnimationFrame(layoutViewport);
@@ -316,6 +323,7 @@ function renderHome() {
   $('streak').textContent = st > 0 ? `🔥 ${st} ${st === 1 ? 'día' : 'días'} seguidos` : '🔥 Jugá hoy y empezá tu racha';
   $('homeRunnerStat').textContent = d.totalGames ? `Récord: ${d.runner.bestHits} aciertos · racha ${d.runner.bestStreak}` : 'Todavía no jugaste';
   $('pgDesc').textContent = m.pgDesc;
+  $('enExtra').classList.toggle('hidden', m.id !== 'ingles');
   const medals = pg.medalCount();
   $('homePgStat').textContent = d.pg.answered ? `${d.pg.answered} respuestas · ${medals} 🏅` : 'Todavía no jugaste';
   const n = pendingCount(m.id);
@@ -324,7 +332,9 @@ function renderHome() {
   renderCloud();
 }
 $('goRunner').addEventListener('click', () => { unlockAudio(); show('runmenu'); });
-$('goPg').addEventListener('click', () => { unlockAudio(); pg.open(); });
+$('goPg').addEventListener('click', () => { unlockAudio(); pg.newSession(); pg.open(); });
+$('goTheory').addEventListener('click', () => openTheory());
+$('goExam').addEventListener('click', () => exam.openList());
 $('goReview').addEventListener('click', () => show('review'));
 $('btnStats').addEventListener('click', () => show('stats'));
 
@@ -419,6 +429,7 @@ function renderSettings() {
   const short = sorted[0], long = sorted[sorted.length - 1];
   const sec = (q) => Math.round(readSecondsFor(q.pregunta + q.opciones.join(''), f));
   for (const id of SUBJECT_IDS) $('exam-' + id).value = store.data.exams[id] || '';
+  $('deckMsg').textContent = '';
   $('readExample').textContent = `Con ×${String(f).replace('.', ',')}: una pregunta corta te da ${sec(short)} s y una larga, ${sec(long)} s.`;
   renderMute();
 }
@@ -434,6 +445,12 @@ for (const id of SUBJECT_IDS) {
     store.save();
   });
 }
+
+$('btnResetDeck').addEventListener('click', () => {
+  resetDecks('ingles');
+  pg.reset();
+  $('deckMsg').textContent = '✔ Listo: el mazo de Inglés empieza de nuevo. Tus estadísticas quedan igual.';
+});
 
 // ---------- elegir módulos / unidades ----------
 const selBySubject = { conta: new Set(), ingles: new Set() };
@@ -644,6 +661,11 @@ window.addEventListener('keydown', (e) => {
 // ---------- Preguntados ----------
 const pg = initPreguntados({ show, missedItem });
 window.__pg = pg;
+
+// ---------- teoría y examen modelo (Inglés) ----------
+initTheory();
+exam = initExam({ show });
+window.__exam = exam;
 
 // ---------- inicio ----------
 audio.muted = !!store.data.muted;

@@ -61,3 +61,18 @@ La pregunta 5 de teoría de los modelos (PBI, inflación, factores de la producc
 4. **Puntos**: además de la puntuación del final, tampoco se exige el punto entre dos oraciones ("She can't be at home I saw her at the gym" vale).
 5. **Service worker**: las preguntas de Inglés van adentro de `index.html`, igual que las de Contabilidad, así que quedan en caché con la app. No hay un `.json` aparte que sumar a la lista.
 6. **Contabilidad**: la fecha 9/12 ya pasó y muestra "¡Examen rendido!". Si tenés recuperatorio, cambiala en Ajustes.
+
+## 6. Inglés v2 (10/12/2026)
+
+1. **Una sola categoría Paraphrasing**: el pedido hablaba de "Rewrite" y de agregar "Paraphrasing". Son las mismas preguntas (`transformar`) y la categoría ya se llamaba Paraphrasing, así que quedó una sola, ahora con 126.
+2. **Respuestas que van a dar error aunque son buen inglés**, porque la variante contraída no está en `aceptadas` (no toqué los archivos):
+   - Preguntas nuevas: 1078, 1099 y 1102.
+   - Examen 1: rewrite 3 (`I'd`).
+   - Examen 2: reported 3 (`she'd`), 4 (`he'd`) y 5 (`he'd`).
+   - Examen 3: rewrite 2 (`he'd`) y reported 2 (`I'd`).
+   - Examen 4: rewrite 5 (`would've`), reported 2 (`they'd`) y 3 (`I'd`).
+3. **Ejemplo de speaking del resumen de gramática**: dice que el hombre esquía a la izquierda y que hay árboles arriba. En el dibujo `montana` está en el medio, como dicen la guía de speaking y el examen modelo.
+4. **"Ver teoría"** está en las explicaciones del Runner y del Preguntados. En el examen no, porque sus ítems no traen `tema`.
+5. **Mazo**: "partida" en el Preguntados es desde que entrás hasta que volvés al inicio de Inglés. El repaso de errores no usa mazo, muestra todo lo pendiente.
+6. **Runner**: las preguntas de reescribir más largas llegan al tope de tiempo de lectura. Si no te alcanza, usá ×1,5 en Ajustes.
+7. **Offline**: los archivos nuevos van dentro de `index.html`, así que no hay archivos sueltos que sumar a la lista del service worker (caché v4). El Markdown lo interpreta un parser propio.

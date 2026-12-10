@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Speaking: comparar dos fotos</title>
+<meta name="claude:search" content="Guía de estudio para el speaking de inglés B1+: comparar dos fotos en cinco pasos (describir, ambiente, especular, comparar y opinar) e interactuar con un compañero. Tiene todas las frases útiles con ejemplos, tres pares de imágenes ilustradas para practicar con preguntas y respuestas modelo desplegables, y un machete final. Parecido a una guía de examen oral tipo Cambridge.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: claro, de estudio, cálido pero preciso; frases en inglés grandes, explicación en español chica.
+   IDEA: el cuadernillo del examen oral: dos fotos enmarcadas lado a lado con preguntas debajo.
+   PICTURE: pares de escenas ilustradas (playa/montaña, ciudad/lago, biblioteca/recital) como "fotos" del examen.
+   COLOUR and TYPE: tinta azul profundo, papel blanco, coral para los pasos clave, amarillo sol de apoyo; Outfit + Inter.
+   LAYOUT: banda de portada con el par de fotos, fórmula en camino numerado, bancos de frases por paso, práctica, machete. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1626);--paper:light-dark(#f3f6fb,#172036);--ink:light-dark(#14213d,#e9eef8);--mute:light-dark(#55627c,#a9b4cb);--line:light-dark(#dbe2ee,#2a3550);--deep:#14213d;--coral:#ff5c4d;--sun:#ffd23f;--s1:#2f6fd6;--s2:#12a37f;--s3:#8a4fd1;--s4:#ff5c4d;--s5:#e09a00}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,Inter,sans-serif;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:10px}h3{font-size:21px}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1180px;margin:0 auto}
+.lead{color:var(--mute);max-width:66ch;margin:0 0 22px}
+.en{font-weight:600}.es{color:var(--mute);font-size:14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--deep);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.hero h1{font-size:clamp(36px,5vw,54px);font-weight:800}
+.hero p{color:#c9d3ea;font-size:17px;max-width:46ch}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ph{margin:0;background:#fff;padding:8px 8px 6px;border-radius:6px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.ph svg{display:block;width:100%;height:auto;border-radius:3px}
+.ph figcaption{font:600 13px Inter,sans-serif;color:#14213d;padding-top:6px}
+.hero .ph:first-child{transform:rotate(-2deg)}.hero .ph:last-child{transform:rotate(2deg) translateY(10px)}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.nav a{color:#fff;text-decoration:none;font-size:14px;padding:8px 14px;border-radius:99px;background:rgba(255,255,255,.12)}
+.nav a:hover,.nav a:focus-visible{background:var(--coral);outline:none}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+<header class="band hero">
+  <div class="wrap">
+    <div>
+      <h1>Speaking: cómo comparar dos fotos</h1>
+      <p>Te muestran dos fotos y hablás con un compañero. No alcanza con decir lo que ves: hay que meterse en la foto, imaginar qué pasa, comparar y dar tu opinión. Esta guía tiene todas las frases, con ejemplos, y tres pares de fotos para practicar.</p>
+      <nav class="nav" aria-label="Secciones">
+        <a href="#formula">La fórmula</a><a href="#frases">Frases por paso</a><a href="#charla">Charlar con tu compañero</a><a href="#practica">Practicar</a><a href="#machete">Machete</a>
+      </nav>
+    </div>
+    <div class="pair" id="heroPair"></div>
+  </div>
+</header>
+
+<style>
+.path{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;counter-reset:s}
+.st{border-radius:10px;padding:16px 14px;color:#fff;position:relative}
+.st b{display:block;font:700 20px Outfit,sans-serif;margin:6px 0 4px}
+.st span{font-size:14px;opacity:.95}
+.st i{font-style:normal;font-size:13px;background:rgba(255,255,255,.22);padding:2px 8px;border-radius:99px}
+.allbar{margin-top:10px;background:var(--paper);border:1px dashed var(--line);border-radius:10px;padding:12px 16px;text-align:center}
+.gold{margin-top:16px;background:var(--sun);color:#14213d;border-radius:10px;padding:14px 18px;font-weight:500}
+@media(max-width:760px){.path{grid-template-columns:1fr 1fr}.path .st:last-child{grid-column:span 2}}
+</style>
+<section class="band" id="formula">
+  <div class="wrap">
+    <h2>La fórmula: siempre en este orden</h2>
+    <p class="lead">Si seguís estos cinco pasos nunca te quedás sin qué decir. El paso 4, comparar, es el que más puntos da.</p>
+    <div class="path">
+      <div class="st" style="background:var(--s1)"><i>Paso 1</i><b>Describir</b><span>Lo importante de cada foto y dónde está.</span></div>
+      <div class="st" style="background:var(--s2)"><i>Paso 2</i><b>Ambiente</b><span>Qué se oye, qué se siente, qué clima hace.</span></div>
+      <div class="st" style="background:var(--s3)"><i>Paso 3</i><b>Especular</b><span>Qué podría estar pasando.</span></div>
+      <div class="st" style="background:var(--s4)"><i>Paso 4</i><b>Comparar</b><span>Parecidos y diferencias.</span></div>
+      <div class="st" style="background:var(--s5)"><i>Paso 5</i><b>Opinar</b><span>Cuál preferís y por qué.</span></div>
+    </div>
+    <div class="allbar">Todo el tiempo: <strong>interactuar con tu compañero</strong>. Preguntarle, estar de acuerdo o no y sumar ideas.</div>
+    <div class="gold"><strong>La regla de oro:</strong> cuando termines de describir, no pares. Preguntate: ¿cómo sería estar ahí? ¿Qué podría estar pasando? ¿Me gustaría? ¿Por qué?</div>
+  </div>
+</section>
+
+<style>
+#frases{background:var(--paper)}
+.step{margin-top:34px}
+.step header{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+.dot{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:#fff;font:800 18px Outfit,sans-serif}
+.bank{width:100%;border-collapse:collapse;background:var(--bg);border-radius:10px;overflow:hidden}
+.bank th,.bank td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.bank th{font-size:13px;color:var(--mute);font-weight:600}
+.bank td:first-child{font-weight:600;width:32%}
+.bank td.ex{font-style:italic}
+.tip{margin-top:10px;font-size:15px;border-left:4px solid var(--sun);padding:8px 14px;background:var(--bg);border-radius:0 8px 8px 0}
+.model{margin-top:10px;background:var(--bg);border-radius:10px;padding:14px 18px;border:1px solid var(--line);font-style:italic}
+.model b{font-style:normal;font-size:13px;color:var(--mute);display:block;margin-bottom:4px}
+</style>
+<section class="band" id="frases">
+  <div class="wrap">
+    <h2>Todas las frases, paso por paso</h2>
+    <p class="lead">Cada frase tiene qué significa y un ejemplo. No hace falta usarlas todas: elegí dos o tres por paso y aprendelas bien.</p>
+
+    <div class="step">
+      <header><span class="dot" style="background:var(--s1)">1</span><h3>Describir: dónde está cada cosa</h3></header>
+      <p class="es">Empezá con la idea general de cada foto y después nombrá dos o tres cosas importantes con su posición. No describas cada detalle.</p>
+      <table class="bank stack"><thead><tr><th>Frase</th><th>Significa</th><th>Ejemplo</th></tr></thead><tbody>
+        <tr><td>In the first / second picture, I can see…</td><td>En la primera / segunda foto veo…</td><td class="ex">In the first picture, I can see a family on a beach.</td></tr>
+        <tr><td>The picture shows…</td><td>La foto muestra…</td><td class="ex">The second picture shows a busy street at night.</td></tr>
+        <tr><td>In the foreground</td><td>En primer plano</td><td class="ex">In the foreground, I can see a small garden.</td></tr>
+        <tr><td>In the background</td><td>En el fondo</td><td class="ex">In the background, there are some mountains.</td></tr>
+        <tr><td>On the left / On the right</td><td>A la izquierda / derecha</td><td class="ex">On the left, there is a person standing near the window.</td></tr>
+        <tr><td>In the middle / In the centre</td><td>En el medio / centro</td><td class="ex">In the middle, there is a big table.</td></tr>
+        <tr><td>At the top / At the bottom</td><td>Arriba / abajo</td><td class="ex">At the top of the picture, the sky looks cloudy.</td></tr>
+        <tr><td>In the corner</td><td>En la esquina</td><td class="ex">In the corner, there is a small dog.</td></tr>
+        <tr><td>In front of / Behind</td><td>Delante de / detrás de</td><td class="ex">There is a car in front of the house. Behind the house, there are trees.</td></tr>
+        <tr><td>Next to / Opposite</td><td>Al lado de / enfrente de</td><td class="ex">The café is next to a shop, opposite the park.</td></tr>
+        <tr><td>There is / There are</td><td>Hay (singular / plural)</td><td class="ex">There is a lake. There are some people fishing.</td></tr>
+      </tbody></table>
+      <div class="tip"><strong>Ojo:</strong> <em>there is</em> + singular, <em>there are</em> + plural. Y alterná: <em>I can see… / There is… / The picture shows…</em> para no repetir siempre lo mismo.</div>
+    </div>
+
+    <div class="step">
+      <header><span class="dot" style="background:var(--s2)">2</span><h3>Ambiente: metete en la foto</h3></header>
+      <p class="es">Usá los sentidos. ¿Qué se escucha? ¿Qué olor hay? ¿Qué clima y qué temperatura hace? ¿Cómo te sentirías ahí?</p>
+      <table class="bank stack"><thead><tr><th>Frase</th><th>Significa</th><th>Ejemplo</th></tr></thead><tbody>
+        <tr><td>It looks like a peaceful / crowded place.</td><td>Parece un lugar tranquilo / lleno de gente.</td><td class="ex">It looks like a peaceful place, perfect for relaxing.</td></tr>
+        <tr><td>It might be very quiet / noisy.</td><td>Puede que sea muy tranquilo / ruidoso.</td><td class="ex">It might be very noisy because of the traffic.</td></tr>
+        <tr><td>I imagine I could hear…</td><td>Me imagino que podría escuchar…</td><td class="ex">I imagine I could hear the waves and children playing.</td></tr>
+        <tr><td>You can probably smell…</td><td>Probablemente se siente olor a…</td><td class="ex">You can probably smell fresh bread and coffee.</td></tr>
+        <tr><td>It must be quite cold / warm.</td><td>Debe hacer bastante frío / calor.</td><td class="ex">It must be quite cold, because everything is covered in snow.</td></tr>
+        <tr><td>The atmosphere seems relaxing / stressful.</td><td>El ambiente parece relajante / estresante.</td><td class="ex">The atmosphere seems stressful, everyone is in a hurry.</td></tr>
+        <tr><td>I think it would feel…</td><td>Creo que se sentiría…</td><td class="ex">I think it would feel amazing to be there in summer.</td></tr>
+      </tbody></table>
+      <div class="tip"><strong>Para el clima:</strong> <em>sunny, cloudy, rainy, snowy, windy · hot, warm, cold, freezing</em>. Ejemplo: <em>It looks sunny and it must be really hot.</em></div>
+    </div>
+
+    <div class="step">
+      <header><span class="dot" style="background:var(--s3)">3</span><h3>Especular: imaginá qué está pasando</h3></header>
+      <p class="es">No hace falta saber la verdad: se trata de imaginar. Es la gramática de la Unit 9: después de <em>might, may, could, must, can't</em> va el verbo sin <em>to</em>.</p>
+      <table class="bank stack"><thead><tr><th>Frase</th><th>Qué tan seguro</th><th>Ejemplo</th></tr></thead><tbody>
+        <tr><td>Maybe… / Perhaps…</td><td>quizás</td><td class="ex">Maybe the people are waiting for someone. Perhaps they are on holiday.</td></tr>
+        <tr><td>It might be… / It may be…</td><td>puede ser (50 %)</td><td class="ex">It might be a family house.</td></tr>
+        <tr><td>They could be…</td><td>podrían estar (50 %)</td><td class="ex">They could be having a conversation.</td></tr>
+        <tr><td>It looks like…</td><td>por lo que se ve</td><td class="ex">It looks like they are enjoying themselves.</td></tr>
+        <tr><td>They seem to be…</td><td>parecen estar</td><td class="ex">They seem to be quite relaxed.</td></tr>
+        <tr><td>I guess… / I suppose…</td><td>supongo</td><td class="ex">I guess they live in this area. I suppose it's a popular place.</td></tr>
+        <tr><td>They must be…</td><td>casi seguro que sí (90 %)</td><td class="ex">They must be tourists, they are taking photos.</td></tr>
+        <tr><td>It can't be…</td><td>casi seguro que no (90 %)</td><td class="ex">It can't be summer, they are wearing coats.</td></tr>
+      </tbody></table>
+      <div class="tip"><strong>Error típico:</strong> <s>They might to be tourists</s> → <em>They might be tourists.</em> Para el pasado: <em>They must have arrived early.</em></div>
+    </div>
+
+    <div class="step">
+      <header><span class="dot" style="background:var(--s4)">4</span><h3>Comparar: conectá las dos fotos</h3></header>
+      <p class="es">El paso más importante. No describas cada foto por separado: primero decí lo que tienen en común y después la diferencia principal.</p>
+      <table class="bank stack"><thead><tr><th>Frase</th><th>Para</th><th>Ejemplo</th></tr></thead><tbody>
+        <tr><td>Both pictures show…</td><td>parecido</td><td class="ex">Both pictures show places where people can live.</td></tr>
+        <tr><td>In both pictures, we can see…</td><td>parecido</td><td class="ex">In both pictures, we can see people enjoying their free time.</td></tr>
+        <tr><td>They are similar because…</td><td>parecido</td><td class="ex">They are similar because both places are outdoors.</td></tr>
+        <tr><td>One of the main differences is…</td><td>diferencia</td><td class="ex">One of the main differences is the weather.</td></tr>
+        <tr><td>The biggest difference between them is…</td><td>diferencia</td><td class="ex">The biggest difference between them is the number of people.</td></tr>
+        <tr><td>While the first picture shows…, the second one…</td><td>contraste</td><td class="ex">While the first picture shows a quiet place, the second one shows a very busy city.</td></tr>
+        <tr><td>Whereas one picture shows…, the other one…</td><td>contraste</td><td class="ex">Whereas one picture shows summer, the other one shows winter.</td></tr>
+        <tr><td>Unlike the first picture, …</td><td>contraste</td><td class="ex">Unlike the first picture, the second one is at night.</td></tr>
+        <tr><td>Compared to the first picture, …</td><td>contraste</td><td class="ex">Compared to the first picture, the second one looks much more stressful.</td></tr>
+      </tbody></table>
+      <div class="model"><b>Ejemplo completo de comparación</b>Both pictures show places where people can live. However, the first picture shows a house in the countryside, while the second one shows a modern building in the city. The main difference is the environment and lifestyle.</div>
+    </div>
+
+    <div class="step">
+      <header><span class="dot" style="background:var(--s5)">5</span><h3>Opinar: cuál elegís y, sobre todo, por qué</h3></header>
+      <p class="es">Lo que cuenta es el <strong>porqué</strong>. Si sumás algo bueno de la otra opción con <em>However</em> o <em>Although</em>, tu respuesta suena mucho más completa.</p>
+      <table class="bank stack"><thead><tr><th>Frase</th><th>Significa</th><th>Ejemplo</th></tr></thead><tbody>
+        <tr><td>Personally, I would prefer…</td><td>Personalmente, preferiría…</td><td class="ex">Personally, I would prefer the beach because I love the sun.</td></tr>
+        <tr><td>I would rather live in…</td><td>Preferiría vivir en…</td><td class="ex">I would rather live in the city because there are more things to do.</td></tr>
+        <tr><td>I think I would enjoy…</td><td>Creo que disfrutaría…</td><td class="ex">I think I would enjoy a weekend by the lake.</td></tr>
+        <tr><td>In my opinion, …</td><td>En mi opinión…</td><td class="ex">In my opinion, the countryside is healthier.</td></tr>
+        <tr><td>I find … more attractive because…</td><td>Me parece más lindo … porque…</td><td class="ex">I find the second place more attractive because it's lively.</td></tr>
+        <tr><td>I would choose the first option because…</td><td>Elegiría la primera opción porque…</td><td class="ex">I would choose the first option because it's quieter.</td></tr>
+        <tr><td>Although I like both, I prefer…</td><td>Aunque me gustan las dos, prefiero…</td><td class="ex">Although I like both, I prefer the mountains.</td></tr>
+        <tr><td>If I had to choose, I would…</td><td>Si tuviera que elegir, …</td><td class="ex">If I had to choose, I would go to the concert.</td></tr>
+      </tbody></table>
+      <div class="model"><b>Ejemplo completo de opinión</b>Personally, I would prefer living in the countryside because I enjoy nature and peaceful places. However, living in the city is more convenient because everything is nearby.</div>
+      <div class="tip"><em>If I had to choose, I would…</em> es el <strong>second conditional</strong> (If + pasado, would + verbo). <em>I would rather</em> + verbo sin <em>to</em>: <s>I would rather to live</s>.</div>
+    </div>
+  </div>
+</section>
+
+<style>
+.cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.col{background:var(--paper);border-radius:10px;padding:16px}
+.col h3{font-size:17px;margin-bottom:8px}
+.col ul{margin:0;padding-left:18px}.col li{margin:4px 0}
+.dlg{display:flex;flex-direction:column;gap:8px;margin-top:22px;max-width:760px}
+.bub{max-width:82%;padding:10px 14px;border-radius:14px;background:var(--paper)}
+.bub.me{align-self:flex-end;background:light-dark(#e3ecfc,#1f2d4d)}
+.bub small{display:block;font-size:12px;color:var(--mute);font-weight:600}
+@media(max-width:860px){.cols{grid-template-columns:1fr 1fr}}@media(max-width:480px){.cols{grid-template-columns:1fr}}
+</style>
+<section class="band" id="charla">
+  <div class="wrap">
+    <h2>Charlar con tu compañero: es una conversación, no dos monólogos</h2>
+    <p class="lead">Rinden de a dos. Terminá cada turno con una pregunta para que la charla no se corte, y nunca respondas solo <em>Yes</em> o <em>I agree</em>: agregá algo.</p>
+    <div class="cols">
+      <div class="col"><h3>Para preguntarle</h3><ul><li class="en">What do you think?</li><li class="en">Do you agree with me?</li><li class="en">Which place would you prefer?</li><li class="en">Would you like to live in a place like this?</li><li class="en">What do you think life is like there?</li></ul></div>
+      <div class="col"><h3>Para estar de acuerdo</h3><ul><li class="en">I agree with you.</li><li class="en">That's true.</li><li class="en">I think so too.</li><li class="en">Exactly!</li></ul></div>
+      <div class="col"><h3>Para no estar de acuerdo (amable)</h3><ul><li class="en">I see your point, but…</li><li class="en">I'm not sure I agree.</li><li class="en">That's true, although…</li><li class="en">I understand, but I think…</li></ul></div>
+      <div class="col"><h3>Para sumar ideas</h3><ul><li class="en">That's a good point.</li><li class="en">I'd also like to add that…</li><li class="en">Another thing to consider is…</li><li class="en">Besides, …</li></ul></div>
+    </div>
+    <div class="dlg" aria-label="Ejemplo de charla">
+      <div class="bub"><small>Compañero</small>Personally, I would rather live in the city. There are more things to do. What do you think?</div>
+      <div class="bub me"><small>Vos</small>I see your point, but it can be quite stressful. Another thing to consider is the noise. Would you like to live next to a busy street?</div>
+      <div class="bub"><small>Compañero</small>That's true, although I'm used to it. I think so too about the noise, though.</div>
+      <div class="bub me"><small>Vos</small>Exactly! Maybe the best option is a small town near a big city.</div>
+    </div>
+  </div>
+</section>
+
+<style>
+#practica{background:var(--deep);color:#fff}
+#practica .lead{color:#c9d3ea}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 22px}
+.tabs button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 18px;border-radius:99px;border:2px solid rgba(255,255,255,.35);background:transparent;color:#fff;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--sun);border-color:var(--sun);color:#14213d}
+.tabs button:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.set{display:none}.set.on{display:block}
+.set .pair{max-width:860px}
+.qs{margin-top:22px;display:grid;gap:10px;max-width:860px}
+.q{background:rgba(255,255,255,.07);border-radius:10px;padding:14px 16px}
+.q .qh{display:flex;gap:10px;align-items:baseline}
+.q .tag{flex:none;font-size:12px;font-weight:600;padding:2px 9px;border-radius:99px;color:#fff}
+.q p{margin:4px 0 0}
+details{margin-top:8px}
+summary{cursor:pointer;color:var(--sun);font-weight:600;min-height:32px;display:flex;align-items:center}
+summary:focus-visible{outline:2px solid var(--sun);outline-offset:2px}
+details .ans{margin-top:6px;background:#fff;color:#14213d;border-radius:8px;padding:10px 14px;font-style:italic}
+.full{max-width:860px;margin-top:14px}
+.full .ans{line-height:1.7}
+.yt{max-width:860px;margin-top:14px;font-size:15px;color:#c9d3ea}
+</style>
+<section class="band" id="practica">
+  <div class="wrap">
+    <h2>Practicá con tres pares de fotos</h2>
+    <p class="lead">Elegí un par y mirá las dos fotos. Contestá cada pregunta en voz alta, mejor con un cronómetro (1 a 2 minutos en total), y recién después abrí el ejemplo.</p>
+    <div class="tabs" role="tablist" aria-label="Pares de fotos" id="tabs"></div>
+    <div id="sets"></div>
+  </div>
+</section>
+
+<style>
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.box{background:var(--paper);border-radius:10px;padding:18px}
+.box h3{font-size:18px;margin-bottom:8px}
+.box ul{margin:0;padding-left:18px}.box li{margin:5px 0}
+.no li::marker{content:"✗  ";color:var(--coral)}.yes li::marker{content:"✓  ";color:var(--s2)}
+.cheat{margin-top:18px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.ch{border-radius:10px;padding:14px 16px;color:#fff}
+.ch h3{font-size:17px;margin-bottom:6px}.ch ul{margin:0;padding-left:18px;font-size:15px}
+.swap{width:100%;border-collapse:collapse;margin-top:18px}
+.swap th,.swap td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.swap th{font-size:13px;color:var(--mute)}
+foot{display:block}
+@media(max-width:760px){.two{grid-template-columns:1fr}.cheat{grid-template-columns:1fr 1fr}}@media(max-width:460px){.cheat{grid-template-columns:1fr}}
+</style>
+<section class="band" id="machete">
+  <div class="wrap">
+    <h2>Machete para repasar antes de entrar</h2>
+    <div class="cheat">
+      <div class="ch" style="background:var(--s1)"><h3>1 Describir</h3><ul><li>In the first picture, I can see…</li><li>In the foreground / background…</li><li>On the left / right, there is…</li></ul></div>
+      <div class="ch" style="background:var(--s2)"><h3>2 Ambiente</h3><ul><li>It looks like a peaceful place.</li><li>It might be very noisy.</li><li>I imagine I could hear…</li></ul></div>
+      <div class="ch" style="background:var(--s3)"><h3>3 Especular</h3><ul><li>Maybe / Perhaps they are…</li><li>They seem to be…</li><li>They must / might / can't be…</li></ul></div>
+      <div class="ch" style="background:var(--s4)"><h3>4 Comparar</h3><ul><li>Both pictures show…</li><li>While the first one…, the second one…</li><li>The main difference is…</li></ul></div>
+      <div class="ch" style="background:var(--s5)"><h3>5 Opinar</h3><ul><li>Personally, I would prefer… because…</li><li>If I had to choose, I would…</li><li>However, …</li></ul></div>
+      <div class="ch" style="background:#3a4660"><h3>+ Charlar</h3><ul><li>What do you think?</li><li>I agree. / I see your point, but…</li><li>Another thing to consider is…</li></ul></div>
+    </div>
+
+    <div class="two" style="margin-top:18px">
+      <div class="box yes"><h3>Lo que suma</h3><ul><li>Hablar de las dos fotos.</li><li>Comparar, no describir por separado.</li><li>Justificar todo con <em>because</em>.</li><li>Usar expresiones variadas.</li><li>Preguntarle a tu compañero y escucharlo.</li><li>Hablar natural y desarrollar las ideas.</li></ul></div>
+      <div class="box no"><h3>Lo que resta</h3><ul><li>Describir cada detalle chiquito.</li><li>Repetir <em>I think</em> en cada frase.</li><li>Contestar solo <em>Yes</em>, <em>No</em> o <em>I agree</em>.</li><li>Hablar solo de tu foto favorita.</li><li>Quedarte callado buscando una palabra.</li></ul></div>
+    </div>
+
+    <table class="swap stack"><thead><tr><th>Si te pasa esto…</th><th>Decí esto</th></tr></thead><tbody>
+      <tr><td>Repetís siempre <em>I think</em></td><td class="en">In my opinion… · Personally… · I guess… · I suppose…</td></tr>
+      <tr><td>Repetís siempre <em>There is</em></td><td class="en">I can see… · The picture shows… · We can see…</td></tr>
+      <tr><td>Solo te sale <em>nice</em> o <em>bad</em></td><td class="en">peaceful · relaxing · lively · beautiful / noisy · crowded · stressful · dirty</td></tr>
+      <tr><td>No sabés una palabra</td><td class="en">It's a kind of… · It's something you use to… · It's a place where… · It looks like a…</td></tr>
+      <tr><td>Terminaste de describir y no sabés qué más decir</td><td class="en">I imagine… · Maybe they are… · I would / wouldn't like to be there because… · What do you think?</td></tr>
+    </tbody></table>
+  </div>
+</section>
+
+<script>
+{
+/* ---------- scenes (inline SVG) ---------- */
+const P=(x,y,c,s=1,h='#f2c9a0')=>`<g transform="translate(${x} ${y}) scale(${s})"><circle cx="0" cy="-26" r="7" fill="${h}"/><rect x="-7" y="-19" width="14" height="22" rx="6" fill="${c}"/><rect x="-6" y="2" width="5" height="12" rx="2" fill="#2d3550"/><rect x="1" y="2" width="5" height="12" rx="2" fill="#2d3550"/></g>`;
+const sv=(inner)=>`<svg viewBox="0 0 320 210" role="img">${inner}</svg>`;
+const S={
+beach:sv(`<rect width="320" height="210" fill="#8fd3ff"/><circle cx="262" cy="42" r="22" fill="#ffd23f"/><circle cx="262" cy="42" r="32" fill="#ffd23f" opacity=".25"/><rect y="92" width="320" height="44" fill="#2a8fd6"/><path d="M0 104q20-6 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0" stroke="#fff" stroke-width="3" fill="none" opacity=".6"/><rect y="130" width="320" height="80" fill="#f3d79a"/><path d="M70 176 L70 112" stroke="#6b4f2a" stroke-width="3"/><path d="M30 118 Q70 84 110 118Z" fill="#ff5c4d"/><path d="M50 118 Q70 92 70 118" fill="#fff" opacity=".35"/><rect x="40" y="168" width="58" height="12" rx="2" fill="#2f6fd6"/>${P(130,186,'#12a37f')}${P(152,186,'#ff5c4d',.75)}${P(230,170,'#8a4fd1',.8)}<circle cx="200" cy="176" r="7" fill="#fff" stroke="#ff5c4d" stroke-width="2"/><path d="M286 150 l8 30 h-16z" fill="#e09a00"/>`),
+snow:sv(`<rect width="320" height="210" fill="#cfe3f5"/><path d="M0 130 L80 40 L140 110 L200 30 L320 140 L320 210 L0 210Z" fill="#7f97b4"/><path d="M80 40 L98 62 L86 58 L76 66 L64 58Z M200 30 L222 56 L208 50 L196 60 L184 50Z" fill="#fff"/><path d="M0 150 Q120 120 320 160 L320 210 L0 210Z" fill="#fff"/><g fill="#1f6b4f">${[24,48,270,296].map(x=>`<path d="M${x} 160 l12 0 l-6 -30z M${x-2} 148 l16 0 l-8 -24z"/>`).join('')}</g><g transform="translate(160 150) rotate(-12)"><circle cx="0" cy="-26" r="7" fill="#f2c9a0"/><rect x="-7" y="-19" width="14" height="20" rx="6" fill="#ff5c4d"/><path d="M-5 0 l-6 14 M5 0 l6 14" stroke="#2d3550" stroke-width="5"/><path d="M-30 16 L32 16" stroke="#14213d" stroke-width="3"/><path d="M-14 -12 l-16 22 M14 -12 l16 22" stroke="#555" stroke-width="2"/></g><rect x="232" y="118" width="34" height="24" fill="#9b5a2e"/><path d="M228 120 L249 102 L270 120Z" fill="#fff"/><rect x="244" y="128" width="8" height="14" fill="#ffd23f"/><g fill="#fff">${[[30,30],[110,20],[150,70],[260,60],[300,30],[60,90]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="2"/>`).join('')}</g>`),
+city:sv(`<rect width="320" height="210" fill="#1b1f3b"/><circle cx="270" cy="30" r="12" fill="#f6efc8"/>${[[0,60,50],[48,30,44],[90,80,40],[128,40,50],[176,70,38],[212,50,46],[256,90,64]].map(([x,y,w])=>`<rect x="${x}" y="${y}" width="${w}" height="${150-y}" fill="#2c3360"/>`+Array.from({length:Math.floor((140-y)/14)},(_,r)=>Array.from({length:Math.floor(w/12)},(_,c)=>`<rect x="${x+4+c*12}" y="${y+6+r*14}" width="6" height="7" fill="${(r*3+c+x)%4?'#ffd23f':'#3b4378'}"/>`).join('')).join('')).join('')}<rect x="60" y="96" width="70" height="20" rx="4" fill="#ff5c4d"/><text x="95" y="110" text-anchor="middle" font-family="Outfit,sans-serif" font-size="12" font-weight="700" fill="#fff">PIZZA</text><rect y="150" width="320" height="60" fill="#3a3f5c"/><path d="M0 182 H320" stroke="#ffd23f" stroke-width="2" stroke-dasharray="14 10"/><g><rect x="200" y="160" width="58" height="18" rx="6" fill="#ffd23f"/><circle cx="212" cy="180" r="5" fill="#111"/><circle cx="246" cy="180" r="5" fill="#111"/><rect x="40" y="186" width="56" height="16" rx="6" fill="#2f6fd6"/><circle cx="52" cy="204" r="5" fill="#111"/><circle cx="84" cy="204" r="5" fill="#111"/></g>${P(150,158,'#12a37f',.7)}${P(166,158,'#ff5c4d',.7)}${P(290,158,'#8a4fd1',.7)}${P(20,158,'#e09a00',.7)}`),
+lake:sv(`<defs><linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a5c"/><stop offset="1" stop-color="#ffd27a"/></linearGradient></defs><rect width="320" height="210" fill="url(#dusk)"/><circle cx="160" cy="96" r="24" fill="#fff3c4"/><path d="M0 100 Q60 70 120 96 Q190 60 320 100 L320 112 L0 112Z" fill="#2f6b4f"/><rect y="110" width="320" height="100" fill="#3d7fb0"/><path d="M130 120 h60 M140 132 h40 M120 146 h80" stroke="#ffd27a" stroke-width="3" opacity=".7"/><g fill="#1f4d39">${[10,36,284,306].map(x=>`<path d="M${x} 120 l12 0 l-6 -40z"/>`).join('')}</g><rect x="40" y="104" width="54" height="34" fill="#8a4b25"/><path d="M34 106 L67 82 L100 106Z" fill="#5a2e14"/><rect x="60" y="116" width="10" height="10" fill="#ffd23f"/><rect x="150" y="160" width="120" height="8" fill="#7a4a24"/><path d="M160 168 v20 M200 168 v20 M240 168 v20" stroke="#7a4a24" stroke-width="4"/><g transform="translate(250 160)"><circle cx="0" cy="-22" r="7" fill="#f2c9a0"/><rect x="-7" y="-16" width="14" height="16" rx="6" fill="#2f6fd6"/><path d="M6 -12 L44 -40" stroke="#333" stroke-width="2"/><path d="M44 -40 L46 20" stroke="#333" stroke-width="1"/><rect x="-16" y="-8" width="6" height="7" fill="#fff"/></g>`),
+library:sv(`<rect width="320" height="210" fill="#f4ead8"/><rect x="0" y="0" width="320" height="120" fill="#e8dcc4"/>${[0,1,2].map(r=>`<rect x="10" y="${12+r*34}" width="150" height="4" fill="#8a5a33"/>`+Array.from({length:14},(_,i)=>`<rect x="${12+i*10}" y="${16+r*34-24}" width="8" height="24" fill="${['#2f6fd6','#ff5c4d','#12a37f','#e09a00','#8a4fd1'][(i+r)%5]}"/>`).join('')).join('')}<rect x="200" y="14" width="96" height="78" fill="#bfe1fb" stroke="#8a5a33" stroke-width="6"/><path d="M248 14 V92 M200 53 H296" stroke="#8a5a33" stroke-width="4"/><rect x="40" y="140" width="240" height="12" rx="3" fill="#9b6a3e"/><path d="M60 152 V200 M260 152 V200" stroke="#9b6a3e" stroke-width="8"/>${P(110,138,'#2f6fd6')}${P(210,138,'#ff5c4d')}<rect x="92" y="128" width="30" height="12" fill="#fff" stroke="#999"/><rect x="190" y="126" width="34" height="14" rx="2" fill="#555"/><rect x="194" y="114" width="26" height="14" rx="2" fill="#8fd3ff"/><rect x="146" y="132" width="20" height="8" fill="#12a37f"/>`),
+concert:sv(`<rect width="320" height="210" fill="#20123b"/><path d="M60 0 L20 150 L100 150Z" fill="#ffd23f" opacity=".25"/><path d="M260 0 L220 150 L300 150Z" fill="#ff5c4d" opacity=".25"/><path d="M160 0 L120 150 L200 150Z" fill="#8fd3ff" opacity=".2"/><rect x="40" y="96" width="240" height="22" fill="#3a2a5c"/>${P(120,94,'#ff5c4d',.9)}${P(160,94,'#ffd23f',.9)}${P(200,94,'#12a37f',.9)}<rect x="150" y="64" width="20" height="6" fill="#111"/><g fill="#14213d">${Array.from({length:16},(_,i)=>`<circle cx="${10+i*20}" cy="${150+(i%2)*6}" r="9"/><rect x="${1+i*20}" y="${158+(i%2)*6}" width="18" height="60" rx="8"/>`).join('')}</g><path d="M40 152 l-6 -24 M120 150 l4 -26 M250 154 l8 -24" stroke="#14213d" stroke-width="5" stroke-linecap="round"/><g fill="#ffd23f">${[[30,20],[90,40],[230,30],[290,50],[180,24]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="3"/>`).join('')}</g>`)
+};
+const fig=(k,cap)=>`<figure class="ph">${S[k]}<figcaption>${cap}</figcaption></figure>`;
+document.getElementById('heroPair').innerHTML=fig('beach','Picture 1')+fig('snow','Picture 2');
+
+/* ---------- practice sets ---------- */
+const C={1:'var(--s1)',2:'var(--s2)',3:'var(--s3)',4:'var(--s4)',5:'var(--s5)',6:'#6b7a99'};
+const N={1:'Describir',2:'Ambiente',3:'Especular',4:'Comparar',5:'Opinar',6:'Charlar'};
+const SETS=[
+{id:'playa',name:'Playa y montaña',a:'beach',b:'snow',q:[
+ [1,'What can you see in each picture? Where are things?','In the first picture, I can see a beach on a sunny day. In the foreground, there is a red umbrella and a family on a towel, and in the background there is the sea. The second picture shows a snowy mountain. In the middle, a man is skiing, and on the right there is a small wooden house.'],
+ [2,'What can you hear? What is the weather like? How would you feel there?','The first place looks really hot and sunny. I imagine I could hear the waves and children playing. The second one must be very cold, but it looks quiet and peaceful. I think it would feel amazing to be there.'],
+ [3,'Who might these people be? What could they be doing there?','Maybe the people on the beach are on their summer holidays. They seem to be very relaxed. The man in the second picture might be an expert, because he is skiing very fast. Perhaps he is staying in the small house.'],
+ [4,'What do the pictures have in common? What is the main difference?','Both pictures show people on holiday, doing outdoor activities. The main difference is the weather: while the first picture shows a hot place, the second one shows a cold one.'],
+ [5,'Which holiday would you prefer? Why?','Personally, I would prefer the beach because I love swimming and the sun. However, skiing must be really exciting, so I would like to try it one day.'],
+ [6,'Your partner says: "I prefer the mountains, the beach is boring." What do you answer?','I see your point, but I don\'t think the beach is boring. You can swim, play football or read. What would you do in the mountains?']
+],full:'Both pictures show people on holiday, but in very different places. In the first picture, I can see a beach. In the foreground, there is a family under a red umbrella, and in the background there is the sea. It looks like a relaxing place, and it must be really hot. I imagine I could hear the waves. Maybe they are on their summer holidays. The second picture shows a snowy mountain. In the middle, a man is skiing, and on the right there is a small wooden house. It must be very cold, but it seems quiet and peaceful. He might be an expert, because he\'s skiing very fast. The main difference is the weather: while the first picture shows a hot place, the second one shows a cold one. Personally, I would prefer the beach because I love the sun. However, skiing must be really exciting. What do you think?'},
+{id:'ciudad',name:'Ciudad y lago',a:'city',b:'lake',q:[
+ [1,'What can you see in each picture? Where are things?','The first picture shows a big city at night. In the background, there are tall buildings with lights in the windows, and on the left there is a pizza restaurant. In the foreground, there are some cars on the street. In the second picture, I can see a lake at sunset. On the left, there is a small wooden house, and on the right a man is fishing on a pier.'],
+ [2,'What can you hear? What can you smell? How would you feel?','The city must be very noisy. I imagine I could hear cars and people talking, and you can probably smell pizza. The lake looks like a very peaceful place. It might be very quiet, and the atmosphere seems relaxing.'],
+ [3,'Who might these people be? What could they be doing?','The people in the city could be going out for dinner. Perhaps it\'s Saturday night. The man at the lake must be on holiday, or maybe he lives in the house. He seems to be enjoying the sunset.'],
+ [4,'What do the pictures have in common? What is the main difference?','Both pictures show places where people spend their free time. The biggest difference between them is the atmosphere. Whereas one picture shows a busy and lively place, the other one shows a calm and quiet one.'],
+ [5,'Where would you prefer to spend a weekend? Why?','If I had to choose, I would go to the lake, because I need to relax after a long week. Although I like both, the city is better for going out with friends.'],
+ [6,'Your partner says: "I would live in the city, there are more things to do." What do you answer?','That\'s true, although it can be quite stressful. Another thing to consider is the noise. Would you like to live next to a busy street?']
+],full:'Both pictures show places where people spend their free time, but they are very different. The first picture shows a big city at night. In the background, there are tall buildings, and on the left there is a pizza restaurant. It must be very noisy, and I imagine I could hear cars and people talking. Maybe the people are going out for dinner. In the second picture, I can see a lake at sunset. On the left, there is a small wooden house, and on the right a man is fishing. It looks like a very peaceful place. He seems to be enjoying the sunset. The biggest difference is the atmosphere: while the first picture shows a busy place, the second one shows a calm one. If I had to choose, I would go to the lake because I need to relax. What about you? Which place would you prefer?'},
+{id:'estudio',name:'Biblioteca y recital',a:'library',b:'concert',q:[
+ [1,'What can you see in each picture? Where are things?','In the first picture, I can see two students in a library. On the left, there are shelves full of books, and on the right there is a big window. In the middle, the students are sitting at a table with a book and a laptop. The second picture shows a concert at night. At the top, there are coloured lights, and in the foreground there is a big crowd.'],
+ [2,'What can you hear? How is the atmosphere?','The library must be very quiet. I imagine I could only hear people turning pages. The atmosphere seems calm, but maybe a bit stressful if they have an exam. The concert must be extremely noisy, and the atmosphere looks exciting.'],
+ [3,'Who might these people be? What could they be doing?','The students might be preparing for an exam. They seem to be very concentrated. The people at the concert could be fans of the band. They must be having a great time, because some of them have their hands up.'],
+ [4,'What do the pictures have in common? What is the main difference?','In both pictures, we can see young people. However, unlike the first picture, the second one shows people having fun. The main difference is that one is about studying and the other one is about free time.'],
+ [5,'Which activity would you choose for a Friday night? Why?','I would choose the concert because I love live music. Although I like both, I study all week, so on Friday I need to have fun.'],
+ [6,'Your partner says: "I hate concerts, there are too many people." What do you answer?','I understand, but I think that\'s part of the fun. Besides, you can go to small concerts. Have you ever been to one?']
+],full:'In both pictures, we can see young people, but they are doing very different things. In the first picture, there are two students in a library. On the left, there are shelves full of books, and in the middle the students are sitting at a table. It must be very quiet, and they seem to be very concentrated. They might be preparing for an exam. The second picture shows a concert at night. At the top, there are coloured lights, and in the foreground there is a big crowd. It must be extremely noisy, and the atmosphere looks exciting. The people could be fans of the band. The main difference is that one picture is about studying and the other one is about free time. Personally, I would prefer the concert because I love live music. However, studying is important too. What do you think?'}
+];
+const tabs=document.getElementById('tabs'),sets=document.getElementById('sets');
+tabs.innerHTML=SETS.map((s,i)=>`<button role="tab" id="t-${s.id}" aria-controls="p-${s.id}" aria-selected="${i===0}">${s.name}</button>`).join('');
+sets.innerHTML=SETS.map((s,i)=>`<div class="set${i===0?' on':''}" role="tabpanel" id="p-${s.id}" aria-labelledby="t-${s.id}">
+ <div class="pair">${fig(s.a,'Picture 1')}${fig(s.b,'Picture 2')}</div>
+ <div class="qs">${s.q.map(([k,q,a])=>`<div class="q"><div class="qh"><span class="tag" style="background:${C[k]}">${N[k]}</span><strong>${q}</strong></div><details><summary>Ver ejemplo</summary><div class="ans">${a}</div></details></div>`).join('')}</div>
+ <details class="full"><summary>Ver la respuesta completa, todo junto</summary><div class="ans">${s.full}</div></details>
+ <p class="yt">Tu turno: tapá los ejemplos y decilo todo seguido, en 1 o 2 minutos. Fijate si usaste al menos una frase de cada paso y si terminaste con una pregunta para tu compañero.</p>
+</div>`).join('');
+const pick=id=>{let ok=false;SETS.forEach(s=>{const on=s.id===id;if(on)ok=true;document.getElementById('t-'+s.id).setAttribute('aria-selected',on);document.getElementById('p-'+s.id).classList.toggle('on',on)});try{localStorage.setItem('spk-tab',id)}catch(e){}return ok};
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick(b.id.slice(2))});
+tabs.addEventListener('keydown',e=>{if(!['ArrowRight','ArrowLeft'].includes(e.key))return;const i=SETS.findIndex(s=>document.getElementById('t-'+s.id).getAttribute('aria-selected')==='true');const n=(i+(e.key==='ArrowRight'?1:SETS.length-1))%SETS.length;pick(SETS[n].id);document.getElementById('t-'+SETS[n].id).focus()});
+try{const saved=localStorage.getItem('spk-tab');if(saved)pick(saved)}catch(e){}
+new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true});
+for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}
+}
+</script>
+<style>
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7em;white-space:normal;color:var(--mute);font-size:12px;font-weight:600;font-style:normal}.stack td:empty{display:none}.bank td:first-child{width:auto}}
+</style>
+</body>
+</html>
