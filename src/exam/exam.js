@@ -32,6 +32,13 @@ function field(tag, cls, value, onInput) {
   return f;
 }
 
+// el renglón de rewrite crece con lo que se escribe (iPhone no lo hace solo)
+function autoGrow(f) {
+  const fit = () => { f.style.height = 'auto'; f.style.height = f.scrollHeight + 2 + 'px'; };
+  f.addEventListener('input', fit);
+  requestAnimationFrame(fit);
+}
+
 export function initExam({ show }) {
   // V = lo que se está viendo: { exam, draft, only (rehacer), done }
   let V = null;
@@ -407,6 +414,7 @@ export function initExam({ show }) {
         line.appendChild(el('span', 'ex-start', it.inicio));
         const f = field('textarea', 'ex-line', A[key], (v) => set(key, v));
         f.rows = 1;
+        autoGrow(f);
         f.disabled = done;
         f.setAttribute('aria-label', `Seguí después de: ${it.inicio}`);
         f.addEventListener('keydown', (e) => { if (e.key === 'Enter') e.preventDefault(); });

@@ -187,6 +187,7 @@ for (const tipo of ['reescribir', 'reported']) {
     await page.fill(`${item(`${sx[tipo]}.r.${i}`)} textarea`, t);
   }
 }
+ok(await page.evaluate(() => [...document.querySelectorAll('.ex-line')].every((t) => t.scrollHeight <= t.clientHeight + 1)), 'rewrite: las respuestas largas se ven enteras');
 await page.locator(item(`${sx.reescribir}.r.0`)).scrollIntoViewIfNeeded();
 await page.screenshot({ path: out('10-rewrite') });
 // writing

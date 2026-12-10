@@ -59,7 +59,7 @@
 .ex-word { display: inline-block; margin-left: 6px; border: 1.5px solid #111; border-radius: 6px; padding: 0 7px; font-size: 14px; }
 .ex-rewrite { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px; }
 .ex-start { font-weight: 800; }
-.ex-line { flex: 1; min-width: 170px; border: 0; border-bottom: 1.5px solid #333; font-size: 16px; font-weight: 600; padding: 2px 4px; resize: none; field-sizing: content; border-radius: 0; }
+.ex-line { flex: 1; min-width: 170px; border: 0; border-bottom: 1.5px solid #333; font-size: 16px; font-weight: 600; padding: 2px 4px; resize: none; overflow: hidden; border-radius: 0; }
 .paper .ex-blank.ok, .paper .ex-line.ok { background: #dcfbe8; border-bottom-color: #0a9a45; }
 .paper .ex-blank.bad, .paper .ex-line.bad { background: #ffe8ea; border-bottom-color: #d32f3f; }
 
